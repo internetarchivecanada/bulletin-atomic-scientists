@@ -33,7 +33,7 @@ h2::before{content:"";display:block;border-top:1px solid var(--ink);margin:3px 0
 .top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1.1rem;padding-top:.5rem;padding-bottom:.5rem}
 .top a{color:#fff;text-decoration:none}
 .ia{display:flex}
-.brand{display:flex;align-items:center;gap:.4rem;text-transform:uppercase;line-height:1}
+.brand{display:flex;flex-wrap:wrap;max-width:100%;align-items:center;gap:.4rem;text-transform:uppercase;line-height:1}
 .brand .band{background:var(--band);color:#111;font:700 .76rem/1 var(--serif);letter-spacing:.3em;padding:.5em .25em .5em .55em}
 .brand .times{font:800 1.35rem/1 var(--gothic)}
 .brand .ex{font:700 .74rem/1 var(--gothic);font-stretch:condensed;letter-spacing:.24em;color:#ffa49c}
