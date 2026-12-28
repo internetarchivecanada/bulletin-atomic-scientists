@@ -1,0 +1,228 @@
+{
+ "cover": "A world constitution and the control deadlock",
+ "about": "The Western powers end talks on the Soviet control plan. Also city dispersal, Justice Douglas on communism, French atomic work, science popularization, the Chicago draft world constitution and isotope applications.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Kenneth S. Cole",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Samuel A. Goudsmit",
+   "role": "Editorial Board"
+  }
+ ],
+ "articles": [
+  {
+   "title": "UN Commission Rejects Soviet Control Proposals",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 0,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Canada, China, France and Britain report why Soviet proposals cannot secure atomic control; the working committee adopts their resolution nine votes to two.",
+   "people": [],
+   "mentions": [
+    "Andrei A. Gromyko"
+   ]
+  },
+  {
+   "title": "The Dispersal of Cities as a Defense Measure",
+   "authors": [
+    "Tracy B. Augur"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "A city planner proposes cutting the cost of dispersal by building planned urban growth as small separated clusters less vulnerable to atomic attack.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Energy in Goebbels' Diary",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 5,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Europe & Other Nations"
+   ],
+   "summary": "A 1942 diary entry on German atomic research is offered as evidence on whether Germany hoped to build a bomb in time.",
+   "people": [
+    "Joseph Goebbels"
+   ],
+   "mentions": [
+    "Werner Heisenberg"
+   ]
+  },
+  {
+   "title": "Democracy and Communism",
+   "authors": [
+    "William O. Douglas"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "Soviet Union",
+    "U.S. Politics & Legislation",
+    "Ethics & Religion"
+   ],
+   "summary": "Excerpts from a lecture urging democrats to counter communism by redefining their political responsibilities and attacking the suffering and exploitation it feeds on.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Energy in the News",
+   "authors": [],
+   "department": "Atomic Energy in the News",
+   "category": "News & Notes",
+   "leaf": 9,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Military & Strategy"
+   ],
+   "summary": "Senate exchange over Senator Wherry's bill to return Atomic Energy Commission functions to the Army, among other items.",
+   "people": [],
+   "mentions": [
+    "Kenneth S. Wherry",
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "Atomic Energy Developments in France",
+   "authors": [
+    "L. Kowarski"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Europe & Other Nations",
+    "Peaceful Uses & Power",
+    "Science & Research Policy"
+   ],
+   "summary": "The scientific director of the French commission surveys its modest program, including uranium refining, a planned Saclay site and the limits France works under.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Exposition of the Truth",
+   "authors": [
+    "L. J. F. Brimble"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Education & Public Opinion",
+    "Science & Research Policy"
+   ],
+   "summary": "The co-editor of Nature argues that widespread scientific illiteracy demands better public teaching of scientific fact and method.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Preliminary Draft of a World Constitution",
+   "authors": [
+    "Committee to Frame a World Constitution"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 16,
+   "topics": [
+    "World Government"
+   ],
+   "summary": "The Chicago committee's draft for a Federal Republic of the World, setting out rights, powers, legislature, president, courts, a tribune and control of armed forces.",
+   "people": [],
+   "mentions": [
+    "Robert M. Hutchins",
+    "G. A. Borgese",
+    "Mortimer J. Adler",
+    "Rexford G. Tugwell"
+   ]
+  },
+  {
+   "title": "Isotopes and Their Application to Peacetime Use of Atomic Energy",
+   "authors": [
+    "Paul C. Aebersold"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 22,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Science & Research Policy",
+    "Atomic Energy Commission"
+   ],
+   "summary": "The Isotopes Division chief describes the distribution of radioactive and stable isotopes and their growing uses in medicine, science, agriculture and industry.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 30,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Kihss reports the winding down of substantive work in the UN commission, with Soviet Ukraine charging that the United States insisted on its own terms.",
+   "people": [],
+   "mentions": [
+    "Frederick H. Osborn",
+    "Vassily A. Tarasenko"
+   ]
+  }
+ ]
+}

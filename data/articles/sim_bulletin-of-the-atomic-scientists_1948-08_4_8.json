@@ -1,0 +1,234 @@
+{
+ "cover": "Condon cleared; Stimson on the bomb and Russia",
+ "about": "The AEC clears Condon. Also atomic energy in international relations and party platforms, the medical program, a British scientists' statement, Stimson's memoir chapter, atomic power prospects and Quincy Wright.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Kenneth S. Cole",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Samuel A. Goudsmit",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Martyl",
+   "role": "Cover and Designs"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Condon Is Cleared by Atomic Energy Commission",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 1,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission"
+   ],
+   "summary": "The Bulletin welcomes and prints the Commission's finding that Condon may have access to restricted data, despite pending House committee hearings.",
+   "people": [
+    "Edward U. Condon"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "\"Middle-Run\" Planning: Atomic Energy and International Relations",
+   "authors": [
+    "William T. R. Fox"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "Military & Strategy"
+   ],
+   "summary": "Fox examines a world split between Soviet and Western power groups and asks what policies could prevent atomic war in the intermediate term.",
+   "people": [],
+   "mentions": [
+    "William F. Ogburn"
+   ]
+  },
+  {
+   "title": "The Medical Program of the Atomic Energy Commission",
+   "authors": [
+    "Shields Warren"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 8,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power",
+    "Science & Research Policy"
+   ],
+   "summary": "A condensed address on atomic energy's effect on medicine, covering isotopes in research and cancer therapy and the Commission's medical program.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Energy and the National Party Platforms",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 9,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "International Control"
+   ],
+   "summary": "Republicans omitted international atomic control from their platform while Democrats endorsed it; Senator Lodge explains the omission to the Bulletin.",
+   "people": [],
+   "mentions": [
+    "Henry Cabot Lodge Jr.",
+    "C. Wayland Brooks"
+   ]
+  },
+  {
+   "title": "In Memoriam: Joyce Clennam Stearns",
+   "authors": [
+    "Arthur H. Compton"
+   ],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 10,
+   "topics": [
+    "Science & Research Policy",
+    "Scientists' Movement"
+   ],
+   "summary": "An obituary of the physicist who directed the Chicago Metallurgical Laboratory in the war's last year and became a Washington University dean.",
+   "people": [
+    "Joyce C. Stearns"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "British Atomic Scientists' Statement on International Control of Atomic Energy",
+   "authors": [
+    "Council of the British Atomic Scientists' Association"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 11,
+   "topics": [
+    "International Control",
+    "Scientists' Movement",
+    "Europe & Other Nations"
+   ],
+   "summary": "The association concludes control cannot be achieved for now, explains why great-power disagreements run deeper than hoped, and restates its position.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Atomic Bomb and Peace with Russia",
+   "authors": [
+    "Henry L. Stimson"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 12,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "A memoir chapter traces Stimson's thinking on the bomb and Russia, including 1945 memoranda to the President urging a direct approach on control.",
+   "people": [],
+   "mentions": [
+    "McGeorge Bundy",
+    "Harry S. Truman",
+    "James F. Byrnes"
+   ]
+  },
+  {
+   "title": "Atomic Power: What Are the Prospects?",
+   "authors": [
+    "M. H. L. Pryce"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 20,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "An Oxford physicist gives a sober assessment of nuclear power, weighing uranium scarcity, the possibility of breeding and the time needed for chemical processing.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "On the Application of Intelligence to World Affairs",
+   "authors": [
+    "Quincy Wright"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 24,
+   "topics": [
+    "International Control",
+    "Education & Public Opinion",
+    "World Government"
+   ],
+   "summary": "Wright asks how reason and social science can guide choices among rival systems and policies when even the wise lack conviction.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 28,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Kihss reports the June Security Council veto of the majority plan, the referral to the Assembly in Paris and members' statements.",
+   "people": [],
+   "mentions": [
+    "James F. Byrnes",
+    "Roberto Urdaneta"
+   ]
+  }
+ ]
+}

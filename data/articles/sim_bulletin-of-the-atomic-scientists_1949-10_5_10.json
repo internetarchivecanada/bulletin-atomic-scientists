@@ -1,0 +1,264 @@
+{
+ "cover": "The Soviet atomic bomb",
+ "about": "Reacts to the first Soviet atomic explosion, comparing earlier forecasts and printing comments from scientists and officials, with a debate on world government.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The Russian Explosion",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 0,
+   "topics": [
+    "Soviet Union",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Prints President Truman's announcement of an atomic explosion in the Soviet Union and the Soviet statement in response.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Did the Soviet Bomb Come Sooner Than Expected?",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "Soviet Union",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Compares predictions made since 1945 by scientists, officials and others about how soon Russia would have the bomb.",
+   "people": [],
+   "mentions": [
+    "Leo Szilard",
+    "James Franck",
+    "Vannevar Bush",
+    "Leslie R. Groves",
+    "Harold C. Urey",
+    "Irving Langmuir"
+   ]
+  },
+  {
+   "title": "Scientists Give New Warning",
+   "authors": [
+    "Harrison Brown",
+    "James Franck",
+    "Joseph E. Mayer",
+    "Leo Szilard",
+    "Harold C. Urey"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 3,
+   "topics": [
+    "Soviet Union",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Five scientists reject General Bedell Smith's reported claim that Russia would need at least ten years to mass-produce bombs.",
+   "people": [],
+   "mentions": [
+    "Walter Bedell Smith"
+   ]
+  },
+  {
+   "title": "Needed: Less Witch Hunting and More Work",
+   "authors": [
+    "Harold C. Urey"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Soviet Union",
+    "Security & Loyalty",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Warns that the American lead may soon vanish and blames preoccupation with secrets and loyalty for weakening the atomic program.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "The Danger Ahead",
+   "authors": [
+    "Frederick Seitz"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 5,
+   "topics": [
+    "Soviet Union",
+    "Arms Race & Weapons",
+    "Military & Strategy"
+   ],
+   "summary": "Argues that the Soviet bomb greatly weakens America's position and that fear of reprisal alone will not prevent war.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The United Nations Faces the New Situation",
+   "authors": [
+    "Frederick H. Osborn"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Holds that the Soviet explosion changes none of the requirements for effective international control and restates objections to Soviet proposals.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "General Groves' Statement",
+   "authors": [
+    "Leslie R. Groves"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 6,
+   "topics": [
+    "Soviet Union",
+    "Arms Race & Weapons",
+    "International Control"
+   ],
+   "summary": "Groves says the development was expected and provided for, and urges maintaining superiority while seeking agreement on control.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "What Is the Outlook Now?",
+   "authors": [
+    "Bernard Brodie"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 7,
+   "topics": [
+    "Soviet Union",
+    "Military & Strategy"
+   ],
+   "summary": "Assesses the strategic meaning of the Soviet bomb and what American security can now rest upon.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Shall We Face the Facts?",
+   "authors": [
+    "Leo Szilard"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "Soviet Union",
+    "International Control",
+    "Europe & Other Nations"
+   ],
+   "summary": "Calls for frank examination of the causes of the conflict with Russia, of Western Europe's defense and of how the arms race might be stopped.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Forewarned, but Not Forearmed",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Soviet Union",
+    "Arms Race & Weapons",
+    "Education & Public Opinion"
+   ],
+   "summary": "Recalls that scientists had warned of an early end to the monopoly and finds that the country failed to prepare its policy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Scientific Reserve",
+   "authors": [
+    "R. W. Gerard"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "Science & Research Policy",
+    "Education & Public Opinion",
+    "Soviet Union"
+   ],
+   "summary": "Discusses the nation's supply of trained scientists and the education and freedom needed to sustain it, contrasting Soviet practice.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Progress Report on World Federation",
+   "authors": [
+    "Cord Meyer Jr."
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 20,
+   "topics": [
+    "World Government",
+    "U.S. Politics & Legislation",
+    "Education & Public Opinion"
+   ],
+   "summary": "The United World Federalists leader reports on the movement's gains in state legislatures, local chapters and public debate.",
+   "people": [],
+   "mentions": [
+    "Robert M. Hutchins"
+   ]
+  },
+  {
+   "title": "The Paramount Problem of 1949",
+   "authors": [
+    "Harold C. Urey"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 22,
+   "topics": [
+    "World Government",
+    "Europe & Other Nations",
+    "Soviet Union"
+   ],
+   "summary": "Makes the case for establishing a federal world government, beginning with a union among willing nations, to avert atomic war.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Illusion of World Government",
+   "authors": [
+    "Reinhold Niebuhr"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 28,
+   "topics": [
+    "World Government",
+    "Ethics & Religion"
+   ],
+   "summary": "Argues that world government cannot be created by constitutional fiat because it lacks the underlying community needed to sustain it.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

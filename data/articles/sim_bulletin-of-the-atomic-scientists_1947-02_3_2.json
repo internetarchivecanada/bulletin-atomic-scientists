@@ -1,0 +1,317 @@
+{
+ "cover": "Stimson explains the decision to bomb",
+ "about": "Reprints Henry Stimson's account of the decision to use the atomic bomb, with Teller on the dangers of future weapons, the Lilienthal confirmation hearings, British legislation and the dispute over German scientists.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The Decision to Use the Bomb",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Military & Strategy",
+    "Ethics & Religion"
+   ],
+   "summary": "Weighs Stimson's justification for bombing Japan against the earlier scientists' memorandum that warned of long-term dangers to American security.",
+   "people": [
+    "Henry L. Stimson"
+   ],
+   "mentions": [
+    "James Franck"
+   ]
+  },
+  {
+   "title": "The Atomic Secrets",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "Secrecy & Information",
+    "Science & Research Policy"
+   ],
+   "summary": "Argues that natural facts cannot be kept secret, and that scientists want open publication of research, not of bomb-making technology.",
+   "people": [],
+   "mentions": [
+    "David E. Lilienthal",
+    "Henry D. Smyth",
+    "Leslie R. Groves",
+    "Sumner T. Pike",
+    "Bernard M. Baruch"
+   ]
+  },
+  {
+   "title": "General Bradley Calls for International Control, Even at the Expense of National Sovereignty",
+   "authors": [
+    "Omar N. Bradley"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 1,
+   "topics": [
+    "International Control",
+    "Military & Strategy",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Excerpts from a speech holding that inspection and control, though they limit sovereignty, are a small price for security against atomic war.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "How Dangerous Are Atomic Weapons?",
+   "authors": [
+    "Edward Teller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Arms Race & Weapons",
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Estimates what atomic attack could do to cities and warns that future bombs may be far more destructive than those already used.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Decision to Use the Atomic Bomb",
+   "authors": [
+    "Henry L. Stimson"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 3,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Military & Strategy"
+   ],
+   "summary": "The former Secretary of War explains the advice, military estimates and diplomatic reasoning that led to dropping the bomb on Japan.",
+   "people": [
+    "Henry L. Stimson"
+   ],
+   "mentions": [
+    "Harry S. Truman",
+    "Joseph C. Grew",
+    "James V. Forrestal"
+   ]
+  },
+  {
+   "title": "Truman Accepts Responsibility for Bomb",
+   "authors": [
+    "Harry S. Truman"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 3,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Military & Strategy"
+   ],
+   "summary": "A letter to Karl Compton endorsing his magazine defence of the bombing and saying the final decision was the President's.",
+   "people": [
+    "Harry S. Truman"
+   ],
+   "mentions": [
+    "Karl T. Compton"
+   ]
+  },
+  {
+   "title": "British Atomic Scientists' Proposals for International Control of Atomic Energy",
+   "authors": [
+    "British Atomic Scientists' Association"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 5,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Raw Materials & Industry"
+   ],
+   "summary": "A British statement seeking to reconcile the American and Soviet plans through proposals on the control agency, plant management and the veto.",
+   "people": [],
+   "mentions": [
+    "Philip Noel-Baker",
+    "Bernard M. Baruch",
+    "Andrei A. Gromyko"
+   ]
+  },
+  {
+   "title": "Senate Committee on Atomic Energy",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 7,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Secrecy & Information"
+   ],
+   "summary": "Extracts from hearings on confirming the Atomic Energy Commissioners, with Lilienthal questioned on secrecy, military involvement, staffing and international policy.",
+   "people": [
+    "David E. Lilienthal"
+   ],
+   "mentions": [
+    "Kenneth McKellar",
+    "Bourke B. Hickenlooper",
+    "Leslie R. Groves"
+   ]
+  },
+  {
+   "title": "McMahon Suggests Solution of Veto Controversy Through World Court",
+   "authors": [
+    "Brien McMahon"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 11,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "A Senate speech proposing that the International Court of Justice rule on treaty violations, sidestepping the Security Council veto.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Comparison of British and American Atomic Energy Acts",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 13,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Europe & Other Nations"
+   ],
+   "summary": "A side-by-side table of how the two national laws organize control over research, materials, production and information.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "British Atomic Energy Act Debate",
+   "authors": [
+    "Edward A. Shils"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "Europe & Other Nations",
+    "Secrecy & Information",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "A report from London on Parliament's brief debate over the 1946 Act, especially its secrecy clause and scientific advisory council.",
+   "people": [],
+   "mentions": [
+    "Clement Attlee"
+   ]
+  },
+  {
+   "title": "Atomic Energy Commission Report",
+   "authors": [],
+   "department": "United Nations and Atomic Energy",
+   "category": "News & Notes",
+   "leaf": 18,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Follows January's handling of the Commission's first report at the United Nations.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Our States and the Opportunity for Peace and Security",
+   "authors": [
+    "Warren R. Austin"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 20,
+   "topics": [
+    "United Nations",
+    "International Control"
+   ],
+   "summary": "The American delegate tells state governments why international atomic control matters and how the veto fits into the proposed treaty.",
+   "people": [],
+   "mentions": [
+    "Bernard M. Baruch"
+   ]
+  },
+  {
+   "title": "The Atomic Bomb and the Veto on Sanctions",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 23,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Answers P. M. S. Blackett's criticism of Baruch's veto proposal, weighing which arrangement best reduces war risk and could win acceptance.",
+   "people": [
+    "P. M. S. Blackett"
+   ],
+   "mentions": [
+    "Bernard M. Baruch",
+    "David E. Lilienthal"
+   ]
+  },
+  {
+   "title": "German Scientists in Army Employment: I, The Case Analyzed",
+   "authors": [
+    "Samuel A. Goudsmit"
+   ],
+   "department": "Letters to the Editor",
+   "category": "Letters",
+   "leaf": 25,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "Sorts out the arguments over importing German researchers, warning against overrating them while allowing that the capable ones can be useful.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "German Scientists in Army Employment: II, A Protest",
+   "authors": [
+    "Hans A. Bethe",
+    "H. S. Sack"
+   ],
+   "department": "Letters to the Editor",
+   "category": "Letters",
+   "leaf": 26,
+   "topics": [
+    "Security & Loyalty",
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "Objects to the Army's quiet hiring of German specialists and asks for disclosure, civilian screening and attention to their Nazi records.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "cover": "Szilard's letter to Stalin",
+ "about": "Leo Szilard appeals to Stalin and reprints his 1945 memorandum, while other pieces take up world government, bacterial warfare, German wartime science, radiation chemistry, dispersal of cities and the UN debates.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Scientists and World Government",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "World Government",
+    "Scientists' Movement"
+   ],
+   "summary": "Asks whether organized scientists should join the world government movement after having put international control of atomic energy first.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Letter to Stalin",
+   "authors": [
+    "Leo Szilard"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Soviet Union",
+    "International Control"
+   ],
+   "summary": "An open letter urging Stalin to break the deadlock by speaking directly to Americans with a generous offer of settlement.",
+   "people": [
+    "Joseph Stalin"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Working for a Miracle",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 5,
+   "topics": [
+    "Soviet Union",
+    "International Control"
+   ],
+   "summary": "Defends Szilard against charges of naivety, saying the slim chance of breaking the deadlock is still worth pursuing.",
+   "people": [
+    "Leo Szilard"
+   ],
+   "mentions": [
+    "Enrico Fermi"
+   ]
+  },
+  {
+   "title": "Comment to the Editors by Dr. Szilard",
+   "authors": [
+    "Leo Szilard"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 5,
+   "topics": [
+    "Soviet Union",
+    "Secrecy & Information"
+   ],
+   "summary": "Explains publishing the letter after permission to send it was refused, and why he did not write to President Truman instead.",
+   "people": [],
+   "mentions": [
+    "Joseph Stalin",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Atomic Bombs and the Postwar Position of the United States in the World, 1945",
+   "authors": [
+    "Leo Szilard"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 6,
+   "topics": [
+    "Arms Race & Weapons",
+    "International Control",
+    "Military & Strategy"
+   ],
+   "summary": "Excerpts from a March 1945 memorandum foreseeing that atomic bombs would end American industrial advantage and demand strict international control.",
+   "people": [],
+   "mentions": [
+    "Franklin D. Roosevelt",
+    "James F. Byrnes"
+   ]
+  },
+  {
+   "title": "Alsos: The Story of German Science",
+   "authors": [
+    "Philip Morrison"
+   ],
+   "department": "",
+   "category": "Book Reviews",
+   "leaf": 9,
+   "topics": [
+    "Europe & Other Nations",
+    "Science & Research Policy",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Reviews Goudsmit's account of the mission that tracked German wartime uranium research and what it says about science under the Nazis.",
+   "people": [
+    "Samuel A. Goudsmit"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Scientists Have Two Responsibilities",
+   "authors": [
+    "Edward Teller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Scientists' Movement",
+    "Arms Race & Weapons",
+    "World Government"
+   ],
+   "summary": "Urges scientists both to keep working on atomic energy, including weapons, and to campaign for world government.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Toward a National Science Policy?",
+   "authors": [
+    "Washington Association of Scientists"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "A study group analyzes the two philosophies behind the science foundation fight, up to the veto and the Steelman report.",
+   "people": [],
+   "mentions": [
+    "C. Grobstein"
+   ]
+  },
+  {
+   "title": "The Crusade for World Government",
+   "authors": [
+    "Henry Usborne"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "World Government",
+    "Europe & Other Nations"
+   ],
+   "summary": "A British MP explains his parliamentary group's plan for a popularly chosen world constituent assembly.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Geneva, 1950: A Peoples' World Constituent Assembly",
+   "authors": [
+    "Joseph E. Mayer"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "World Government"
+   ],
+   "summary": "Assesses the value and prospects of Usborne's plan for a popularly elected assembly to draft a world constitution.",
+   "people": [],
+   "mentions": [
+    "Henry Usborne"
+   ]
+  },
+  {
+   "title": "Memorandum to the UN on Bacterial Warfare",
+   "authors": [
+    "American Association of Scientific Workers"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 16,
+   "topics": [
+    "Arms Race & Weapons",
+    "United Nations",
+    "Science & Research Policy"
+   ],
+   "summary": "Outlines the danger of bacterial warfare and proposes United Nations action, with a selected bibliography.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Radiation Chemistry: A Brief History",
+   "authors": [
+    "Milton Burton"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 19,
+   "topics": [
+    "Science & Research Policy",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Traces how radiation chemistry grew with wartime reactor work and suggests possible industrial uses.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Challenge of Our Time",
+   "authors": [
+    "Ernest Oppenheimer"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 21,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Military & Strategy",
+    "Soviet Union"
+   ],
+   "summary": "Argues that a five-year programme dispersing cities and industry is needed before the Soviet Union acquires the bomb.",
+   "people": [],
+   "mentions": [
+    "Leslie R. Groves"
+   ]
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 25,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reports the General Assembly's October debate on war propaganda, disarmament and the Soviet demand to outlaw atomic weapons.",
+   "people": [],
+   "mentions": [
+    "Carlos P. Romulo",
+    "Jan Masaryk",
+    "Hector McNeil"
+   ]
+  }
+ ]
+}

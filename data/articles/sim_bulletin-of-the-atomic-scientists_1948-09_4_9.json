@@ -1,0 +1,265 @@
+{
+ "cover": "Who should control atomic energy at home",
+ "about": "Debate over revising the McMahon Act, with Truman's defense of civilian control and the AEC's fourth report. Also war previews by generals, Marshall on control, radiocarbon research and clearance cases.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Kenneth S. Cole",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Samuel A. Goudsmit",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Martyl",
+   "role": "Cover and Designs"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Previews of Armageddon",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 3,
+   "topics": [
+    "Military & Strategy",
+    "Arms Race & Weapons",
+    "Ethics & Religion"
+   ],
+   "summary": "The editorial condemns American generals publicizing plans for atomic war on Soviet cities, warning of alarm in Europe and brutalized moral standards.",
+   "people": [],
+   "mentions": [
+    "George C. Kenney",
+    "Carl Spaatz"
+   ]
+  },
+  {
+   "title": "Military vs. Civilian Control of Bomb Debated in Secret",
+   "authors": [
+    "William A. Higinbotham"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 5,
+   "topics": [
+    "Military & Strategy",
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission"
+   ],
+   "summary": "On the Hiroshima anniversary, the Federation's vice-chairman objects that custody of atomic bombs is being debated without public knowledge.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Policy at the Crossroads",
+   "authors": [
+    "George C. Marshall"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 6,
+   "topics": [
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "Marshall's foreword to a State Department record says negotiations reached an impasse after two and a half years of American effort.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Our International Control Plan Not Sufficiently Known to the World",
+   "authors": [
+    "Brien McMahon"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 7,
+   "topics": [
+    "International Control",
+    "U.S. Politics & Legislation",
+    "Education & Public Opinion"
+   ],
+   "summary": "From his Democratic convention speech, McMahon urges the United States to lead by making its offer of peaceful atomic control understood by ordinary people.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Radiocarbon Story",
+   "authors": [
+    "W. F. Libby"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "Science & Research Policy",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Libby reviews how reactor-made carbon 14 can be built into organic molecules and grown into plants for tracer research.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "President Truman Upholds the Atomic Energy Act",
+   "authors": [
+    "Harry S. Truman"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 12,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Truman defends civilian control and public ownership of atomic energy while transmitting the Commission's fourth semiannual report.",
+   "people": [],
+   "mentions": [
+    "Hanson Baldwin"
+   ]
+  },
+  {
+   "title": "Fourth Semi-Annual Report of the United States Atomic Energy Commission",
+   "authors": [
+    "U.S. Atomic Energy Commission"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 13,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Condensed chapters cover the Eniwetok weapon tests and, in full, the outlook and problems for atomic power.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "The Atomic Energy Act: Public Administration without Public Debate",
+   "authors": [
+    "Herbert S. Marks"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Secrecy & Information"
+   ],
+   "summary": "The Commission's general counsel asks why its vast enterprise draws so little informed public discussion, with secrecy a chief obstacle.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "New Legislation to Replace the McMahon Act",
+   "authors": [
+    "Walter DeCew"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 22,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Raw Materials & Industry"
+   ],
+   "summary": "A Nucleonics editor proposes a replacement law reorganizing atomic energy functions, arguing the 1946 Act was never meant to be permanent.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Shall the Atomic Energy Act Be Revised?",
+   "authors": [
+    "Edward Levi"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 25,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Levi criticizes the Nucleonics proposal, finding failure to agree with Russia a pretext rather than a reason for changing the law.",
+   "people": [],
+   "mentions": [
+    "Walter DeCew"
+   ]
+  },
+  {
+   "title": "Some Individual Cases of Clearance Procedures",
+   "authors": [
+    "Committee on Secrecy and Clearance, Federation of American Scientists"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 26,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy"
+   ],
+   "summary": "Case accounts illustrate delays, abrupt interviews and lost positions found in the committee's earlier survey of loyalty clearance.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 31,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Kihss reports July developments, including an atomic bibliography, expected Assembly support against the veto, and control as a condition for wider disarmament.",
+   "people": [],
+   "mentions": [
+    "Frederick H. Osborn",
+    "Alexander Cadogan"
+   ]
+  }
+ ]
+}

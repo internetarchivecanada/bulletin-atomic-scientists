@@ -1,0 +1,338 @@
+{
+ "cover": "Scientists debate their social responsibility",
+ "about": "Oppenheimer on physics in the contemporary world and a symposium on P. W. Bridgman's view of scientists' responsibility, plus patent policy, the Commission's third semiannual report and the scientists' movement.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Physics in the Contemporary World",
+   "authors": [
+    "J. Robert Oppenheimer"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy",
+    "Education & Public Opinion"
+   ],
+   "summary": "Oppenheimer reflects on how physics shapes wider thought, what wartime weapons work did to scientists' conscience, and the difficulty of teaching science as living history.",
+   "people": [],
+   "mentions": [
+    "Bertrand Russell",
+    "Alfred North Whitehead"
+   ]
+  },
+  {
+   "title": "Scientists and Social Responsibility",
+   "authors": [
+    "P. W. Bridgman"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "Bridgman questions whether society may assign scientists a special duty for how discoveries are used, and defends the intellectual life as a good.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Comments on Dr. Bridgman's Article",
+   "authors": [
+    "Harold C. Urey"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 9,
+   "topics": [
+    "Ethics & Religion",
+    "Scientists' Movement"
+   ],
+   "summary": "Urey says nobody is really imposing responsibility on scientists; the question is whether they should voluntarily work to see discoveries properly used.",
+   "people": [
+    "P. W. Bridgman"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Publication Is the Chief Responsibility",
+   "authors": [
+    "I. I. Rabi"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "Rabi holds that a scientist's one agreed duty is to publish results, and that he cannot answer for how society uses them.",
+   "people": [
+    "P. W. Bridgman"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "A Question of Moral Responsibility",
+   "authors": [
+    "Herbert Goldhamer"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "A sociologist warns against compelling scientists to prevent harm from discoveries, yet expects those moved by conscience to help with the underlying problems.",
+   "people": [
+    "P. W. Bridgman"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Assumption of Duties Is a Personal Matter",
+   "authors": [
+    "Lee A. DuBridge"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "Ethics & Religion",
+    "Scientists' Movement"
+   ],
+   "summary": "DuBridge agrees society can require only honest science and good citizenship, leaving each scientist to decide whether to volunteer for public tasks.",
+   "people": [
+    "P. W. Bridgman"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "A Social Scientist Comments",
+   "authors": [
+    "William F. Ogburn"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "Ogburn accepts Bridgman's main point but argues that discoveries create social problems needing social science, not faith that the scientific outlook will solve them.",
+   "people": [
+    "P. W. Bridgman"
+   ],
+   "mentions": [
+    "John Maynard Keynes"
+   ]
+  },
+  {
+   "title": "Everyone Shares the Responsibility",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Ethics & Religion",
+    "Scientists' Movement"
+   ],
+   "summary": "Rabinowitch rejects Bridgman's vision of society as separate individuals, arguing that democracy obliges scientists, like all citizens, to contribute their special knowledge to public affairs.",
+   "people": [
+    "P. W. Bridgman"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Energy in the News",
+   "authors": [],
+   "department": "Atomic Energy in the News",
+   "category": "News & Notes",
+   "leaf": 13,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Short items on an isotope advisory committee, reactor research consolidation, Groves's retirement, Congo uranium purchases, a security review board and reports to Congress.",
+   "people": [],
+   "mentions": [
+    "Leslie R. Groves",
+    "Owen J. Roberts"
+   ]
+  },
+  {
+   "title": "The First Official Report on AEC Patent Problems",
+   "authors": [
+    "Byron S. Miller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Secrecy & Information"
+   ],
+   "summary": "Miller critically summarizes an advisory panel's first report on carrying out the Atomic Energy Act's patent provisions, including filing of inventions under contracts.",
+   "people": [],
+   "mentions": [
+    "Casper W. Ooms",
+    "William H. Davis"
+   ]
+  },
+  {
+   "title": "A Letter to the Editors",
+   "authors": [
+    "Abram V. Martin"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 17,
+   "topics": [
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "A Nevada mathematician suggests how to carry out Szilard's idea of addressing Stalin, with widely publicized exchanges to improve understanding between both countries.",
+   "people": [],
+   "mentions": [
+    "Leo Szilard",
+    "Joseph Stalin",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "What Should the Atomic Scientists Do Now?",
+   "authors": [
+    "Richard L. Meier"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "Scientists' Movement",
+    "Education & Public Opinion"
+   ],
+   "summary": "The Federation's executive secretary finds scientists frustrated and proposes self-education, public education, international goodwill and studies that could help avert war.",
+   "people": [],
+   "mentions": [
+    "W. A. Higinbotham",
+    "John A. Simpson"
+   ]
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 20,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Kihss reports a Chinese, British and Canadian compromise idea rejected by the Soviets, and January working committee exchanges over inspection and an outlawry convention.",
+   "people": [],
+   "mentions": [
+    "Frederick H. Osborn",
+    "Andrei A. Gromyko"
+   ]
+  },
+  {
+   "title": "Opinions on Atomic Energy from the Netherlands",
+   "authors": [
+    "M. Minnaert"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 24,
+   "topics": [
+    "International Control",
+    "Europe & Other Nations",
+    "Education & Public Opinion"
+   ],
+   "summary": "A Utrecht astrophysicist reports Dutch public and scientific opinion, which leans toward America but sees merit in both plans and wants talks continued.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Atomic Energy Commission Reports to the Congress",
+   "authors": [
+    "U.S. Atomic Energy Commission"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 25,
+   "topics": [
+    "Atomic Energy Commission",
+    "Raw Materials & Industry",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "A condensation of the third semiannual report covering raw materials, production, research, biology and medicine, construction, information and organization.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Report of the Congressional Joint Committee",
+   "authors": [
+    "Joint Committee on Atomic Energy"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 33,
+   "topics": [
+    "Atomic Energy Commission",
+    "Security & Loyalty",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "The committee's first report to Congress, largely on security, recommends requiring FBI investigation of Commissioners and the general manager.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

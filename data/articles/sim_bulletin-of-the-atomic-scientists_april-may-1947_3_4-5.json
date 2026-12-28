@@ -1,0 +1,181 @@
+{
+ "cover": "The Truman Doctrine and the bomb",
+ "about": "A double issue on peace and atomic control, with Szilard's crusade, Lerner's imagined presidential proclamation, a proposal to forgo atomic power, power economics, federal science organization and a long atomic energy bibliography.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The Truman Doctrine and the Bomb",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "Soviet Union",
+    "International Control",
+    "Military & Strategy"
+   ],
+   "summary": "Argues that the Soviet Union can be kept from atomic arms only by agreement or force, and warns how coercion could lead to ruinous war.",
+   "people": [],
+   "mentions": [
+    "Leo Szilard",
+    "A. P. Lerner"
+   ]
+  },
+  {
+   "title": "Calling for a Crusade",
+   "authors": [
+    "Leo Szilard"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "World Government"
+   ],
+   "summary": "Proposes placing atomic control within a far broader programme of world cooperation, including student migration and large American economic aid.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The President Addresses the World",
+   "authors": [
+    "A. P. Lerner"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "World Government",
+    "Soviet Union",
+    "United Nations"
+   ],
+   "summary": "A mock presidential proclamation offering Russia a peace plan built on three freedoms, an international police force and a development loan.",
+   "people": [],
+   "mentions": [
+    "Albert Einstein"
+   ]
+  },
+  {
+   "title": "The International Control of Safe Atomic Energy",
+   "authors": [
+    "Cuthbert Daniel",
+    "Arthur M. Squires"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "International Control",
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Two engineers propose that nations forgo industrial atomic power, judging its benefits not worth the risk and making control simpler.",
+   "people": [],
+   "mentions": [
+    "Charles A. Thomas"
+   ]
+  },
+  {
+   "title": "Economic Aspects of Atomic Energy as a Source of Power",
+   "authors": [
+    "Sam H. Schurr"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Compares estimated atomic and conventional electricity costs across regions and considers how cheap power might reshape industry, such as aluminum.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Energy in the News",
+   "authors": [],
+   "department": "Atomic Energy in the News",
+   "category": "News & Notes",
+   "leaf": 20,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Short items on the close of the Lilienthal confirmation hearings and on rules for exporting and reporting uranium and thorium.",
+   "people": [],
+   "mentions": [
+    "David E. Lilienthal",
+    "John W. Bricker"
+   ]
+  },
+  {
+   "title": "The Organization for Science in the Federal Government",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 21,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation",
+    "Military & Strategy"
+   ],
+   "summary": "Describes, with a chart, the federal agencies and boards that conduct and coordinate scientific research.",
+   "people": [],
+   "mentions": [
+    "Vannevar Bush"
+   ]
+  },
+  {
+   "title": "Legislation for a National Science Foundation",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 23,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Compares the Senate and House bills that would create a National Science Foundation.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Bibliography of Atomic Energy",
+   "authors": [
+    "Morris C. Leikind"
+   ],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 26,
+   "topics": [
+    "Education & Public Opinion",
+    "Science & Research Policy"
+   ],
+   "summary": "A numbered list of books and articles on atomic energy published from March 1946 to February 1947.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "cover": "The McMahon bill and dispersing cities",
+ "about": "Digests the revised McMahon bill, gathers reaction to the State Department report, and examines dispersal of cities, pile products and the Bikini tests.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The McMahon Bill and the State Department Report",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "International Control"
+   ],
+   "summary": "Welcomes the reported bill as a workable compromise and prints the Chicago scientists' endorsement of the Acheson-Lilienthal proposals.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Medical and Industrial Uses of Pile Products",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 0,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Science & Research Policy"
+   ],
+   "summary": "Surveys what radiations and radioactive substances from piles offer medicine, industry and research, including their use as tracers.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Revised McMahon Bill",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 1,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "Secrecy & Information"
+   ],
+   "summary": "Digest of S. 1717 as reported by the Senate committee, with key provisions on the commission, materials, military applications, information and patents.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "Hanson Baldwin on Secrecy Provisions",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 5,
+   "topics": [
+    "Secrecy & Information",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Reports the military writer's comments on the bill's controversial secrecy provisions.",
+   "people": [
+    "Hanson W. Baldwin"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "McMahon Bill Status and Public Letters",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 5,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Education & Public Opinion"
+   ],
+   "summary": "Quotes a chemical journal's warning on military powers and reports the heavy volume of mail backing the bill.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Some Political Implications of the State Dep't Report",
+   "authors": [
+    "Edward A. Shils"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "Shils asks whether an Atomic Development Authority should hold bombs, how it would relate to the Security Council, and how it should be staffed.",
+   "people": [],
+   "mentions": [
+    "Bernard Brodie",
+    "William T. R. Fox"
+   ]
+  },
+  {
+   "title": "Proposed Senate Resolution",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 9,
+   "topics": [
+    "International Control",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Text of a resolution urging immediate United Nations negotiations to carry out the report's proposals.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Comments on the State Department Report",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 9,
+   "topics": [
+    "International Control"
+   ],
+   "summary": "Prints reactions from committee members, the Lilienthal board, officials and editors.",
+   "people": [],
+   "mentions": [
+    "Vannevar Bush",
+    "James Bryant Conant",
+    "John J. McCloy",
+    "David E. Lilienthal",
+    "Arthur H. Compton",
+    "Karl T. Compton"
+   ]
+  },
+  {
+   "title": "Denaturing Fissionable Materials",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 10,
+   "topics": [
+    "International Control",
+    "Raw Materials & Industry"
+   ],
+   "summary": "A committee of Manhattan Project scientists explains what denaturing atomic explosives can and cannot do to make them safe.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Scientists Comment on State Dep't Report",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 11,
+   "topics": [
+    "International Control",
+    "Scientists' Movement"
+   ],
+   "summary": "Statements by the Federation of American Scientists, individual scientists and the American Chemical Society respond to the report.",
+   "people": [],
+   "mentions": [
+    "Arthur H. Compton",
+    "Karl T. Compton",
+    "F. R. Moulton",
+    "Harold C. Urey"
+   ]
+  },
+  {
+   "title": "Dispersal of Cities",
+   "authors": [
+    "Jacob Marschak",
+    "Edward Teller",
+    "Lawrence R. Klein"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Military & Strategy"
+   ],
+   "summary": "Weighs spreading cities and industry, or going underground, as defense against atomic attack, with the costs and priorities of a relocation program.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "First Power Pile to Be Built at Clinton",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 17,
+   "topics": [
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Reports the Manhattan Engineer District's plan for an experimental power-producing pile at Clinton.",
+   "people": [],
+   "mentions": [
+    "Charles A. Thomas"
+   ]
+  },
+  {
+   "title": "Atomic Bomb Tests",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 17,
+   "topics": [
+    "Military & Strategy",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Gives revised Bikini plans, the President's statement, the evaluation board and talk of a land test.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Lie Prods Atomic Energy Commission Members",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 17,
+   "topics": [
+    "United Nations"
+   ],
+   "summary": "Reports the Secretary General calling on members of the United Nations commission to get to work.",
+   "people": [
+    "Trygve Lie"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "The British Atomic Energy Project",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 18,
+   "topics": [
+    "Europe & Other Nations",
+    "Peaceful Uses & Power",
+    "Secrecy & Information"
+   ],
+   "summary": "Quotes a newspaper report on slow, secretive progress toward a British research station at Harwell.",
+   "people": [],
+   "mentions": [
+    "Peter Whitney",
+    "Clement Attlee",
+    "John Anderson",
+    "J. A. Simpson"
+   ]
+  },
+  {
+   "title": "Kansas Meetings",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 19,
+   "topics": [
+    "Education & Public Opinion"
+   ],
+   "summary": "Reports a tour arranged in Kansas towns to discuss atomic energy with community leaders.",
+   "people": [],
+   "mentions": [
+    "Hilden Gibson"
+   ]
+  },
+  {
+   "title": "Bomb Making Holiday Suggested",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 19,
+   "topics": [
+    "Arms Race & Weapons",
+    "Scientists' Movement"
+   ],
+   "summary": "Notes a letter from Columbia professors proposing that bomb production be halted.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "FAmS Council Meets",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 19,
+   "topics": [
+    "Scientists' Movement"
+   ],
+   "summary": "Announces a coming meeting of the Federation of American Scientists council.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

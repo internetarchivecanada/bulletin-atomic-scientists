@@ -1,0 +1,324 @@
+{
+ "cover": "Can the control negotiations be revived?",
+ "about": "Proposals for reviving the UN atomic talks, a symposium on an atomic alliance, Maritain on the scientist's conscience, the Soviet genetics controversy, Compton on security and Brodie on the bomb and policy.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "John A. Simpson",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Kenneth S. Cole",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Samuel A. Goudsmit",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Martyl",
+   "role": "Cover and Designs"
+  }
+ ],
+ "articles": [
+  {
+   "title": "A Message from Albert Einstein",
+   "authors": [
+    "Albert Einstein"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Scientists' Movement",
+    "Education & Public Opinion"
+   ],
+   "summary": "Einstein announces that a new sponsoring committee of scientists will succeed the Emergency Committee in supporting the Bulletin, and appeals for readers' help.",
+   "people": [],
+   "mentions": [
+    "H. A. Bethe",
+    "Harold C. Urey"
+   ]
+  },
+  {
+   "title": "New Life for the UNAEC",
+   "authors": [
+    "David F. Cavers"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "Cavers argues the reprieved commission could narrow differences by exploring concrete control problems instead of restating opposed principles.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Next Phase of the International Control Discussions",
+   "authors": [
+    "Edward A. Shils"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Shils urges replacing disputes over principles with detailed study of specific issues as the commission resumes and the sponsoring powers consult.",
+   "people": [],
+   "mentions": [
+    "David F. Cavers"
+   ]
+  },
+  {
+   "title": "The Atomic Deadlock Could Be Broken",
+   "authors": [
+    "E. M. Friedwald"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "Arms Race & Weapons"
+   ],
+   "summary": "A condensed analysis of the negotiations proposing an atomic development authority and alliance formed without Russia, to induce its later cooperation.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "An Atomic Alliance Holds",
+   "authors": [
+    "N. F. Mott"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Mott comments on Friedwald's proposal for an alliance using the threat of atomic weapons to deter Soviet aggression.",
+   "people": [],
+   "mentions": [
+    "E. M. Friedwald"
+   ]
+  },
+  {
+   "title": "Western Control Means Eastern Supremacy",
+   "authors": [
+    "M. L. Oliphant"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Oliphant doubts that an alliance excluding Russia would bring peace, fearing atomic threat could instead precipitate conflict.",
+   "people": [],
+   "mentions": [
+    "E. M. Friedwald"
+   ]
+  },
+  {
+   "title": "Atomic Energy Control Is Impossible without World Government",
+   "authors": [
+    "H. C. Urey"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "International Control",
+    "World Government"
+   ],
+   "summary": "Urey argues an atomic authority could not have worked alone, and that control requires eliminating war through wider government.",
+   "people": [],
+   "mentions": [
+    "E. M. Friedwald"
+   ]
+  },
+  {
+   "title": "Reply to the Three Professors",
+   "authors": [
+    "E. M. Friedwald"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Friedwald answers the objections, acknowledging that most scientists dislike an atomic alliance that excludes Russia.",
+   "people": [],
+   "mentions": [
+    "N. F. Mott",
+    "M. L. Oliphant",
+    "Harold C. Urey"
+   ]
+  },
+  {
+   "title": "The Scientist and the Community",
+   "authors": [
+    "Jacques Maritain"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "Maritain argues scientists need wisdom about ends and must accept moral and political responsibilities as citizens, without trying to supplant elected leaders.",
+   "people": [],
+   "mentions": [
+    "Cuthbert Daniel",
+    "Arthur M. Squires"
+   ]
+  },
+  {
+   "title": "Science and Politics in Russia",
+   "authors": [
+    "L. C. Dunn"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "A Columbia geneticist explains the Soviet controversy over heredity and environment as a fresh collision between science and politics.",
+   "people": [],
+   "mentions": [
+    "Trofim D. Lysenko"
+   ]
+  },
+  {
+   "title": "The Crushing of Genetics in the USSR",
+   "authors": [
+    "H. J. Muller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "Muller, who worked in Moscow, traces the history of the political destruction of Soviet genetics.",
+   "people": [],
+   "mentions": [
+    "Trofim D. Lysenko"
+   ]
+  },
+  {
+   "title": "A Political Scientist Takes Issue with Editorial Statement",
+   "authors": [
+    "Alfred Zimmern"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 19,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "World Government"
+   ],
+   "summary": "Zimmern disputes the editors' calling veto abolition irrelevant and asks political scientists to design an executive able to act promptly.",
+   "people": [],
+   "mentions": [
+    "Bernard M. Baruch"
+   ]
+  },
+  {
+   "title": "Science and Security",
+   "authors": [
+    "Karl T. Compton"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 20,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy"
+   ],
+   "summary": "Compton's Ohio State anniversary speech weighs the public value of research against the demands of national security in troubled times.",
+   "people": [],
+   "mentions": [
+    "Vannevar Bush"
+   ]
+  },
+  {
+   "title": "The Atom Bomb as Policy Maker",
+   "authors": [
+    "Bernard Brodie"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 24,
+   "topics": [
+    "Military & Strategy",
+    "International Control",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Brodie considers how the bomb has shaped international policy three years after Hiroshima and questions common assumptions among students of world affairs.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "FAS Loyalty Committee Summarizes Clearance Procedures",
+   "authors": [
+    "Scientists' Committee on Loyalty Problems"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 31,
+   "topics": [
+    "Security & Loyalty",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "A digest of current clearance rules for government employees and others, including charges, hearings, appeals and undisclosed informants.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  }
+ ]
+}

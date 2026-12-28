@@ -1,0 +1,142 @@
+{
+ "cover": "A year's progress toward international control",
+ "about": "Takes stock as the UN Atomic Energy Commission sends its first report to the Security Council, and prints the report's findings alongside arguments for a National Science Foundation that includes the social sciences.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Atomic Energy: Credit and Debit, 1946",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "International Control",
+    "Scientists' Movement",
+    "United Nations"
+   ],
+   "summary": "Reviews the scientists' first year of public campaigning and warns that militarized research, secrecy and the veto quarrel still endanger international control.",
+   "people": [],
+   "mentions": [
+    "Leslie R. Groves"
+   ]
+  },
+  {
+   "title": "President Conant Supports National Science Foundation",
+   "authors": [
+    "James B. Conant"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 1,
+   "topics": [
+    "Science & Research Policy",
+    "Education & Public Opinion",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Remarks to science writers urging a federal foundation to fund basic research and scholarships, while keeping secret military work out of peacetime universities.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "National Science Legislation, Part 2: The Case for the Social Sciences",
+   "authors": [
+    "Talcott Parsons"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Argues that social science shares its foundations with natural science and belongs within a proposed National Science Foundation.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Disarmament Debate in the UN General Assembly",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 5,
+   "topics": [
+    "United Nations",
+    "Arms Race & Weapons",
+    "International Control"
+   ],
+   "summary": "Recounts how December's General Assembly disarmament debate moved the atomic question back to the Atomic Energy Commission and Security Council.",
+   "people": [],
+   "mentions": [
+    "Vyacheslav M. Molotov",
+    "Bernard M. Baruch",
+    "Tom Connally",
+    "Walter Lippmann"
+   ]
+  },
+  {
+   "title": "Principles Governing the General Regulation and Reduction of Armaments",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 8,
+   "topics": [
+    "United Nations",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Full text of the General Assembly's unanimous December 14 resolution on reducing armaments and controlling atomic energy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Proceedings of the UN Atomic Energy Commission",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 9,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Speeches from the December sessions where delegates debated the American plan, the veto and whether to send the report to the Security Council.",
+   "people": [],
+   "mentions": [
+    "Bernard M. Baruch",
+    "Andrei A. Gromyko",
+    "Alexandre Parodi",
+    "Alexander Cadogan",
+    "Oskar Lange"
+   ]
+  },
+  {
+   "title": "First Report of the Atomic Energy Commission to the Security Council",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 13,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Raw Materials & Industry"
+   ],
+   "summary": "The Commission's findings and technical analysis of safeguards, concluding that control is feasible and requires international inspection and management of dangerous facilities.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

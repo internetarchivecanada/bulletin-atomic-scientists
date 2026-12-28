@@ -1,0 +1,228 @@
+{
+ "cover": "Atomic power, civil defense and clearance",
+ "about": "Follows the Soviet explosion with Lilienthal on the way ahead, civil defense, clearance rules, studies of atomic power for industry and aircraft, and more comment on the bomb.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Where Do We Go from Here?",
+   "authors": [
+    "David E. Lilienthal"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "Secrecy & Information",
+    "Education & Public Opinion",
+    "Soviet Union"
+   ],
+   "summary": "Argues that after the Soviet explosion Americans need the essential facts and public debate to reach a consensus on atomic policy.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Military and Civil Confusion about Civil Defense",
+   "authors": [
+    "Horatio Bond"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Military & Strategy"
+   ],
+   "summary": "A fire protection engineer reviews the Hopley Report and faults the military for not defining the threat civil defense must meet.",
+   "people": [],
+   "mentions": [
+    "Russell J. Hopley"
+   ]
+  },
+  {
+   "title": "Civil Liberties for Scientists: Report of AAAS Committee",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 5,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy"
+   ],
+   "summary": "A committee report on how clearance and loyalty procedures affect scientists, urging that they apply to as few people as security requires.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "FAS Committee on Loyalty Problems Suggests Improvements in Clearance Procedures",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 6,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission",
+    "Scientists' Movement"
+   ],
+   "summary": "Federation of American Scientists recommendations for fairer clearance procedures, with advice to people facing investigation.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Price of Our Survival",
+   "authors": [
+    "Michael Amrine",
+    "Edward A. Conway"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 7,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "Education & Public Opinion"
+   ],
+   "summary": "Argues that the Soviet bomb demands fresh American effort and sacrifice to secure international control and avoid war.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Power in Selected Industries",
+   "authors": [
+    "Sam H. Schurr"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Drawing on a Cowles Commission study, asks where atomic power might lower costs or relocate industries such as aluminum, steel and transport.",
+   "people": [],
+   "mentions": [
+    "Jacob Marschak",
+    "Walter Isard"
+   ]
+  },
+  {
+   "title": "Atomic Power for Aircraft",
+   "authors": [
+    "Lawrence R. Hafstad"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Military & Strategy"
+   ],
+   "summary": "The AEC reactor chief explains why nuclear propulsion for aircraft is attractive and how very difficult an aircraft reactor will be.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Conservation of World Resources: A Report on U.N. Scientific Conference",
+   "authors": [
+    "Francis W. Carpenter"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 20,
+   "topics": [
+    "United Nations",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Reports the United Nations conference on conserving and using world resources, including warnings about soil and boom-and-bust cycles.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "\"Atomic Energy and the Life Sciences\": AEC Sixth Semiannual Report",
+   "authors": [
+    "George V. LeRoy"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 22,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Summary of the Commission's report on its medical and biological program, radiation protection and the benefits of isotopes.",
+   "people": [],
+   "mentions": [
+    "Alan Gregg",
+    "Detlev W. Bronk",
+    "A. Baird Hastings",
+    "E. C. Stakman"
+   ]
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Francis W. Carpenter"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 27,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reports General Assembly and six-power discussion of atomic control after news of the Soviet explosion, including a new Soviet resolution.",
+   "people": [],
+   "mentions": [
+    "Robert Schuman",
+    "Andrei Vyshinsky"
+   ]
+  },
+  {
+   "title": "More Scientists Comment on Soviet Bomb",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 30,
+   "topics": [
+    "Soviet Union",
+    "Arms Race & Weapons",
+    "International Control"
+   ],
+   "summary": "Further reactions to the Soviet explosion from Linus Pauling, John Boyd Orr, Enrico Fermi and others.",
+   "people": [],
+   "mentions": [
+    "Linus Pauling",
+    "John Boyd Orr",
+    "Enrico Fermi"
+   ]
+  },
+  {
+   "title": "US Strategic Bombing Survey Appraises Use of Atomic Bomb",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 31,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Military & Strategy"
+   ],
+   "summary": "Reprints the Survey's conclusion that Japan's surrender without invasion was assured by blockade and bombing, even without atomic weapons.",
+   "people": [],
+   "mentions": [
+    "P. M. S. Blackett"
+   ]
+  }
+ ]
+}

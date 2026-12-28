@@ -1,0 +1,334 @@
+{
+ "cover": "Science under military sponsorship",
+ "about": "Greets the new Atomic Energy Commission and warns of military control of American research, with pieces on preventive war, National Science Foundation legislation, declassification, radiation sickness, patents and UN debates.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Which Way for American Science?",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Welcomes the appointed commissioners, then warns that without a National Science Foundation, military funding is taking over American research.",
+   "people": [
+    "David E. Lilienthal",
+    "Robert F. Bacher"
+   ],
+   "mentions": [
+    "Lewis L. Strauss",
+    "William W. Waymack",
+    "Sumner T. Pike"
+   ]
+  },
+  {
+   "title": "Atomic Energy and World Peace",
+   "authors": [
+    "Harold C. Urey"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "International Control",
+    "World Government",
+    "Military & Strategy"
+   ],
+   "summary": "Rejects talk of preventive war and an atomic police weapon, arguing that lasting peace requires world government and enforceable law.",
+   "people": [],
+   "mentions": [
+    "Alfred Nobel"
+   ]
+  },
+  {
+   "title": "The Laboratory Demobilizes",
+   "authors": [
+    "Philip Morrison"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "Recalls Hiroshima, then argues that dependence on military money endangers peacetime science and urges a National Science Foundation.",
+   "people": [],
+   "mentions": [
+    "Douglas MacArthur"
+   ]
+  },
+  {
+   "title": "National Science Legislation, Part I: An Historical Review",
+   "authors": [
+    "Talcott Parsons"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Traces the rival Magnuson and Kilgore bills, compromises and scientists' divisions that left a National Science Foundation unenacted, with attention to social science.",
+   "people": [],
+   "mentions": [
+    "Harley M. Kilgore",
+    "Warren G. Magnuson",
+    "Frank B. Jewett",
+    "James B. Conant",
+    "Harlow Shapley"
+   ]
+  },
+  {
+   "title": "The Army's Research Program",
+   "authors": [
+    "H. S. Aurand"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 9,
+   "topics": [
+    "Military & Strategy",
+    "Science & Research Policy"
+   ],
+   "summary": "The Army's research director outlines its program for preparedness, joint coordination with the Navy and close integration of civilian scientists.",
+   "people": [],
+   "mentions": [
+    "Dwight D. Eisenhower"
+   ]
+  },
+  {
+   "title": "Science Dons a Uniform",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 10,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "Excerpts from Business Week describe how federal support of pure research has come almost wholly under military direction.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Role of Large Laboratories in Nuclear Research",
+   "authors": [
+    "Lee A. DuBridge"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "Argues that costly nuclear physics facilities justify a few large laboratories and discusses their organization and problems.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Manhattan Project Declassification Program",
+   "authors": [
+    "W. S. Hutchinson"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "Secrecy & Information",
+    "Science & Research Policy"
+   ],
+   "summary": "The district's declassification officer explains how scientific papers are reviewed and released while information affecting national security is withheld.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The United Nations and Atomic Energy",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Surveys October's debates in the Commission and General Assembly, including adoption work on the scientific report and Soviet attacks on the American plan.",
+   "people": [],
+   "mentions": [
+    "Bernard M. Baruch",
+    "V. M. Molotov",
+    "C. L. Hsia",
+    "Alexandre Parodi",
+    "Henry A. Wallace"
+   ]
+  },
+  {
+   "title": "Baruch and Hancock Defend the American Plan",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 19,
+   "topics": [
+    "International Control",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Collects October statements and answers to questions in which Baruch and his colleagues defend removing the veto and keeping bombs during transition.",
+   "people": [
+    "Bernard M. Baruch",
+    "John M. Hancock"
+   ],
+   "mentions": [
+    "Ferdinand Eberstadt",
+    "Henry A. Wallace",
+    "Eleanor Roosevelt"
+   ]
+  },
+  {
+   "title": "New Government Agencies",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 23,
+   "topics": [
+    "Atomic Energy Commission",
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Covers the Atomic Energy Commission appointments, the American UNESCO commission's few natural scientists, a presidential research board and military research offices.",
+   "people": [
+    "David E. Lilienthal"
+   ],
+   "mentions": [
+    "Harry S. Truman",
+    "Robert F. Bacher",
+    "Lewis L. Strauss",
+    "Sumner T. Pike",
+    "William W. Waymack"
+   ]
+  },
+  {
+   "title": "Radiation Hazards and Radiation Sickness",
+   "authors": [
+    "Hermann Lisco"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 25,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Explains radiation injury, how little treatment has advanced, and the need for stricter health protection as radioactive materials reach civilian laboratories.",
+   "people": [],
+   "mentions": [
+    "Alice Hamilton"
+   ]
+  },
+  {
+   "title": "British Atomic Energy Bill Passed",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 26,
+   "topics": [
+    "Europe & Other Nations",
+    "U.S. Politics & Legislation",
+    "Secrecy & Information"
+   ],
+   "summary": "Reports Commons passage of Britain's domestic control bill and the debate over its secrecy clause and a scientific advisory committee.",
+   "people": [],
+   "mentions": [
+    "Clement Attlee"
+   ]
+  },
+  {
+   "title": "Atomic Energy and U.S. Patent Policy, Part I: History of the Patent System",
+   "authors": [
+    "Casper W. Ooms"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 27,
+   "topics": [
+    "Peaceful Uses & Power",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "The Commissioner of Patents reviews the origins, purposes and procedures of the patent system as background to atomic energy inventions.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Wallace vs. Baruch",
+   "authors": [
+    "Carl Dreher"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 29,
+   "topics": [
+    "International Control",
+    "U.S. Politics & Legislation",
+    "Scientists' Movement"
+   ],
+   "summary": "Criticizes scientists for following Baruch uncritically, defends Wallace and proposes a temporary American renunciation of atomic weapons.",
+   "people": [
+    "Henry A. Wallace",
+    "Bernard M. Baruch"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Military Support of Research vs. National Science Legislation",
+   "authors": [
+    "Otto Stern"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 30,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "Argues that fundamental research needs civilian grants and freedom, so military sponsorship should be only a stopgap until a science foundation exists.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Cambridge Conference of Natural and Social Scientists",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 31,
+   "topics": [
+    "Scientists' Movement",
+    "Science & Research Policy"
+   ],
+   "summary": "Reports a conference of natural and social scientists on atomic energy problems and the continuing committee it set up.",
+   "people": [],
+   "mentions": [
+    "Talcott Parsons",
+    "Victor F. Weisskopf",
+    "Karl Deutsch",
+    "Bernard T. Feld",
+    "Herman Feshbach"
+   ]
+  }
+ ]
+}

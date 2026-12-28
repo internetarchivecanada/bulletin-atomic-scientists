@@ -1,0 +1,470 @@
+[
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1945-12-10_1_1",
+  "title": "Bulletin of the Atomic Scientists  1945-12-10: Vol 1 Iss 1",
+  "date": "1945-12-10",
+  "volume": "1",
+  "issue": "1",
+  "pages": 7,
+  "cover_h": 493
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1945-12-24_1_2",
+  "title": "Bulletin of the Atomic Scientists  1945-12-24: Vol 1 Iss 2",
+  "date": "1945-12-24",
+  "volume": "1",
+  "issue": "2",
+  "pages": 7,
+  "cover_h": 493
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-01-10_1_3",
+  "title": "Bulletin of the Atomic Scientists  1946-01-10: Vol 1 Iss 3",
+  "date": "1946-01-10",
+  "volume": "1",
+  "issue": "3",
+  "pages": 5,
+  "cover_h": 493
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-02-01_1_4",
+  "title": "Bulletin of the Atomic Scientists  1946-02-01: Vol 1 Iss 4",
+  "date": "1946-02-01",
+  "volume": "1",
+  "issue": "4",
+  "pages": 9,
+  "cover_h": 493
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-02-15_1_5",
+  "title": "Bulletin of the Atomic Scientists  1946-02-15: Vol 1 Iss 5",
+  "date": "1946-02-15",
+  "volume": "1",
+  "issue": "5",
+  "pages": 11,
+  "cover_h": 493
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-03-01_1_6",
+  "title": "Bulletin of the Atomic Scientists  1946-03-01: Vol 1 Iss 6",
+  "date": "1946-03-01",
+  "volume": "1",
+  "issue": "6",
+  "pages": 13,
+  "cover_h": 504
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-03-15_1_7",
+  "title": "Bulletin of the Atomic Scientists  1946-03-15: Vol 1 Iss 7",
+  "date": "1946-03-15",
+  "volume": "1",
+  "issue": "7",
+  "pages": 17,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-04-01_1_8",
+  "title": "Bulletin of the Atomic Scientists  1946-04-01: Vol 1 Iss 8",
+  "date": "1946-04-01",
+  "volume": "1",
+  "issue": "8",
+  "pages": 21,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-04-15_1_9",
+  "title": "Bulletin of the Atomic Scientists  1946-04-15: Vol 1 Iss 9",
+  "date": "1946-04-15",
+  "volume": "1",
+  "issue": "9",
+  "pages": 21,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-05-01_1_10",
+  "title": "Bulletin of the Atomic Scientists  1946-05-01: Vol 1 Iss 10",
+  "date": "1946-05-01",
+  "volume": "1",
+  "issue": "10",
+  "pages": 17,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-05-15_1_11",
+  "title": "Bulletin of the Atomic Scientists  1946-05-15: Vol 1 Iss 11",
+  "date": "1946-05-15",
+  "volume": "1",
+  "issue": "11",
+  "pages": 17,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-06-01_1_12",
+  "title": "Bulletin of the Atomic Scientists  1946-06-01: Vol 1 Iss 12",
+  "date": "1946-06-01",
+  "volume": "1",
+  "issue": "12",
+  "pages": 17,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-07-01_2_1-2",
+  "title": "Bulletin of the Atomic Scientists  1946-07-01: Vol 2 Iss 1-2",
+  "date": "1946-07-01",
+  "volume": "2",
+  "issue": "1-2",
+  "pages": 25,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-08-01_2_3-4",
+  "title": "Bulletin of the Atomic Scientists  1946-08-01: Vol 2 Iss 3-4",
+  "date": "1946-08-01",
+  "volume": "2",
+  "issue": "3-4",
+  "pages": 33,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-09-01_2_5-6",
+  "title": "Bulletin of the Atomic Scientists  1946-09-01: Vol 2 Iss 5-6",
+  "date": "1946-09-01",
+  "volume": "2",
+  "issue": "5-6",
+  "pages": 25,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-10-01_2_7-8",
+  "title": "Bulletin of the Atomic Scientists  1946-10-01: Vol 2 Iss 7-8",
+  "date": "1946-10-01",
+  "volume": "2",
+  "issue": "7-8",
+  "pages": 33,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-11-01_2_9-10",
+  "title": "Bulletin of the Atomic Scientists  1946-11-01: Vol 2 Iss 9-10",
+  "date": "1946-11-01",
+  "volume": "2",
+  "issue": "9-10",
+  "pages": 33,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1946-12-01_2_11-12",
+  "title": "Bulletin of the Atomic Scientists  1946-12-01: Vol 2 Iss 11-12",
+  "date": "1946-12-01",
+  "volume": "2",
+  "issue": "11-12",
+  "pages": 33,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1947-01_3_1",
+  "title": "Bulletin of the Atomic Scientists  1947-01: Vol 3 Iss 1",
+  "date": "1947-01-01",
+  "volume": "3",
+  "issue": "1",
+  "pages": 27,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1947-02_3_2",
+  "title": "Bulletin of the Atomic Scientists  1947-02: Vol 3 Iss 2",
+  "date": "1947-02-01",
+  "volume": "3",
+  "issue": "2",
+  "pages": 31,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1947-03_3_3",
+  "title": "Bulletin of the Atomic Scientists  1947-03: Vol 3 Iss 3",
+  "date": "1947-03-01",
+  "volume": "3",
+  "issue": "3",
+  "pages": 33,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_april-may-1947_3_4-5",
+  "title": "Bulletin of the Atomic Scientists  April-May 1947: Vol 3 Iss 4-5",
+  "date": "1947-04-01",
+  "volume": "3",
+  "issue": "4-5",
+  "pages": 37,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1947-06_3_6",
+  "title": "Bulletin of the Atomic Scientists  1947-06: Vol 3 Iss 6",
+  "date": "1947-06-01",
+  "volume": "3",
+  "issue": "6",
+  "pages": 35,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1947-07_3_7",
+  "title": "Bulletin of the Atomic Scientists  1947-07: Vol 3 Iss 7",
+  "date": "1947-07-01",
+  "volume": "3",
+  "issue": "7",
+  "pages": 33,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1947-08_3_8",
+  "title": "Bulletin of the Atomic Scientists  1947-08: Vol 3 Iss 8",
+  "date": "1947-08-01",
+  "volume": "3",
+  "issue": "8",
+  "pages": 35,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1947-09_3_9",
+  "title": "Bulletin of the Atomic Scientists  1947-09: Vol 3 Iss 9",
+  "date": "1947-09-01",
+  "volume": "3",
+  "issue": "9",
+  "pages": 49,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1947-10_3_10",
+  "title": "Bulletin of the Atomic Scientists  1947-10: Vol 3 Iss 10",
+  "date": "1947-10-01",
+  "volume": "3",
+  "issue": "10",
+  "pages": 33,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1947-11_3_11",
+  "title": "Bulletin of the Atomic Scientists  1947-11: Vol 3 Iss 11",
+  "date": "1947-11-01",
+  "volume": "3",
+  "issue": "11",
+  "pages": 33,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1947-12_3_12",
+  "title": "Bulletin of the Atomic Scientists  1947-12: Vol 3 Iss 12",
+  "date": "1947-12-01",
+  "volume": "3",
+  "issue": "12",
+  "pages": 29,
+  "cover_h": 504
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1948-01_4_1",
+  "title": "Bulletin of the Atomic Scientists  1948-01: Vol 4 Iss 1",
+  "date": "1948-01-01",
+  "volume": "4",
+  "issue": "1",
+  "pages": 33,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1948-02_4_2",
+  "title": "Bulletin of the Atomic Scientists  1948-02: Vol 4 Iss 2",
+  "date": "1948-02-01",
+  "volume": "4",
+  "issue": "2",
+  "pages": 33,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1948-03_4_3",
+  "title": "Bulletin of the Atomic Scientists  1948-03: Vol 4 Iss 3",
+  "date": "1948-03-01",
+  "volume": "4",
+  "issue": "3",
+  "pages": 35,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1948-04_4_4",
+  "title": "Bulletin of the Atomic Scientists  1948-04: Vol 4 Iss 4",
+  "date": "1948-04-01",
+  "volume": "4",
+  "issue": "4",
+  "pages": 33,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1948-05_4_5",
+  "title": "Bulletin of the Atomic Scientists  1948-05: Vol 4 Iss 5",
+  "date": "1948-05-01",
+  "volume": "4",
+  "issue": "5",
+  "pages": 33,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1948-06_4_6",
+  "title": "Bulletin of the Atomic Scientists  1948-06: Vol 4 Iss 6",
+  "date": "1948-06-01",
+  "volume": "4",
+  "issue": "6",
+  "pages": 33,
+  "cover_h": 503
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1948-07_4_7",
+  "title": "Bulletin of the Atomic Scientists  1948-07: Vol 4 Iss 7",
+  "date": "1948-07-01",
+  "volume": "4",
+  "issue": "7",
+  "pages": 35,
+  "cover_h": 493
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1948-08_4_8",
+  "title": "Bulletin of the Atomic Scientists  1948-08: Vol 4 Iss 8",
+  "date": "1948-08-01",
+  "volume": "4",
+  "issue": "8",
+  "pages": 33,
+  "cover_h": 493
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1948-09_4_9",
+  "title": "Bulletin of the Atomic Scientists  1948-09: Vol 4 Iss 9",
+  "date": "1948-09-01",
+  "volume": "4",
+  "issue": "9",
+  "pages": 35,
+  "cover_h": 494
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1948-10_4_10",
+  "title": "Bulletin of the Atomic Scientists  1948-10: Vol 4 Iss 10",
+  "date": "1948-10-01",
+  "volume": "4",
+  "issue": "10",
+  "pages": 33,
+  "cover_h": 493
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1948-11_4_11",
+  "title": "Bulletin of the Atomic Scientists  1948-11: Vol 4 Iss 11",
+  "date": "1948-11-01",
+  "volume": "4",
+  "issue": "11",
+  "pages": 33,
+  "cover_h": 493
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1948-12_4_12",
+  "title": "Bulletin of the Atomic Scientists  1948-12: Vol 4 Iss 12",
+  "date": "1948-12-01",
+  "volume": "4",
+  "issue": "12",
+  "pages": 35,
+  "cover_h": 493
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1949-01_5_1",
+  "title": "Bulletin of the Atomic Scientists  1949-01: Vol 5 Iss 1",
+  "date": "1949-01-01",
+  "volume": "5",
+  "issue": "1",
+  "pages": 35,
+  "cover_h": 493
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1949_5_index",
+  "title": "Bulletin of the Atomic Scientists  1949: Vol 5 Index",
+  "date": "1949-01-01",
+  "volume": "5",
+  "issue": "Index",
+  "pages": 3,
+  "cover_h": 493
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1949-02_5_2",
+  "title": "Bulletin of the Atomic Scientists  1949-02: Vol 5 Iss 2",
+  "date": "1949-02-01",
+  "volume": "5",
+  "issue": "2",
+  "pages": 33,
+  "cover_h": 500
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1949-03_5_3",
+  "title": "Bulletin of the Atomic Scientists  1949-03: Vol 5 Iss 3",
+  "date": "1949-03-01",
+  "volume": "5",
+  "issue": "3",
+  "pages": 35,
+  "cover_h": 500
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1949-04_5_4",
+  "title": "Bulletin of the Atomic Scientists  1949-04: Vol 5 Iss 4",
+  "date": "1949-04-01",
+  "volume": "5",
+  "issue": "4",
+  "pages": 33,
+  "cover_h": 500
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1949-05_5_5",
+  "title": "Bulletin of the Atomic Scientists  1949-05: Vol 5 Iss 5",
+  "date": "1949-05-01",
+  "volume": "5",
+  "issue": "5",
+  "pages": 33,
+  "cover_h": 500
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_june-july-1949_5_6-7",
+  "title": "Bulletin of the Atomic Scientists  June-July 1949: Vol 5 Iss 6-7",
+  "date": "1949-06-01",
+  "volume": "5",
+  "issue": "6-7",
+  "pages": 45,
+  "cover_h": 501
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_august-september-1949_5_8-9",
+  "title": "Bulletin of the Atomic Scientists  August-September 1949: Vol 5 Iss 8-9",
+  "date": "1949-08-01",
+  "volume": "5",
+  "issue": "8-9",
+  "pages": 61,
+  "cover_h": 500
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1949-10_5_10",
+  "title": "Bulletin of the Atomic Scientists  1949-10: Vol 5 Iss 10",
+  "date": "1949-10-01",
+  "volume": "5",
+  "issue": "10",
+  "pages": 33,
+  "cover_h": 501
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1949-11_5_11",
+  "title": "Bulletin of the Atomic Scientists  1949-11: Vol 5 Iss 11",
+  "date": "1949-11-01",
+  "volume": "5",
+  "issue": "11",
+  "pages": 33,
+  "cover_h": 501
+ },
+ {
+  "id": "sim_bulletin-of-the-atomic-scientists_1949-12_5_12",
+  "title": "Bulletin of the Atomic Scientists  1949-12: Vol 5 Iss 12",
+  "date": "1949-12-01",
+  "volume": "5",
+  "issue": "12",
+  "pages": 35,
+  "cover_h": 500
+ }
+]

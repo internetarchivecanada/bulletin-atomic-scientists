@@ -1,0 +1,325 @@
+{
+ "cover": "Loyalty tests for AEC fellows",
+ "about": "Centres on the fight over investigating AEC fellowship holders and Hickenlooper's charges against Lilienthal, with essays on large-scale research and a symposium on science and values.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Joan Bernick",
+   "role": "Editorial Assistant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The \"Cleansing\" of the AEC Fellowship Program",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission",
+    "Science & Research Policy"
+   ],
+   "summary": "Criticizes the pressure to require loyalty affidavits and investigations for AEC fellows doing non-secret research.",
+   "people": [],
+   "mentions": [
+    "Bourke B. Hickenlooper"
+   ]
+  },
+  {
+   "title": "A Letter to Senator McMahon",
+   "authors": [
+    "J. Robert Oppenheimer"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 2,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission",
+    "Science & Research Policy"
+   ],
+   "summary": "Argues that fellows doing unclassified work should not face investigation, because the cost to freedom outweighs any risk from Communist sympathizers.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "Washington Notes: AEC Under Fire",
+   "authors": [
+    "Anne Wilson Marks"
+   ],
+   "department": "Washington Notes",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "Security & Loyalty"
+   ],
+   "summary": "Describes the congressional attack on the Commission over fellowships and the beginning of Hickenlooper's charges.",
+   "people": [],
+   "mentions": [
+    "Bourke B. Hickenlooper",
+    "David E. Lilienthal",
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "The Fellowship Program: Testimony Before the Joint Committee",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 5,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission",
+    "Science & Research Policy"
+   ],
+   "summary": "Extracts from hearings in which AEC, Academy and Research Council leaders are questioned on awarding fellowships to Communists and requiring clearance.",
+   "people": [],
+   "mentions": [
+    "David E. Lilienthal",
+    "A. N. Richards",
+    "Detlev W. Bronk",
+    "Alan Gregg",
+    "Bourke B. Hickenlooper"
+   ]
+  },
+  {
+   "title": "The AEC Fellowships: Shall We Yield or Fight?",
+   "authors": [
+    "Leo Szilard"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Security & Loyalty",
+    "Ethics & Religion",
+    "Scientists' Movement"
+   ],
+   "summary": "Calls on scientists to reject non-Communist affidavits and political discrimination in fellowships rather than concede for the sake of public relations.",
+   "people": [],
+   "mentions": [
+    "David E. Lilienthal",
+    "A. N. Richards",
+    "Detlev W. Bronk"
+   ]
+  },
+  {
+   "title": "Reflections on Government",
+   "authors": [
+    "Edward U. Condon"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Science & Research Policy"
+   ],
+   "summary": "Reflects on the place of government in modern life and in science, and on the need for scientists to help Congress understand the atom.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Hickenlooper versus Lilienthal",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 21,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Prints Senator Hickenlooper's accusation of mismanagement seeking Lilienthal's removal, followed by Lilienthal's reply to Senator McMahon.",
+   "people": [
+    "Bourke B. Hickenlooper",
+    "David E. Lilienthal"
+   ],
+   "mentions": [
+    "Brien McMahon",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "FAS Announces Policy Decisions",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 23,
+   "topics": [
+    "Scientists' Movement",
+    "Atomic Energy Commission",
+    "Security & Loyalty"
+   ],
+   "summary": "Federation of American Scientists statements on the science foundation, Bikini report, stockpile information, the Strand case, the AEC inquiry and membership.",
+   "people": [],
+   "mentions": [
+    "David E. Lilienthal",
+    "Trofim D. Lysenko"
+   ]
+  },
+  {
+   "title": "President Truman Backs AEC",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 24,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Prints Truman's press conference statement expressing confidence in the Commission and in Lilienthal.",
+   "people": [
+    "Harry S. Truman"
+   ],
+   "mentions": [
+    "David E. Lilienthal"
+   ]
+  },
+  {
+   "title": "Psychology and Structure of Large-Scale Physical Research",
+   "authors": [
+    "L. Kowarski"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 25,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "Analyzes how big physics laboratories are organized and the personal and administrative ailments that afflict them.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Scientist's Commitment",
+   "authors": [
+    "Percy W. Bridgman"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 31,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "Opens a symposium on science, materialism and the human spirit by considering what the scientific attitude commits its holder to.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Affinities of Science with Morality and Religion",
+   "authors": [
+    "Julius S. Bixler"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 33,
+   "topics": [
+    "Ethics & Religion"
+   ],
+   "summary": "A college president argues that science shares cooperative and unifying instincts with morality and religion.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Need for a Secular Ethic",
+   "authors": [
+    "Walter T. Stace"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 36,
+   "topics": [
+    "Ethics & Religion"
+   ],
+   "summary": "Argues for an ethic not dependent on religious belief to meet the moral crisis of a scientific age.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Science and Ontology",
+   "authors": [
+    "Jacques Maritain"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 38,
+   "topics": [
+    "Ethics & Religion"
+   ],
+   "summary": "Holds that science supplies means but that knowledge of human ends requires philosophy and a grasp of what man is.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Why Another Cyclotron?",
+   "authors": [
+    "Lee A. DuBridge"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 40,
+   "topics": [
+    "Science & Research Policy",
+    "Education & Public Opinion"
+   ],
+   "summary": "A dedication address at Rochester defending basic research whose results cannot be predicted and that trains new scientists.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "AEC Announces Changes in Personnel",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 42,
+   "topics": [
+    "Atomic Energy Commission"
+   ],
+   "summary": "Reports Bacher's resignation, the appointments of Henry Smyth and Gordon Dean as commissioners, and other staff changes.",
+   "people": [],
+   "mentions": [
+    "Robert F. Bacher",
+    "Henry D. Smyth",
+    "Gordon Dean",
+    "Joseph Volpe Jr."
+   ]
+  },
+  {
+   "title": "Histopathology of Irradiation",
+   "authors": [
+    "Shields Warren"
+   ],
+   "department": "",
+   "category": "Book Reviews",
+   "leaf": 43,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Science & Research Policy"
+   ],
+   "summary": "Reviews the Manhattan Project volume on radiation damage in animal tissues, finding it valuable source material mainly for specialists.",
+   "people": [],
+   "mentions": [
+    "William Bloom"
+   ]
+  }
+ ]
+}

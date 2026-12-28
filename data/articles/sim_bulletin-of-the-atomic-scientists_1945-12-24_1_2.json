@@ -1,0 +1,163 @@
+{
+ "cover": "Can atomic energy controls work?",
+ "about": "Opens a series on the technical feasibility of international control, beginning with uranium mining, and reports Groves's plans and scientists' testimony in the Senate.",
+ "masthead": [],
+ "articles": [
+  {
+   "title": "Technical Feasibility of Atomic Energy Controls",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "International Control"
+   ],
+   "summary": "Argues that scientists should help work out technically sound inspection systems and calls for a conference of experts on the question.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Power Control Problems: 1. Mining Controls",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 0,
+   "topics": [
+    "International Control",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Examines how United Nations inspection of uranium mines, including aerial surveys, could guard against clandestine production of bomb material.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "General Groves on the Future of the Atomic Bomb Projects",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 1,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "Secrecy & Information"
+   ],
+   "summary": "Reports Groves telling Metallurgical Laboratory scientists his views on delayed legislation, declassification, budgets and the future of the project laboratories.",
+   "people": [
+    "Leslie R. Groves"
+   ],
+   "mentions": [
+    "George C. Marshall",
+    "Robert P. Patterson",
+    "Dwight D. Eisenhower"
+   ]
+  },
+  {
+   "title": "Senate Hearings on Atomic Energy",
+   "authors": [],
+   "department": "Congressional News",
+   "category": "News & Notes",
+   "leaf": 2,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "International Control",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Continues the summaries of testimony before the Senate Special Committee on Atomic Energy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Federation of Atomic Scientists at Senate Hearings",
+   "authors": [
+    "J. A. Simpson",
+    "Alvin M. Weinberg"
+   ],
+   "department": "Congressional News",
+   "category": "Documents & Statements",
+   "leaf": 3,
+   "topics": [
+    "International Control",
+    "U.S. Politics & Legislation",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Testimony by federation representatives, including J. A. Simpson on scientists' concerns and Alvin Weinberg on the prospects for nuclear power.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "National Committee on Atomic Information",
+   "authors": [],
+   "department": "The Federation of Atomic Scientists",
+   "category": "News & Notes",
+   "leaf": 4,
+   "topics": [
+    "Scientists' Movement",
+    "Education & Public Opinion"
+   ],
+   "summary": "Describes the new committee formed to spread accurate information about atomic energy through national organizations.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "National Organization of Scientists",
+   "authors": [],
+   "department": "The Federation of Atomic Scientists",
+   "category": "News & Notes",
+   "leaf": 4,
+   "topics": [
+    "Scientists' Movement"
+   ],
+   "summary": "Reports moves toward a broader national organization of scientists following the formation of the Federation of Atomic Scientists.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "More on Senate Hearings",
+   "authors": [],
+   "department": "Congressional News",
+   "category": "News & Notes",
+   "leaf": 5,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Secrecy & Information",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Summarizes testimony by Goudsmit on the limited German atomic project and by Wigner and others on secrecy and control.",
+   "people": [
+    "S. A. Goudsmit",
+    "Eugene P. Wigner"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Conference With Press Representatives",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 5,
+   "topics": [
+    "Education & Public Opinion",
+    "Scientists' Movement"
+   ],
+   "summary": "Chicago scientists discuss with newsmen why the public has not taken the atomic bomb more seriously.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Science Section and Denver Conference Notes",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 5,
+   "topics": [
+    "Scientists' Movement",
+    "Education & Public Opinion"
+   ],
+   "summary": "Short notes on a science division of the Independent Citizens' Committee and a Denver conference on atomic energy's social implications.",
+   "people": [],
+   "mentions": [
+    "Harold C. Urey"
+   ]
+  }
+ ]
+}

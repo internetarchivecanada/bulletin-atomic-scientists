@@ -1,0 +1,389 @@
+{
+ "cover": "Should the military fund science?",
+ "about": "A symposium debates military support of American research, alongside the Soviet plan for atomic control, Lilienthal on running an international agency, Brodie's critique of service thinking and biologists' wartime role.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "Harrison Brown",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The Soviet Plan for Atomic Energy Control",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 2,
+   "topics": [
+    "Soviet Union",
+    "International Control"
+   ],
+   "summary": "Finds the first real Soviet plan a slow and grudging step toward control, but argues that negotiations should not be abandoned.",
+   "people": [],
+   "mentions": [
+    "Andrei A. Gromyko"
+   ]
+  },
+  {
+   "title": "Organization and Administration of the International Agency",
+   "authors": [
+    "David E. Lilienthal"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 4,
+   "topics": [
+    "International Control",
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Testimony comparing the Tennessee Valley Authority and Atomic Energy Commission with a proposed international agency, including a description of American atomic sites.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Critique of Army and Navy Thinking on the Atomic Bomb",
+   "authors": [
+    "Bernard Brodie"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 8,
+   "topics": [
+    "Military & Strategy",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Questions service assumptions about bomber losses, overseas bases, forces in being and research priorities.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Role of Biologists in Warfare",
+   "authors": [
+    "Kenneth V. Thimann"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Arms Race & Weapons",
+    "Science & Research Policy"
+   ],
+   "summary": "Surveys biologists' work in the Second World War, including plant killers, disease agents and toxins, and the implications for biological warfare.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "United Nations Atomic Energy News Review",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 14,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reviews a month of committee work on Soviet amendments and proposals, international ownership, research and the veto.",
+   "people": [],
+   "mentions": [
+    "Andrei A. Gromyko",
+    "Francois de Rose",
+    "Andrew G. L. McNaughton"
+   ]
+  },
+  {
+   "title": "Scientists Re-define Educational Aims",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 17,
+   "topics": [
+    "Scientists' Movement",
+    "World Government",
+    "Education & Public Opinion"
+   ],
+   "summary": "A scientists' committee reassesses the stalled talks a year after its first appeal and argues that lasting peace requires supranational government.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Prominent Britons Urge Attlee to Call Big Three Meeting",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 19,
+   "topics": [
+    "International Control",
+    "Europe & Other Nations",
+    "Soviet Union"
+   ],
+   "summary": "Two statements by British parliamentarians and scientists seeking a great-power conference on atomic control, with Prime Minister Attlee's reply.",
+   "people": [],
+   "mentions": [
+    "Clement Attlee",
+    "Ernest Bevin",
+    "Joseph Stalin",
+    "George C. Marshall"
+   ]
+  },
+  {
+   "title": "Soviet Proposals for Atomic Energy Control",
+   "authors": [
+    "Andrei A. Gromyko"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 20,
+   "topics": [
+    "Soviet Union",
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "Full text of the June 11 statement outlining an international control commission, its inspection rights and its recommendations to governments.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Military Support of American Science, a Danger?",
+   "authors": [
+    "Louis N. Ridenour"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 22,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "Argues that armed services money for basic research can safely be accepted as a stopgap until a civilian science foundation exists.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Military Mentality",
+   "authors": [
+    "Albert Einstein"
+   ],
+   "department": "Replies to Ridenour",
+   "category": "Articles",
+   "leaf": 24,
+   "topics": [
+    "Military & Strategy",
+    "Ethics & Religion"
+   ],
+   "summary": "Sees military funding as part of a wider habit of placing naked power above other concerns in American foreign policy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Science Should Be Kept Free",
+   "authors": [
+    "Philip Morrison"
+   ],
+   "department": "Replies to Ridenour",
+   "category": "Articles",
+   "leaf": 25,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy",
+    "Secrecy & Information"
+   ],
+   "summary": "Warns that military sponsorship is a large and dangerous intrusion that scientists must resist, citing Navy publicity about cosmic ray research.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Positive Program of Research for Peace",
+   "authors": [
+    "Aldous Huxley"
+   ],
+   "department": "Replies to Ridenour",
+   "category": "Articles",
+   "leaf": 26,
+   "topics": [
+    "Science & Research Policy",
+    "Ethics & Religion"
+   ],
+   "summary": "Proposes that resisting military research be matched by a positive programme directing science to human needs, above all food.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Seven Propositions of Professor Ridenour",
+   "authors": [
+    "Robert K. Merton"
+   ],
+   "department": "Replies to Ridenour",
+   "category": "Articles",
+   "leaf": 26,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "A sociologist examines Ridenour's claims about relations between scientists and the military and suggests testing them empirically.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "An Economist Views the Problem",
+   "authors": [
+    "Seymour E. Harris"
+   ],
+   "department": "Replies to Ridenour",
+   "category": "Articles",
+   "leaf": 27,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "Largely agrees that military money helps science, weighs its economic effects and suggests subsidies for the best pure scientists.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Facts and Values",
+   "authors": [
+    "William Y. Elliott"
+   ],
+   "department": "Replies to Ridenour",
+   "category": "Articles",
+   "leaf": 28,
+   "topics": [
+    "Science & Research Policy",
+    "Ethics & Religion",
+    "Military & Strategy"
+   ],
+   "summary": "Reviews the other replies and argues that the question turns on values and responsibilities in a dangerous world.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Dangers to Research, If Recognized, Can Be Avoided",
+   "authors": [
+    "Vannevar Bush"
+   ],
+   "department": "Replies to Ridenour",
+   "category": "Articles",
+   "leaf": 29,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy",
+    "Secrecy & Information"
+   ],
+   "summary": "Agrees with Ridenour that much military-funded basic research remains free and that the risks can be managed once recognized.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Armed Services Are Not Fit Almoners for Research",
+   "authors": [
+    "Norbert Wiener"
+   ],
+   "department": "Replies to Ridenour",
+   "category": "Articles",
+   "leaf": 29,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy",
+    "Ethics & Religion"
+   ],
+   "summary": "Objects to the services distributing research money, arguing that their purposes are at odds with free science.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Primary Influence Ignored",
+   "authors": [
+    "Douglas P. Adams"
+   ],
+   "department": "Replies to Ridenour",
+   "category": "Articles",
+   "leaf": 30,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "A short reply contending that the original forum overlooked an influence central to judging military support.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Subsidies Acceptable with Proper Safeguards",
+   "authors": [
+    "Donald Young"
+   ],
+   "department": "Replies to Ridenour",
+   "category": "Articles",
+   "leaf": 30,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Agrees that fears of military domination are overstated and argues the same case for support of the social sciences.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Office of Naval Research Discusses Ridenour's Views",
+   "authors": [
+    "Alan T. Waterman",
+    "Robert D. Conrad"
+   ],
+   "department": "Replies to Ridenour",
+   "category": "Articles",
+   "leaf": 31,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "Two naval research officials endorse Ridenour and describe their office's support as pioneering ground for a National Science Foundation.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

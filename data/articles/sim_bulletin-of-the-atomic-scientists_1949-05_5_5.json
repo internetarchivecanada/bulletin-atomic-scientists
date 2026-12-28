@@ -1,0 +1,215 @@
+{
+ "cover": "The Soviet purge of genetics",
+ "about": "Largely devoted to Lysenkoism and the suppression of genetics in the Soviet Union, with commentaries by geneticists, plus United Nations and Washington reports.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The Purge of Genetics in the Soviet Union",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy",
+    "Secrecy & Information"
+   ],
+   "summary": "Condemns the Soviet destruction of genetics as science bent to political dogma and draws warnings for scientific freedom elsewhere.",
+   "people": [
+    "Trofim D. Lysenko"
+   ],
+   "mentions": [
+    "H. J. Muller",
+    "Richard B. Goldschmidt",
+    "Nikolai Vavilov"
+   ]
+  },
+  {
+   "title": "History of the Genetics Conflict",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "Traces the dispute from its ideological roots through the 1948 Moscow sessions, Lysenko's address, the debate and the resulting decrees.",
+   "people": [
+    "Trofim D. Lysenko"
+   ],
+   "mentions": [
+    "Nikolai Vavilov",
+    "Ivan V. Michurin",
+    "Charles Darwin",
+    "P. M. Zhukovsky"
+   ]
+  },
+  {
+   "title": "Dogma or Opportunism?",
+   "authors": [
+    "Sewall Wright"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "Asks whether Russia's turn against genetics stems from a real clash with Marxist doctrine or from political opportunism.",
+   "people": [
+    "Trofim D. Lysenko"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Motives for the Purge",
+   "authors": [
+    "L. C. Dunn"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "Considers why the Soviet authorities backed Lysenko's attack on genetics and what it shows about the climate of thought there.",
+   "people": [
+    "Trofim D. Lysenko"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Genetics and Agriculture",
+   "authors": [
+    "Karl Sax"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "Tests Lysenko's claims against what genetics has achieved in agriculture.",
+   "people": [
+    "Trofim D. Lysenko"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "The Suppression of a Science",
+   "authors": [
+    "Theodosius Dobzhansky"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "Tells how genetics rose in the Soviet Union and was then destroyed under Lysenko.",
+   "people": [
+    "Trofim D. Lysenko",
+    "Nikolai Vavilov"
+   ],
+   "mentions": [
+    "Ivan V. Michurin"
+   ]
+  },
+  {
+   "title": "Lysenko's Experiments",
+   "authors": [
+    "M. B. Crane"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "A plant breeder examines the evidence offered for Lysenko's claims and finds no proof that acquired characters are inherited.",
+   "people": [
+    "Trofim D. Lysenko"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Research and Politics",
+   "authors": [
+    "Richard B. Goldschmidt"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 21,
+   "topics": [
+    "Science & Research Policy",
+    "Soviet Union"
+   ],
+   "summary": "Warns that large-scale organized research and political interference endanger the scientific spirit, with Soviet biology as the sharpest example.",
+   "people": [],
+   "mentions": [
+    "Trofim D. Lysenko",
+    "Paul Kammerer"
+   ]
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Francis W. Carpenter"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 28,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reports the Atomic Energy Commission's session at Lake Success and the continuing deadlock with the Soviet Union.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Washington Notes",
+   "authors": [
+    "Anne Wilson Marks"
+   ],
+   "department": "Washington Notes",
+   "category": "Articles",
+   "leaf": 29,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Secrecy & Information",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Surveys atomic news from Washington, including arguments in Congress over how much information about the program should be released.",
+   "people": [],
+   "mentions": [
+    "Edwin C. Johnson",
+    "George H. Mahon"
+   ]
+  }
+ ]
+}

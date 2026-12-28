@@ -1,0 +1,187 @@
+{
+ "cover": "Scientists back the McMahon bill",
+ "about": "Presents the federation's Senate testimony for the McMahon bill, continues the control series with gaseous diffusion plants, and surveys world uranium and the new UN commission.",
+ "masthead": [],
+ "articles": [
+  {
+   "title": "The Atomic Scientists Back the McMahon Bill",
+   "authors": [
+    "Harrison Davies"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 0,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "Science & Research Policy"
+   ],
+   "summary": "Federation testimony before the Senate committee supports S. 1717 and discusses its provisions for research, reports and administration.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "International Control and the National Security",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "International Control",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Argues that only international control and an end to war can bring security, and that the McMahon bill helps toward that goal.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Control Problems: 3. Control of a Gaseous Diffusion Plant",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 0,
+   "topics": [
+    "International Control",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Condensing Benedict's analysis, considers how inspectors could detect secret diffusion plants and limit diversion of uranium 235 from known ones.",
+   "people": [
+    "Manson Benedict"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Senate Hearings on Atomic Energy",
+   "authors": [],
+   "department": "Congressional News",
+   "category": "News & Notes",
+   "leaf": 2,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Summarizes further testimony before the Senate committee, including Secretary of the Interior Harold Ickes on the McMahon bill.",
+   "people": [],
+   "mentions": [
+    "Harold L. Ickes"
+   ]
+  },
+  {
+   "title": "The Atomic Scientists and the Federation of American Scientists",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "Scientists' Movement"
+   ],
+   "summary": "Reports the first council of the broader federation and explains why atomic project scientists keep a separate organization focused on international control.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Distribution of Uranium in Nature",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 5,
+   "topics": [
+    "Raw Materials & Industry",
+    "International Control"
+   ],
+   "summary": "Estimates how much uranium the earth holds, how accessible it is, and what that means for hiding large mining operations.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "UNO Creates Atomic Energy Commission",
+   "authors": [],
+   "department": "International News",
+   "category": "Documents & Statements",
+   "leaf": 6,
+   "topics": [
+    "United Nations",
+    "International Control"
+   ],
+   "summary": "Reports the General Assembly vote creating the commission and prints remarks by Attlee, Masaryk, Byrnes, Connally and others.",
+   "people": [],
+   "mentions": [
+    "Clement Attlee",
+    "Jan Masaryk",
+    "James F. Byrnes",
+    "Tom Connally"
+   ]
+  },
+  {
+   "title": "Emery Reves on World Government",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 6,
+   "topics": [
+    "World Government",
+    "Education & Public Opinion"
+   ],
+   "summary": "Reports two Chicago meetings at which Emery Reves lectured and led discussion on world government.",
+   "people": [
+    "Emery Reves"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Groups Now Studying Atomic Energy Control Problems",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 7,
+   "topics": [
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "Lists the United Nations, State Department, War Department and scientists' bodies now studying control mechanisms.",
+   "people": [],
+   "mentions": [
+    "Dean Acheson",
+    "David E. Lilienthal",
+    "J. Robert Oppenheimer",
+    "Chester I. Barnard",
+    "Leslie R. Groves",
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "News of Scientists' Organizations",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 7,
+   "topics": [
+    "Scientists' Movement",
+    "Ethics & Religion"
+   ],
+   "summary": "Notes officers elected by the Federation of American Scientists and a planned Chicago conference with religious leaders.",
+   "people": [],
+   "mentions": [
+    "Warren C. Johnson"
+   ]
+  },
+  {
+   "title": "Senate Hearings: Secretary of the Navy",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 7,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Military & Strategy"
+   ],
+   "summary": "Summarizes Navy Secretary James Forrestal's testimony before the Senate committee.",
+   "people": [
+    "James Forrestal"
+   ],
+   "mentions": []
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "cover": "Condon under attack; German science disputed",
+ "about": "Condon answers loyalty insinuations; von Laue, Morrison and Goudsmit dispute German wartime science. Also AEC research plans, Harwell, clearance procedures, nuclear power economics, Lords debates, UN talks and air strategy.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Kenneth S. Cole",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Samuel A. Goudsmit",
+   "role": "Editorial Board"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Scientists and the Government: Dr. Condon Writes to Senator Hickenlooper",
+   "authors": [
+    "Edward U. Condon"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 0,
+   "topics": [
+    "Security & Loyalty",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Condon protests House Un-American Activities Committee insinuations about his loyalty and describes the harm such attacks do to scientists in government service.",
+   "people": [
+    "Edward U. Condon"
+   ],
+   "mentions": [
+    "Bourke B. Hickenlooper"
+   ]
+  },
+  {
+   "title": "The Physicist and the Future Development of Atomic Energy",
+   "authors": [
+    "Robert F. Bacher"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Atomic Energy Commission",
+    "Science & Research Policy",
+    "Secrecy & Information"
+   ],
+   "summary": "Commissioner Bacher discusses the physicist's new responsibility, secrecy around fission research and the Commission's priorities in materials, weapons and reactors.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Wartime Activities of German Scientists",
+   "authors": [
+    "Max von Laue"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 6,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy",
+    "Europe & Other Nations"
+   ],
+   "summary": "Von Laue objects to Philip Morrison's review of Alsos and defends German physicists against the charge of serving the military unforgivably.",
+   "people": [],
+   "mentions": [
+    "Philip Morrison",
+    "Samuel A. Goudsmit"
+   ]
+  },
+  {
+   "title": "A Reply to Dr. von Laue",
+   "authors": [
+    "Philip Morrison"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 7,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy",
+    "Europe & Other Nations"
+   ],
+   "summary": "Morrison regrets disagreeing but maintains that German scientists who knowingly worked for the armed services advanced the Nazi cause and remain open to indictment.",
+   "people": [
+    "Max von Laue"
+   ],
+   "mentions": [
+    "Samuel A. Goudsmit",
+    "Heinrich Himmler"
+   ]
+  },
+  {
+   "title": "Comment by the Editor",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 7,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy",
+    "World Government"
+   ],
+   "summary": "The editorial urges restraint toward German colleagues and argues scientists everywhere must help build a world community that replaces national anarchy.",
+   "people": [
+    "Max von Laue",
+    "Philip Morrison"
+   ],
+   "mentions": [
+    "Albert Einstein",
+    "Johannes Stark"
+   ]
+  },
+  {
+   "title": "Die Geschichte der Atombombe",
+   "authors": [
+    "Victor F. Weisskopf"
+   ],
+   "department": "",
+   "category": "Book Reviews",
+   "leaf": 8,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Weisskopf praises Hans Thirring's lucid Austrian account of the bomb for educated lay readers and hopes it will be translated into English.",
+   "people": [
+    "Hans Thirring"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Our Task in Germany",
+   "authors": [
+    "Samuel A. Goudsmit"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 9,
+   "topics": [
+    "Science & Research Policy",
+    "Ethics & Religion",
+    "Europe & Other Nations"
+   ],
+   "summary": "Goudsmit argues American scientists should take a more positive interest in German colleagues to foster democratic attitudes and restore international scientific cooperation.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Work of the Harwell Establishment",
+   "authors": [
+    "H. W. B. Skinner"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Europe & Other Nations",
+    "Science & Research Policy",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Skinner describes the founding, facilities, reactors and research plans of the British atomic energy laboratory at Harwell.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Energy in the News",
+   "authors": [],
+   "department": "Atomic Energy in the News",
+   "category": "News & Notes",
+   "leaf": 13,
+   "topics": [
+    "Atomic Energy Commission",
+    "Science & Research Policy",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Items including Commission statements on a physical science fellowship program and published material on isotope distribution.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Loyalty Clearance Procedures in Research Laboratories",
+   "authors": [
+    "Committee on Secrecy and Clearance, Federation of American Scientists"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 14,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy"
+   ],
+   "summary": "A preliminary survey of laboratory directors examines how clearance and loyalty determinations work and how they affect scientists' employment.",
+   "people": [],
+   "mentions": [
+    "S. H. Bauer",
+    "Hans A. Bethe",
+    "Philip Morrison",
+    "P. J. W. Debye"
+   ]
+  },
+  {
+   "title": "Nuclear Fission as a Source of Power",
+   "authors": [
+    "John R. Menke"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Menke estimates the economics of nuclear electricity, covering fission and breeding, uranium resources and likely costs compared with coal and hydropower.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The House of Lords Debates International Control",
+   "authors": [
+    "Edward A. Shils"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 25,
+   "topics": [
+    "International Control",
+    "Europe & Other Nations",
+    "United Nations"
+   ],
+   "summary": "Shils reports from London on a gloomy February Lords debate that showed helplessness about reaching international control of the bomb.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 28,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Kihss reports February debates on inspection, including China's disclosure of a 1946 Soviet expert's agreement that managerial control was needed.",
+   "people": [],
+   "mentions": [
+    "H. R. Wei",
+    "Vassily A. Tarasenko"
+   ]
+  },
+  {
+   "title": "New Strategic Concept of Defense of U.S.",
+   "authors": [
+    "President's Air Policy Commission"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 30,
+   "topics": [
+    "Military & Strategy",
+    "Arms Race & Weapons",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "A digest of the Finletter Commission report, which makes air power and an atomic counteroffensive force the core of American defense.",
+   "people": [],
+   "mentions": [
+    "Thomas K. Finletter"
+   ]
+  }
+ ]
+}

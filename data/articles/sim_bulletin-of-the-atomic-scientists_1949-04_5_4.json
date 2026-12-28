@@ -1,0 +1,201 @@
+{
+ "cover": "Science, Los Alamos and biological warfare",
+ "about": "Lilienthal on science and the human spirit, a portrait of Los Alamos, Forrestal on biological warfare, British views on scientific freedom, civil defense planning and more of the AEC report.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Science and the Spirit of Man",
+   "authors": [
+    "David E. Lilienthal"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "Ethics & Religion",
+    "Peaceful Uses & Power",
+    "Education & Public Opinion"
+   ],
+   "summary": "Argues, drawing on the Tennessee Valley Authority experience, that technology directed to human welfare can strengthen the free spirit.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Los Alamos Scientific Laboratory",
+   "authors": [
+    "J. H. Manley"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Atomic Energy Commission",
+    "Science & Research Policy",
+    "Arms Race & Weapons"
+   ],
+   "summary": "The laboratory's technical associate director describes its origins, functions, research program and policies.",
+   "people": [],
+   "mentions": [
+    "Farrington Daniels"
+   ]
+  },
+  {
+   "title": "Secretary Forrestal's Statement on Biological Warfare",
+   "authors": [
+    "James Forrestal"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 7,
+   "topics": [
+    "Arms Race & Weapons",
+    "Military & Strategy"
+   ],
+   "summary": "The Defense Secretary describes what biological weapons could and could not do and the limits on deliberately spreading epidemics.",
+   "people": [],
+   "mentions": [
+    "George W. Merck"
+   ]
+  },
+  {
+   "title": "Freedom of Science",
+   "authors": [
+    "R. E. Peierls",
+    "Henry Dale"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 9,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy",
+    "Soviet Union"
+   ],
+   "summary": "Conference remarks on scientists' divided obligations under secrecy and on threats to scientific freedom, including the fate of Vavilov in the Soviet Union.",
+   "people": [],
+   "mentions": [
+    "Nikolai Vavilov",
+    "E. U. Condon"
+   ]
+  },
+  {
+   "title": "Joliot-Curie and the Atomic Secrets",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 12,
+   "topics": [
+    "Secrecy & Information",
+    "Europe & Other Nations",
+    "Security & Loyalty"
+   ],
+   "summary": "Presents Joliot-Curie's speech denying that French atomic secrets would pass to Moscow, with British Economist commentary on the questions France's first pile raises.",
+   "people": [
+    "Frederic Joliot-Curie"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Planning for Civil Defense",
+   "authors": [
+    "Russell J. Hopley"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Military & Strategy"
+   ],
+   "summary": "A condensed speech outlining the civil defense plan in the report Hopley's office prepared for the Secretary of Defense.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "James Forrestal"
+   ]
+  },
+  {
+   "title": "Chart: AEC Organization",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 15,
+   "topics": [
+    "Atomic Energy Commission"
+   ],
+   "summary": "A chart of the Atomic Energy Commission's organization, with its advisory committees and the Joint Congressional Committee.",
+   "people": [],
+   "mentions": [
+    "David E. Lilienthal",
+    "Robert F. Bacher",
+    "Sumner T. Pike",
+    "Lewis L. Strauss"
+   ]
+  },
+  {
+   "title": "AEC Fifth Semiannual Report",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 17,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power",
+    "Security & Loyalty"
+   ],
+   "summary": "Continues the Commission's report, covering biology and medicine, public and technical information services, and security.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Letter to the Editors",
+   "authors": [
+    "Zenas L. Potter"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 30,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Civil Defense & Dispersal",
+    "Arms Race & Weapons"
+   ],
+   "summary": "A reader objects that articles by Brues and Brodie understate atomic dangers, especially bombs smuggled into cities or detonated off the coasts.",
+   "people": [],
+   "mentions": [
+    "Austin M. Brues",
+    "Bernard Brodie",
+    "David E. Lilienthal",
+    "Leslie R. Groves",
+    "David Bradley"
+   ]
+  },
+  {
+   "title": "No Place to Hide",
+   "authors": [
+    "Austin M. Brues"
+   ],
+   "department": "",
+   "category": "Book Reviews",
+   "leaf": 31,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Education & Public Opinion"
+   ],
+   "summary": "A review praising David Bradley's vivid Bikini log while cautioning that readers may draw an unbalanced picture of radioactivity's dangers.",
+   "people": [
+    "David Bradley"
+   ],
+   "mentions": []
+  }
+ ]
+}

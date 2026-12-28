@@ -1,0 +1,254 @@
+{
+ "cover": "Debating Blackett's book on atomic strategy",
+ "about": "Several responses, including one from Pravda, to P. M. S. Blackett's book on the bomb, plus Congress and the atom, industry's role, British scientists and AEC clearance criteria.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Military and Political Consequences of Atomic Energy: Some Views on Blackett's Book",
+   "authors": [
+    "Edward A. Shils"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "Military & Strategy"
+   ],
+   "summary": "After an editorial introduction to the symposium, Shils faults Blackett's political argument as a skilled but one-sided defence of Soviet policy.",
+   "people": [
+    "P. M. S. Blackett"
+   ],
+   "mentions": [
+    "Andrei Vyshinsky"
+   ]
+  },
+  {
+   "title": "Blackett's Analysis of the Bomb",
+   "authors": [
+    "Philip Morrison"
+   ],
+   "department": "",
+   "category": "Book Reviews",
+   "leaf": 4,
+   "topics": [
+    "Military & Strategy",
+    "The Bomb & Its Effects",
+    "International Control"
+   ],
+   "summary": "A sympathetic review of Blackett's case that atomic bombs will not be decisive soon, urging scientists to work as dampers on the cold war.",
+   "people": [
+    "P. M. S. Blackett"
+   ],
+   "mentions": [
+    "David E. Lilienthal"
+   ]
+  },
+  {
+   "title": "Comment on Blackett's Book",
+   "authors": [
+    "Brien McMahon"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 7,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "Military & Strategy"
+   ],
+   "summary": "The Joint Committee chairman argues that Blackett's own figures strengthen fear of the bomb and that the Iron Curtain obstructs effective control.",
+   "people": [
+    "P. M. S. Blackett"
+   ],
+   "mentions": [
+    "Vyacheslav Molotov",
+    "Andrei Vyshinsky",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "An English Scientist Exposes Atomic Diplomacy",
+   "authors": [
+    "M. Marinin"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 10,
+   "topics": [
+    "Soviet Union",
+    "International Control"
+   ],
+   "summary": "Translated passages from a Pravda review praising Blackett for exposing the Baruch Plan as American atomic diplomacy and backing the Soviet position.",
+   "people": [
+    "P. M. S. Blackett"
+   ],
+   "mentions": [
+    "Bernard M. Baruch"
+   ]
+  },
+  {
+   "title": "Congress and the Atom",
+   "authors": [
+    "Herbert S. Marks"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "Secrecy & Information"
+   ],
+   "summary": "A former AEC general counsel examines how Congress can hold the Commission accountable when secrecy limits hearings, transcripts and reports.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News Notes: Hafstad Heads Reactor Development; Ship Reactor",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 14,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Reports Lawrence Hafstad's appointment to direct AEC reactor development and a Westinghouse contract to build a ship propulsion reactor.",
+   "people": [],
+   "mentions": [
+    "Lawrence R. Hafstad"
+   ]
+  },
+  {
+   "title": "Chemical Aspects of the Atomic Energy Problem",
+   "authors": [
+    "F. H. Spedding"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "Science & Research Policy",
+    "Peaceful Uses & Power",
+    "Secrecy & Information"
+   ],
+   "summary": "A Manhattan Project chemist surveys the chemical problems of atomic work, warns against excessive secrecy and imagines converting nuclear energy directly into electricity.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Report of AEC Industrial Advisory Group",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 18,
+   "topics": [
+    "Atomic Energy Commission",
+    "Raw Materials & Industry",
+    "Secrecy & Information"
+   ],
+   "summary": "A condensed report recommending ways to widen industrial participation in atomic development, including better information, training and contracting.",
+   "people": [],
+   "mentions": [
+    "James W. Parker",
+    "Robert E. Wilson",
+    "Walter Cisler"
+   ]
+  },
+  {
+   "title": "AEC Reply to Industrial Advisors",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 23,
+   "topics": [
+    "Atomic Energy Commission",
+    "Raw Materials & Industry"
+   ],
+   "summary": "The Commission's letter thanks the advisory group and comments on its recommendations for bringing more of industry into the atomic program.",
+   "people": [],
+   "mentions": [
+    "David E. Lilienthal",
+    "James W. Parker"
+   ]
+  },
+  {
+   "title": "British Atomic Scientists Annual Conference",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 24,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Military & Strategy",
+    "International Control"
+   ],
+   "summary": "Excerpts from a London conference on peaceful applications, strategy and international control, with contributions from Blackett, Mott and others.",
+   "people": [],
+   "mentions": [
+    "Rudolf Peierls",
+    "P. M. S. Blackett",
+    "N. F. Mott"
+   ]
+  },
+  {
+   "title": "AEC Criteria for Security Clearance",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 29,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission"
+   ],
+   "summary": "The Commission's official statement listing the kinds of derogatory information that may count against clearance, divided into two categories of seriousness.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Lang's Early Tales of the Atomic Age",
+   "authors": [
+    "Edward Teller"
+   ],
+   "department": "",
+   "category": "Book Reviews",
+   "leaf": 31,
+   "topics": [
+    "Education & Public Opinion"
+   ],
+   "summary": "Teller reviews Daniel Lang's New Yorker pieces, finding wit and some understanding but little of the bomb project's early history.",
+   "people": [
+    "Daniel Lang"
+   ],
+   "mentions": [
+    "Carl Van Doren",
+    "Enrico Fermi"
+   ]
+  },
+  {
+   "title": "News Notes: Plutonium Process Survey and Radioisotope Training",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 31,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Du Pont will survey plutonium chemical processes, and two foreign scientists have been admitted to radioisotope training at Oak Ridge.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

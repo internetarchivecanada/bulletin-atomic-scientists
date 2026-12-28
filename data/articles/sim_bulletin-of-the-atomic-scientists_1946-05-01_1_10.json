@@ -1,0 +1,280 @@
+{
+ "cover": "The Franck report, before Hiroshima",
+ "about": "Publishes the June 1945 report to the Secretary of War, with Joliot on secrecy, bomb damage, the Acheson plan and British news.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Before Hiroshima",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "The Bomb & Its Effects",
+    "International Control"
+   ],
+   "summary": "Introduces the newly released 1945 report in which Chicago scientists advised against surprise use of the bomb on Japan.",
+   "people": [
+    "James Franck"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "A Report to the Secretary of War, June 1945",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 1,
+   "topics": [
+    "Arms Race & Weapons",
+    "International Control",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "The Franck committee warns of an arms race and urges a demonstration in an uninhabited place and international control rather than surprise attack.",
+   "people": [],
+   "mentions": [
+    "James Franck"
+   ]
+  },
+  {
+   "title": "France and Atomic Energy",
+   "authors": [
+    "Frédéric Joliot"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Europe & Other Nations",
+    "Secrecy & Information",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Joliot recalls France's early nuclear research and warns that secrecy would slow science and lead to a race in secret weapons.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Bomb Damage: Japan and USA",
+   "authors": [
+    "Robert E. Marshak",
+    "Eldred C. Nelson",
+    "Leonard I. Schiff"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 5,
+   "topics": [
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Physicists explain the heat, blast and radiation of an atomic explosion and compare likely damage to Japanese and American cities.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Russia and the State Department Report",
+   "authors": [
+    "George Fielding Eliot"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 7,
+   "topics": [
+    "Soviet Union",
+    "International Control"
+   ],
+   "summary": "Eliot questions whether the plan's legal concepts of ownership and licensing can mean the same thing to the Soviet Union and the West.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "UN Atomic Commission Almost Complete",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 7,
+   "topics": [
+    "United Nations"
+   ],
+   "summary": "Notes that the twelve-member commission is nearly filled but has not yet met.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Applied Science Restricted in Germany",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 7,
+   "topics": [
+    "Europe & Other Nations",
+    "Science & Research Policy"
+   ],
+   "summary": "Reports an Allied Control Council law placing strict limits on German research.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Physics and Politics",
+   "authors": [
+    "Charles E. Merriam"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "World Government",
+    "Ethics & Religion"
+   ],
+   "summary": "Merriam argues that the atomic age requires world government, a bill of rights and planned peaceful development, with self-government preserved.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "League of Women Voters Puts Atomic Energy First",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 10,
+   "topics": [
+    "Education & Public Opinion",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Reports the League giving control of atomic energy priority over other questions.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "International Bureau of Nuclear Standards",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "International Control",
+    "Science & Research Policy"
+   ],
+   "summary": "Proposes an early international bureau to agree on constants, measurements and procedures on which inspection can rest.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Use of Atom Bomb Assailed by Sheen",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 11,
+   "topics": [
+    "Ethics & Religion",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Reports Msgr. Sheen's sermon condemning the bombing of Hiroshima as contrary to moral law.",
+   "people": [
+    "Fulton J. Sheen"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "British Research Plans and Thorium and Uranium Supplies",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 12,
+   "topics": [
+    "Europe & Other Nations",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Reviews House of Commons debate on British atomic research and control of uranium and thorium deposits.",
+   "people": [],
+   "mentions": [
+    "Clement Attlee",
+    "Raymond Blackburn"
+   ]
+  },
+  {
+   "title": "Chairman of American Chemical Society Calls for International Cooperation of Scientists",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 13,
+   "topics": [
+    "Scientists' Movement",
+    "Secrecy & Information"
+   ],
+   "summary": "W. A. Noyes appeals for free speech and travel for scientists and for international congresses in the United States.",
+   "people": [
+    "W. Albert Noyes Jr."
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Kansas Meetings",
+   "authors": [
+    "Lyle B. Borst"
+   ],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 13,
+   "topics": [
+    "Education & Public Opinion"
+   ],
+   "summary": "Borst describes a tour in which scientists and University of Kansas faculty held public meetings on atomic energy in eight cities.",
+   "people": [],
+   "mentions": [
+    "Hilden Gibson"
+   ]
+  },
+  {
+   "title": "Science and Research in the Liberated Countries",
+   "authors": [
+    "J. A. Simpson"
+   ],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 14,
+   "topics": [
+    "Europe & Other Nations",
+    "Science & Research Policy"
+   ],
+   "summary": "Simpson relays an account of the conditions and needs of research in liberated Europe.",
+   "people": [],
+   "mentions": [
+    "Holbrook MacNielle"
+   ]
+  },
+  {
+   "title": "Council of Federation of American Scientists Meets",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 15,
+   "topics": [
+    "Scientists' Movement"
+   ],
+   "summary": "Reports the Pittsburgh council meeting and its resolutions on legislation and the State Department report.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Members of Federation of American Scientists and Local Associations",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 15,
+   "topics": [
+    "Scientists' Movement"
+   ],
+   "summary": "Lists member groups and describes newer associations at Michigan and Cornell.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

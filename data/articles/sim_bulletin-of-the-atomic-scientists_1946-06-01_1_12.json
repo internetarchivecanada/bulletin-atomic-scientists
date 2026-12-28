@@ -1,0 +1,205 @@
+{
+ "cover": "The case for an Atomic Development Authority",
+ "about": "Ahead of the United Nations commission, Oppenheimer, Teller, British scientists, Rabinowitch and Inglis weigh control plans, with Kamen on tracers in biology.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The International Control of Atomic Energy",
+   "authors": [
+    "J. Robert Oppenheimer"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 0,
+   "topics": [
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "Oppenheimer argues that regulation and threats of retaliation are inadequate and that a cooperative development authority could make control work.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Suggested Amendment to the Acheson Report",
+   "authors": [
+    "Edward Teller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "International Control"
+   ],
+   "summary": "Teller proposes letting each country send protected agents anywhere to investigate threats, with citizens obliged to inform them.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Memo to the UN Atomic Energy Commission",
+   "authors": [
+    "Atomic Scientists Committee of Great Britain"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 5,
+   "topics": [
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "British scientists assess possible control schemes, inspection and ways to build international confidence.",
+   "people": [],
+   "mentions": [
+    "P. M. S. Blackett"
+   ]
+  },
+  {
+   "title": "The Application of Isotopes to Biology",
+   "authors": [
+    "Martin D. Kamen"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Science & Research Policy"
+   ],
+   "summary": "Explains how radioactive and stable isotope tracers are opening up problems in biochemistry and physiology.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "UN Atomic Energy Commission Called Together",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 10,
+   "topics": [
+    "United Nations"
+   ],
+   "summary": "Reports that the commission will hold its first open meeting on June 14.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The McMahon Committee Hearings on International Control Delayed",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 10,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "International Control"
+   ],
+   "summary": "Notes postponement of the Senate committee's planned hearings.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "McMahon Bill Passes the Senate",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 10,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Reports the Senate's sudden voice vote passing the domestic atomic energy bill on June 1.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "Acheson Report and Chicago Draft Convention",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "Rabinowitch compares the two plans' scope, inspection and stages, including where scientists doubt their safeguards.",
+   "people": [],
+   "mentions": [
+    "Quincy Wright",
+    "Edward Teller"
+   ]
+  },
+  {
+   "title": "The ADA and the Veto Power",
+   "authors": [
+    "David R. Inglis"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Inglis cautions scientists against political naivete and considers how the veto bears on the proposed authority.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "New Executive Committee of the Atomic Scientists of Chicago",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 14,
+   "topics": [
+    "Scientists' Movement"
+   ],
+   "summary": "Announces the committee succeeding the organization's first six-month executive.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Soviet Comment on American Atomic Policy",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "Soviet Union",
+    "Military & Strategy",
+    "International Control"
+   ],
+   "summary": "Summarizes an article in New Times accusing American military and industrial interests of using atomic energy for diplomatic pressure.",
+   "people": [],
+   "mentions": [
+    "M. Rubinstein"
+   ]
+  },
+  {
+   "title": "Louis B. Slotin",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 15,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "Mourns the physicist, who died on May 30.",
+   "people": [
+    "Louis B. Slotin"
+   ],
+   "mentions": []
+  }
+ ]
+}

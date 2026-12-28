@@ -1,0 +1,221 @@
+{
+ "cover": "Urey's alternative and the Lilienthal vote",
+ "about": "Harold Urey proposes a federal union of democracies as the atomic talks stall, with reports from Japan, a public opinion survey, War Department thinking, the world government movement and the Senate debate on Lilienthal.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Harrison Brown",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Let's Have Clear Thinking",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 2,
+   "topics": [
+    "International Control",
+    "U.S. Politics & Legislation",
+    "Soviet Union"
+   ],
+   "summary": "Attacks muddled slogans from both right and left about the atomic secret and the Baruch plan, urging policy based on facts.",
+   "people": [],
+   "mentions": [
+    "Robert A. Taft",
+    "Henry A. Wallace",
+    "Bernard M. Baruch",
+    "David E. Lilienthal"
+   ]
+  },
+  {
+   "title": "An Alternative Course for the Control of Atomic Energy",
+   "authors": [
+    "Harold C. Urey"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "World Government",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Concluding that agreement with the Soviet Union is unlikely, proposes a federal union of democratic nations as another route to security.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "With the Atomic Bomb Casualty Commission in Japan",
+   "authors": [
+    "Austin M. Brues"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Europe & Other Nations",
+    "Science & Research Policy"
+   ],
+   "summary": "Impressions from two months in Japan of its people and scientists and of lasting effects of the bombs, including radiation injury and keloids.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Japanese Scientist Describes the Destruction of His Cyclotrons",
+   "authors": [
+    "Yoshio Nishina"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 10,
+   "topics": [
+    "Europe & Other Nations",
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "A contemporary memorandum recording how occupation forces wrecked the cyclotrons at Tokyo's Institute of Physical and Chemical Research.",
+   "people": [],
+   "mentions": [
+    "Paul S. Henshaw"
+   ]
+  },
+  {
+   "title": "How the American People Feel About the Atomic Bomb",
+   "authors": [
+    "Sylvia Eberhart"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "Education & Public Opinion",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Survey findings show wide awareness of the bomb but limited understanding of international control and little sense of personal responsibility.",
+   "people": [],
+   "mentions": [
+    "Leonard S. Cottrell Jr."
+   ]
+  },
+  {
+   "title": "War Department Thinking on the Atomic Bomb",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 15,
+   "topics": [
+    "Military & Strategy",
+    "Civil Defense & Dispersal",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Full text of an Army report on the bomb's effect on national security, covering international control, surprise attack, strategic bombing, dispersal and balanced forces.",
+   "people": [],
+   "mentions": [
+    "Bernard Brodie"
+   ]
+  },
+  {
+   "title": "The World Government Movement in the United States",
+   "authors": [
+    "Harrison Brown"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 21,
+   "topics": [
+    "World Government",
+    "Education & Public Opinion"
+   ],
+   "summary": "Surveys the leading American organizations campaigning for world government, their differing approaches and their efforts to combine.",
+   "people": [],
+   "mentions": [
+    "Robert Lee Humber"
+   ]
+  },
+  {
+   "title": "The Senate Debates Mr. Lilienthal's Confirmation",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 23,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "International Control"
+   ],
+   "summary": "Extracts from the floor debate before the Senate confirmed Lilienthal, touching on military control, the Acheson-Lilienthal report and relations with Russia.",
+   "people": [
+    "David E. Lilienthal"
+   ],
+   "mentions": [
+    "Owen Brewster",
+    "Robert A. Taft",
+    "Brien McMahon",
+    "Leslie R. Groves"
+   ]
+  },
+  {
+   "title": "Explaining Atoms to People",
+   "authors": [
+    "Harrison Brown"
+   ],
+   "department": "Books",
+   "category": "Book Reviews",
+   "leaf": 28,
+   "topics": [
+    "Education & Public Opinion",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Reviews popular books on nuclear physics and argues that citizens need not master the science before judging the political questions.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "UN Atomic Energy News",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "UN Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 29,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reports April's closed sessions of the Atomic Energy Commission and its committees, including questioning of Gromyko about Soviet ideas of inspection.",
+   "people": [],
+   "mentions": [
+    "Andrei A. Gromyko"
+   ]
+  }
+ ]
+}

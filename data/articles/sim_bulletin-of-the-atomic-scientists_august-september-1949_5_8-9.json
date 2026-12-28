@@ -1,0 +1,258 @@
+{
+ "cover": "Hickenlooper's investigation of the AEC",
+ "about": "Extensive testimony from the congressional inquiry into the Atomic Energy Commission, with a memorial to co-editor H. H. Goldsmith, essays on scientific freedom and United Nations negotiations.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Hyman H. Goldsmith",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 3,
+   "topics": [
+    "Scientists' Movement"
+   ],
+   "summary": "A memorial to the Bulletin's initiator and co-editor, who died in an accident on August 7, 1949.",
+   "people": [
+    "H. H. Goldsmith"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "How Not to Investigate the Atomic Energy Commission",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 4,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Security & Loyalty"
+   ],
+   "summary": "Judges Senator Hickenlooper's campaign against Lilienthal a painful failure and calls for his replacement on the Joint Committee.",
+   "people": [
+    "Bourke B. Hickenlooper"
+   ],
+   "mentions": [
+    "David E. Lilienthal"
+   ]
+  },
+  {
+   "title": "Freedom for Science: An Appeal for Action",
+   "authors": [
+    "Julian Huxley"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "Science & Research Policy",
+    "Security & Loyalty",
+    "Soviet Union"
+   ],
+   "summary": "Argues that science has an autonomy of its own that must be defended against political control and secrecy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "AEC Advisory Committee Statement on Fellowships",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 7,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission",
+    "Science & Research Policy"
+   ],
+   "summary": "The General Advisory Committee strongly opposes requiring FBI investigation and clearance for all holders of AEC fellowships.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Freedom of Science and the Universal Declaration of Human Rights",
+   "authors": [
+    "Bart J. Bok"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "Science & Research Policy",
+    "Security & Loyalty",
+    "Scientists' Movement"
+   ],
+   "summary": "Proposes ways scientists can defend freedom, drawing on the UN declaration and a revision of a draft charter for scientists.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Washington Notes",
+   "authors": [
+    "Anne Wilson Marks"
+   ],
+   "department": "Washington Notes",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "Science & Research Policy"
+   ],
+   "summary": "Reports from Washington on the fellowship restrictions debated in Congress and the continuing fight over the Commission.",
+   "people": [],
+   "mentions": [
+    "Wayne Morse",
+    "Bourke B. Hickenlooper"
+   ]
+  },
+  {
+   "title": "The Great Inquiry: Testimony at AEC Hearings",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 18,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Security & Loyalty"
+   ],
+   "summary": "Condensed hearings on personnel turnover, emergency clearances, the Mr. A case and isotope shipments abroad.",
+   "people": [],
+   "mentions": [
+    "David E. Lilienthal",
+    "Bourke B. Hickenlooper",
+    "Joseph Volpe Jr.",
+    "Lewis L. Strauss",
+    "Henry D. Smyth"
+   ]
+  },
+  {
+   "title": "Dr. Oppenheimer's Testimony",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 24,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power",
+    "Secrecy & Information"
+   ],
+   "summary": "Oppenheimer testifies on isotope exports to Norway and related questions of science and security, including an advisory committee statement on competence.",
+   "people": [
+    "J. Robert Oppenheimer"
+   ],
+   "mentions": [
+    "William F. Knowland"
+   ]
+  },
+  {
+   "title": "The Loss of Uranium-235 at Argonne",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 27,
+   "topics": [
+    "Atomic Energy Commission",
+    "Security & Loyalty",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Testimony on the management of Hanford contractors, followed by Walter Zinn's and E. W. Thiele's accounts of the missing uranium and its recovery.",
+   "people": [
+    "Walter H. Zinn",
+    "E. W. Thiele"
+   ],
+   "mentions": [
+    "Bourke B. Hickenlooper",
+    "Harry A. Winne"
+   ]
+  },
+  {
+   "title": "Mr. Lilienthal's Defense",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 37,
+   "topics": [
+    "Atomic Energy Commission",
+    "Arms Race & Weapons",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Lilienthal, Bacher, Harter, DuBridge, Fermi and others testify on weapons, materials, reactors, contracting and fellowships in answer to the mismanagement charge.",
+   "people": [
+    "David E. Lilienthal"
+   ],
+   "mentions": [
+    "Robert F. Bacher",
+    "Lee A. DuBridge",
+    "Enrico Fermi",
+    "Bourke B. Hickenlooper"
+   ]
+  },
+  {
+   "title": "Control of Atomic Energy: An International Problem",
+   "authors": [
+    "Frederick H. Osborn"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 48,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "The American representative traces the control negotiations and argues that Soviet positions have left smaller states convinced of the threat.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Francis W. Carpenter"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 52,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reports exchanges among Soviet, American and Chinese delegates before the Commission suspended its work.",
+   "people": [],
+   "mentions": [
+    "Frederick H. Osborn",
+    "Yakov A. Malik",
+    "Semyon K. Tsarapkin"
+   ]
+  },
+  {
+   "title": "To Our Readers",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 58,
+   "topics": [
+    "Scientists' Movement",
+    "Education & Public Opinion"
+   ],
+   "summary": "The editors commit to continuing the Bulletin as a permanent magazine after emergency committee funding ended, explain a price increase and ask for support.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "cover": "Hiroshima eyewitness and Bikini doubts",
+ "about": "A priest's account of Hiroshima, DuBridge on the Bikini tests and science policy, Condon on international science and Lister on patents.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "A Dangerous Lull",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "International Control"
+   ],
+   "summary": "Warns that domestic legislation and international policy on atomic energy are stalling, and urges readers to press Congress to act.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "Hiroshima, August 6, 1945",
+   "authors": [
+    "John A. Siemes"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "The Bomb & Its Effects"
+   ],
+   "summary": "A German Jesuit living outside the city describes the explosion, the rescue of colleagues, the flood of injured and the aftermath.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "President Truman's Speech at Fordham",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 5,
+   "topics": [
+    "Education & Public Opinion",
+    "United Nations"
+   ],
+   "summary": "Excerpts in which Truman calls education the main bulwark against atomic war.",
+   "people": [
+    "Harry S. Truman"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "What About the Bikini Tests?",
+   "authors": [
+    "Lee A. DuBridge"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "Military & Strategy",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "DuBridge questions the tests' military and scientific value and cost, and warns of misleading conclusions and harm to international relations.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Science and International Co-operation",
+   "authors": [
+    "E. U. Condon"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 7,
+   "topics": [
+    "Science & Research Policy",
+    "Secrecy & Information",
+    "United Nations"
+   ],
+   "summary": "Condon describes science's isolation before and during the war and urges restoring cooperation through scientific unions and UNESCO.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Science and National Policy",
+   "authors": [
+    "Lee A. DuBridge"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "DuBridge sets out what a national program needs: freedom, training and federal support for research, alongside international cooperation.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Government Patent Rights",
+   "authors": [
+    "Gordon K. Lister"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Lister examines how inventions from federally financed research, including atomic energy, should be patented and licensed.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

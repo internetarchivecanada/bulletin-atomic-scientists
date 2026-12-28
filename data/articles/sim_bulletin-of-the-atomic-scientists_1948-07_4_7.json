@@ -1,0 +1,275 @@
+{
+ "cover": "Oak Ridge security cases and world government",
+ "about": "The Oak Ridge suspensions and AEC loyalty procedures, debate on the draft world constitution, the failure of the UN commission, editors' report on atomic information, a Business Week survey and a religious view.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Kenneth S. Cole",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Samuel A. Goudsmit",
+   "role": "Editorial Board"
+  }
+ ],
+ "articles": [
+  {
+   "title": "\"Security Risk\" Cases: A Vexed Question",
+   "authors": [
+    "T. H. Davies"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 2,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Davies introduces materials on suspended Oak Ridge researchers, weighing the Commission's procedures and the doubt they cast on those accused.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Report on Oak Ridge Hearings",
+   "authors": [
+    "Stephen White"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 3,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Condensed newspaper reports describe suspensions, anonymous charges and hearings before local boards for Oak Ridge scientists, with examples of the accusations.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "AEC Loyalty Procedures and Civil Rights",
+   "authors": [
+    "M. Gerson",
+    "M. L. Lesser"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission"
+   ],
+   "summary": "The authors separate loyalty from security risk and propose procedural safeguards so clearance cannot become a test of political conformity.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "AEC Interim Procedure for Local Security Boards",
+   "authors": [
+    "U.S. Atomic Energy Commission"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 7,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission"
+   ],
+   "summary": "The Commission publishes the interim rules its local personnel security boards use in hearing cases raised by FBI investigations.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Why a Maximalist Constitution?",
+   "authors": [
+    "Elizabeth Mann Borgese"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "World Government"
+   ],
+   "summary": "Borgese explains why the Chicago draft grants a world government broad powers rather than a minimal mandate, and how representation and other problems were resolved.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Comments on the \"Draft of a World Constitution\"",
+   "authors": [
+    "Edward Teller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "World Government",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Teller welcomes the draft as a concrete basis for discussing world government, which he calls the only hope for survival, while examining its difficulties.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Failure of the UN AEC: An Interpretation",
+   "authors": [
+    "Edward A. Shils"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Shils reviews two years of negotiations, noting progress but asking why they failed, including Soviet positions and concessions America might have made.",
+   "people": [],
+   "mentions": [
+    "Andrei A. Gromyko",
+    "Bernard M. Baruch"
+   ]
+  },
+  {
+   "title": "American Society of Newspaper Editors Reports on Atomic Information Problems",
+   "authors": [
+    "Gideon Seymour"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 20,
+   "topics": [
+    "Secrecy & Information",
+    "Education & Public Opinion"
+   ],
+   "summary": "A newspaper editors' committee examines official handling of atomic information and suggests the press explore ways to inform the public better.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Energy 1948: A Business Week Report",
+   "authors": [
+    "Business Week"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 22,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Atomic Energy Commission",
+    "Raw Materials & Industry"
+   ],
+   "summary": "A condensed survey tells business executives the status of atomic energy production, power prospects and industrial opportunities.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Loyalty Investigations: A Poll of Atomic Scientists",
+   "authors": [
+    "Shirley A. Star"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 27,
+   "topics": [
+    "Security & Loyalty",
+    "Scientists' Movement"
+   ],
+   "summary": "A survey of Atomic Scientists of Chicago members records their reactions to security clearance procedures for classified research.",
+   "people": [],
+   "mentions": [
+    "Edward U. Condon"
+   ]
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 28,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Kihss reports the May suspension vote, sending the impasse to the General Assembly, with American, Soviet and Ukrainian statements.",
+   "people": [],
+   "mentions": [
+    "Vassily A. Tarasenko",
+    "George C. Marshall"
+   ]
+  },
+  {
+   "title": "Canada Favors Suspension of UN AEC",
+   "authors": [
+    "A. G. L. McNaughton"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 30,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Europe & Other Nations"
+   ],
+   "summary": "Canada's delegate says Gromyko's latest statement offers no new approach, and supports suspending the commission and referring the matter to the Security Council.",
+   "people": [],
+   "mentions": [
+    "Andrei A. Gromyko"
+   ]
+  },
+  {
+   "title": "A Spiritual Approach to the Atomic Age",
+   "authors": [
+    "Richard J. Cushing"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 31,
+   "topics": [
+    "Ethics & Religion",
+    "The Bomb & Its Effects",
+    "World Government"
+   ],
+   "summary": "Boston's archbishop argues that controlling the bomb and building world order under law require religious renewal, not secular and scientific means alone.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

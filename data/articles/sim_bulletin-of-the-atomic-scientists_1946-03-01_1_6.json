@@ -1,0 +1,189 @@
+{
+ "cover": "Peace or war with Russia",
+ "about": "Hutchins, Ridenour and Teller attack secrecy and military control, alongside raw materials inspection and War Department testimony on the McMahon bill.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Peace or War With Russia?",
+   "authors": [
+    "Robert M. Hutchins"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 0,
+   "topics": [
+    "Soviet Union",
+    "U.S. Politics & Legislation",
+    "Secrecy & Information"
+   ],
+   "summary": "Hutchins argues there is no atomic secret to guard and that military control would feed an arms race and suspicion of Russia.",
+   "people": [],
+   "mentions": [
+    "James F. Byrnes",
+    "Leslie R. Groves",
+    "Irving Langmuir"
+   ]
+  },
+  {
+   "title": "Momentous Decision: Senate Committee Prepares Domestic Bill",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Surveys the choices facing the Senate committee as it drafts a domestic bill amid military proposals and worsening relations with Russia.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon",
+    "Robert P. Patterson"
+   ]
+  },
+  {
+   "title": "Secrecy in Science",
+   "authors": [
+    "Louis N. Ridenour"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Secrecy & Information",
+    "Science & Research Policy"
+   ],
+   "summary": "Ridenour contends that free publication of basic research serves the nation better than secrecy, even if other countries do not reciprocate.",
+   "people": [],
+   "mentions": [
+    "Charles F. Kettering"
+   ]
+  },
+  {
+   "title": "Atomic Energy Controls: No. 5, Control of Mineral Production",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 3,
+   "topics": [
+    "International Control",
+    "Raw Materials & Industry"
+   ],
+   "summary": "A committee report sets out inspectors' powers and methods for monitoring uranium and thorium mines, by-products and new discoveries.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "General Groves Presents His Views to Senate Committee",
+   "authors": [],
+   "department": "Congressional News",
+   "category": "News & Notes",
+   "leaf": 4,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Military & Strategy"
+   ],
+   "summary": "Reports Groves's testimony on the McMahon bill, military participation and espionage law.",
+   "people": [
+    "Leslie R. Groves"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Secretary of War Patterson Favors the McMahon Bill, With Amendments",
+   "authors": [],
+   "department": "Congressional News",
+   "category": "News & Notes",
+   "leaf": 5,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Military & Strategy",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Reports Patterson's support for a full-time commission, with changes giving the armed forces a role in weapons research, custody and security.",
+   "people": [
+    "Robert P. Patterson"
+   ],
+   "mentions": [
+    "Thomas C. Hart"
+   ]
+  },
+  {
+   "title": "Scientists in War and Peace",
+   "authors": [
+    "Edward Teller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 9,
+   "topics": [
+    "Science & Research Policy",
+    "Arms Race & Weapons",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Teller warns that bomb and peaceful atomic research are languishing and discusses possible power, isotope and weapons developments.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "I.C.C. Rally Backs Civilian Control of Atomic Energy",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 10,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Education & Public Opinion"
+   ],
+   "summary": "A Chicago rally endorses the McMahon bill after speeches by Urey, Shapley and others.",
+   "people": [],
+   "mentions": [
+    "Harold C. Urey",
+    "Harlow Shapley"
+   ]
+  },
+  {
+   "title": "\"One World or None\" to Be Issued Soon",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 11,
+   "topics": [
+    "Education & Public Opinion",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Announces the forthcoming report to the public on the bomb and lists its chapters and authors.",
+   "people": [],
+   "mentions": [
+    "Niels Bohr",
+    "J. Robert Oppenheimer",
+    "Arthur H. Compton",
+    "Katharine Way",
+    "Leo Szilard",
+    "Albert Einstein"
+   ]
+  },
+  {
+   "title": "Atomic Energy Publications",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 11,
+   "topics": [
+    "Education & Public Opinion"
+   ],
+   "summary": "Notes other current publications on atomic energy, including a pictorial summary of the bomb in Look.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

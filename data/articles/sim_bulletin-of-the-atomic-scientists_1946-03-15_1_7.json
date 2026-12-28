@@ -1,0 +1,280 @@
+{
+ "cover": "Military or civilian control?",
+ "about": "Argues against military control of atomic energy, with pieces by Bethe, Hill, Goudsmit, Condon, Shotwell and Daniels, plus Senate testimony and British policy.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Military or Civilian Control of Atomic Energy?",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Military & Strategy",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Argues that the Vandenberg amendment and military control would damage hopes of peace and drive able scientists from atomic laboratories.",
+   "people": [],
+   "mentions": [
+    "Arthur H. Vandenberg",
+    "Brien McMahon",
+    "Eugene D. Millikin",
+    "Leslie R. Groves",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Can Air or Water Be Exploded?",
+   "authors": [
+    "Hans A. Bethe"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Bethe explains why an atomic bomb cannot set off a runaway nuclear reaction in the atmosphere or the sea.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Moral Responsibilities of Scientists",
+   "authors": [
+    "A. V. Hill"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "A physiologist compares medical ethics with the other sciences and asks what duties scientists owe for the uses of their work.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "How Germany Lost the Race",
+   "authors": [
+    "S. A. Goudsmit"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "Europe & Other Nations",
+    "Arms Race & Weapons",
+    "Science & Research Policy"
+   ],
+   "summary": "Goudsmit, who investigated the German project, explains why it failed and what it implies for secrecy and control.",
+   "people": [],
+   "mentions": [
+    "Werner Heisenberg"
+   ]
+  },
+  {
+   "title": "An Appeal to Reason",
+   "authors": [
+    "E. U. Condon"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 5,
+   "topics": [
+    "Secrecy & Information",
+    "Military & Strategy",
+    "Science & Research Policy"
+   ],
+   "summary": "Condon protests military domination of science and argues that secrecy rules are driving young researchers away and endangering progress.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Canadian Atomic Energy Project",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 6,
+   "topics": [
+    "Europe & Other Nations",
+    "Security & Loyalty",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Describes Canada's part in atomic research, brought to notice by the spy scare.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "London Conference",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 6,
+   "topics": [
+    "Science & Research Policy",
+    "Europe & Other Nations"
+   ],
+   "summary": "Reports a London conference on science and the welfare of mankind.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Atomic Bomb and International Organization",
+   "authors": [
+    "James T. Shotwell"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 7,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "World Government"
+   ],
+   "summary": "Shotwell traces efforts to outlaw war and proposes how the United Nations could add inspection and control of atomic energy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Senate Hearings on Atomic Energy: Atomic Bomb Patents",
+   "authors": [],
+   "department": "Congressional News",
+   "category": "News & Notes",
+   "leaf": 9,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Secrecy & Information",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Reports testimony by Stewart and Captain Lavender on how atomic patents were handled under wartime research contracts.",
+   "people": [],
+   "mentions": [
+    "Robert A. Lavender"
+   ]
+  },
+  {
+   "title": "The Public Utilities and Atomic Power",
+   "authors": [
+    "John C. Parker"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 11,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Summarizes utility testimony expecting marine and large power uses but no dramatic fall in the cost of electricity to consumers.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Power Production",
+   "authors": [
+    "Farrington Daniels"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Daniels finds power piles technically feasible but hazardous, with atomic fuel still more costly than ordinary fuel.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Resolutions Request Cessation of Bomb Production",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 13,
+   "topics": [
+    "Ethics & Religion",
+    "Education & Public Opinion",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Church and United Nations association groups call for ending bomb stockpiling and regret the bombing of Japanese cities.",
+   "people": [],
+   "mentions": [
+    "Clark M. Eichelberger",
+    "Bromley Oxnam",
+    "Arthur H. Compton"
+   ]
+  },
+  {
+   "title": "Rollins College Conference",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 13,
+   "topics": [
+    "World Government"
+   ],
+   "summary": "Reports a conference called to recommend a form of world government.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "British Foreign Policy and the Bomb",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Europe & Other Nations",
+    "Military & Strategy",
+    "United Nations"
+   ],
+   "summary": "Reviews articles by Woolf and Crossman on how a vulnerable Britain might realign if United Nations control talks stall.",
+   "people": [
+    "Leonard Woolf",
+    "Richard Crossman"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "First Member of the UNO Atomic Commission Appointed",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 14,
+   "topics": [
+    "United Nations",
+    "Europe & Other Nations"
+   ],
+   "summary": "Notes Sir Alexander Cadogan's appointment as Britain's representative.",
+   "people": [
+    "Alexander Cadogan"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "The Bulletin of the Atomic Scientists",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 15,
+   "topics": [
+    "Scientists' Movement"
+   ],
+   "summary": "Explains the shortened title, subscription terms and the magazine's growth in size and circulation.",
+   "people": [],
+   "mentions": [
+    "H. H. Goldsmith"
+   ]
+  }
+ ]
+}

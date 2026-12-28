@@ -1,0 +1,206 @@
+{
+ "cover": "Secrecy, declassification and technological control",
+ "about": "Focuses on freedom of scientific publication and declassification, British science and atomic legislation, and reprints an American technical report on detecting violations of atomic controls.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Freedom of Scientific Publication",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "Secrecy & Information",
+    "Science & Research Policy"
+   ],
+   "summary": "Argues that declassification is too slow and the line between open and secret science needs rethinking, keeping only technical know-how restricted.",
+   "people": [],
+   "mentions": [
+    "Leslie R. Groves",
+    "Richard C. Tolman",
+    "Victor F. Weisskopf",
+    "Harry S. Truman",
+    "Clement Attlee"
+   ]
+  },
+  {
+   "title": "Science, Government and Industry in Britain",
+   "authors": [
+    "Edward V. Appleton"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "Science & Research Policy",
+    "Europe & Other Nations"
+   ],
+   "summary": "The head of Britain's science research department describes how government organizes civil research and works with industry.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Foundations of Freedom in Science",
+   "authors": [
+    "Michael Polanyi"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 5,
+   "topics": [
+    "Science & Research Policy",
+    "Secrecy & Information"
+   ],
+   "summary": "Argues that scientists' freedom to choose problems, disciplined by scientific opinion, coordinates discovery and depends on a society committed to truth.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The British Atomic Energy Act",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 7,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Europe & Other Nations",
+    "Secrecy & Information"
+   ],
+   "summary": "Summarizes the British bill's provisions, its contested security clause, the atomic scientists' objections and the Commons speeches for and against.",
+   "people": [],
+   "mentions": [
+    "Clement Attlee"
+   ]
+  },
+  {
+   "title": "Personnel of the Atomic Energy Commission",
+   "authors": [
+    "Otto Beyer"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 10,
+   "topics": [
+    "Atomic Energy Commission"
+   ],
+   "summary": "Urges the new Commission to adopt strong personnel policies early, including cooperation with employee organizations, to build morale.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Our Publication Policy as Seen from Abroad",
+   "authors": [
+    "Victor F. Weisskopf"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 10,
+   "topics": [
+    "Secrecy & Information",
+    "Science & Research Policy",
+    "Europe & Other Nations"
+   ],
+   "summary": "Warns that foreign scientists believe American science is under military control and urges faster declassification and distribution to them.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Scientists' Role in International Relations",
+   "authors": [
+    "H. A. Kramers"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "Scientists' Movement",
+    "Ethics & Religion"
+   ],
+   "summary": "Advises scientists entering world affairs to apply patient study of facts while trusting that human cooperation can solve problems no individual can.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The UN Atomic Energy Commission",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "United Nations",
+    "Raw Materials & Industry",
+    "International Control"
+   ],
+   "summary": "Reports November's informal committee meetings on controlling raw materials and chemical processes, and the chairman's plenary report on progress and delays.",
+   "people": [],
+   "mentions": [
+    "Mohamed Khalifa"
+   ]
+  },
+  {
+   "title": "The Present Status of Declassification",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 13,
+   "topics": [
+    "Secrecy & Information",
+    "Science & Research Policy"
+   ],
+   "summary": "Notes that lists of declassified documents have barely circulated, even within the Manhattan Project, and introduces the list the Bulletin prints.",
+   "people": [],
+   "mentions": [
+    "W. S. Hutchinson",
+    "Victor F. Weisskopf"
+   ]
+  },
+  {
+   "title": "Technological Control of Atomic Energy Activities",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 17,
+   "topics": [
+    "International Control",
+    "Science & Research Policy",
+    "Raw Materials & Industry"
+   ],
+   "summary": "A declassified American scientists' report assesses how materials could be diverted or plants seized and hidden, and what inspection and detection could prevent.",
+   "people": [],
+   "mentions": [
+    "M. Benedict",
+    "Luis W. Alvarez",
+    "Philip Morrison",
+    "Leslie R. Groves"
+   ]
+  },
+  {
+   "title": "Atomic Energy and U.S. Patent Policy, Part 2: Patent Provisions of the Atomic Energy Act",
+   "authors": [
+    "Casper W. Ooms"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 29,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Explains the Act's government monopoly, compulsory licensing, research exemption, royalties and compensation for patents affected.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

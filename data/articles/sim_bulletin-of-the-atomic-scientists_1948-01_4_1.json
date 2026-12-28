@@ -1,0 +1,333 @@
+{
+ "cover": "Reassessing the McMahon Act after one year",
+ "about": "Marks a year of civilian atomic energy administration with assessments of the Atomic Energy Commission and the McMahon Act, alongside the stalled UN talks, the Marshall Plan and the Steelman report on research.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  }
+ ],
+ "articles": [
+  {
+   "title": "A Plea for International Understanding",
+   "authors": [
+    "Albert Einstein"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 0,
+   "topics": [
+    "International Control",
+    "Ethics & Religion"
+   ],
+   "summary": "Accepting a Foreign Press Association award, Einstein warns that public apathy amid great-power tension endangers humanity and urges work for understanding rather than appeasement.",
+   "people": [
+    "Albert Einstein"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Present State of the UN Negotiations on Atomic Energy",
+   "authors": [
+    "Federation of American Scientists"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 1,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Scientists' Movement"
+   ],
+   "summary": "The Federation concedes early agreement with Russia is unlikely but wants UN atomic talks continued, and recommends steps including a study of the costs of control.",
+   "people": [],
+   "mentions": [
+    "Robert E. Marshak"
+   ]
+  },
+  {
+   "title": "The Marshall Plan and American Foreign Policy",
+   "authors": [
+    "Edward S. Mason"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Europe & Other Nations",
+    "Soviet Union",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Mason argues European recovery aid has replaced direct negotiation with Moscow as American strategy, and that its success offers the best route to eventual agreement.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The First Year of the Atomic Energy Commission",
+   "authors": [
+    "Edward Teller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power",
+    "Science & Research Policy"
+   ],
+   "summary": "Teller credits the Commission with reorganizing laboratories and restoring morale at Los Alamos and Argonne, and names relations with industry as its hardest coming problem.",
+   "people": [],
+   "mentions": [
+    "Leslie R. Groves"
+   ]
+  },
+  {
+   "title": "A Letter from Europe",
+   "authors": [
+    "J. M. Burgers"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 5,
+   "topics": [
+    "Arms Race & Weapons",
+    "Education & Public Opinion",
+    "Europe & Other Nations"
+   ],
+   "summary": "A Dutch hydrodynamics professor tells Victor Weisskopf that reports of new American atomic weapons have dismayed him and many European scientists.",
+   "people": [],
+   "mentions": [
+    "Victor F. Weisskopf",
+    "David E. Lilienthal"
+   ]
+  },
+  {
+   "title": "A Re-examination of the McMahon Act",
+   "authors": [
+    "Karl Cohen"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Raw Materials & Industry"
+   ],
+   "summary": "With international control unlikely, Cohen argues the McMahon Act's government monopoly shuts out private enterprise and should be revised to license materials and plants.",
+   "people": [],
+   "mentions": [
+    "David E. Lilienthal"
+   ]
+  },
+  {
+   "title": "Atomic Controls: The Domestic Dilemma",
+   "authors": [
+    "Richard Dyer McCann"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Raw Materials & Industry"
+   ],
+   "summary": "McCann disputes that the McMahon Act is a socialist revolution and weighs the Commission's dilemma between regulating private firms and operating atomic facilities itself.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Stable Isotopes Released by A. E. C.",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 12,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Science & Research Policy",
+    "Atomic Energy Commission"
+   ],
+   "summary": "The Commission announces that over one hundred stable isotopes, produced at Oak Ridge, are now available to American research laboratories.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Commissioner Speaks",
+   "authors": [
+    "Sumner T. Pike"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 14,
+   "topics": [
+    "Atomic Energy Commission",
+    "Raw Materials & Industry",
+    "Security & Loyalty"
+   ],
+   "summary": "Excerpts from Pike's speeches and writing describe the bomb production chain, industry's stake in atomic work, the need for criticism, and the dangers of witch hunting.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 17,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Kihss reports the Ukraine's election to the Security Council, draft views on a control agency, and American, British and Soviet statements during the General Assembly.",
+   "people": [],
+   "mentions": [
+    "Frederick H. Osborn",
+    "Warren R. Austin",
+    "Vyacheslav M. Molotov",
+    "Andrei Vishinsky",
+    "Bernard M. Baruch"
+   ]
+  },
+  {
+   "title": "The Federation of American Scientists",
+   "authors": [
+    "W. A. Higinbotham"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 20,
+   "topics": [
+    "Scientists' Movement",
+    "U.S. Politics & Legislation",
+    "Education & Public Opinion"
+   ],
+   "summary": "Higinbotham reviews two years of the scientists' movement, from site associations at Manhattan Project laboratories through the fight over the McMahon bill and public education.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Science and Public Policy: A Report by the President's Scientific Research Board",
+   "authors": [
+    "John R. Steelman"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 22,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation",
+    "Education & Public Opinion"
+   ],
+   "summary": "A condensation of the Steelman report's first three volumes, recommending larger national research spending, basic research grants, a science foundation and better federal research organization.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "National Science Foundation: The Steelman Report Misses the Point",
+   "authors": [
+    "Study Group, Washington Association of Scientists"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 29,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "The study group finds the Steelman recommendations on a National Science Foundation disappointing, lacking a central agency with specific responsibility for national science policy.",
+   "people": [],
+   "mentions": [
+    "John R. Steelman",
+    "Clifford Grobstein"
+   ]
+  },
+  {
+   "title": "Association of Scientists for Atomic Education News",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 31,
+   "topics": [
+    "Scientists' Movement",
+    "World Government",
+    "Education & Public Opinion"
+   ],
+   "summary": "The association's board favors studying world government proposals, since educational work limited to the arguments for international control no longer seems sufficient.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Princeton Conference of Atomic Scientists",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 31,
+   "topics": [
+    "Scientists' Movement",
+    "International Control",
+    "World Government"
+   ],
+   "summary": "About forty scientists met in Princeton to exchange views on world government, European recovery, UN control talks and domestic atomic policy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Fifth Anniversary of the Pile",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 31,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Science & Research Policy"
+   ],
+   "summary": "A plaque at Stagg Field commemorates the first self-sustaining chain reaction, with a University of Chicago ceremony and luncheon.",
+   "people": [],
+   "mentions": [
+    "Enrico Fermi",
+    "Farrington Daniels",
+    "Robert F. Bacher",
+    "Walter H. Zinn",
+    "Robert M. Hutchins"
+   ]
+  }
+ ]
+}

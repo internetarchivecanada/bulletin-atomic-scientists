@@ -1,0 +1,104 @@
+{
+ "cover": "The United Nations takes up atomic energy",
+ "about": "Previews the United Nations atomic energy commission, analyzes the problem of inspection, and reports on a Carnegie conference and the McMahon bill.",
+ "masthead": [],
+ "articles": [
+  {
+   "title": "UNO Faces the Problem of Atomic Energy Control",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "United Nations",
+    "International Control"
+   ],
+   "summary": "Traces the steps from the Truman-Attlee-King declaration to the proposed United Nations commission and weighs its terms of reference.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Clement Attlee",
+    "Mackenzie King",
+    "James F. Byrnes"
+   ]
+  },
+  {
+   "title": "Structure of the UNO",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 0,
+   "topics": [
+    "United Nations"
+   ],
+   "summary": "Outlines the organs of the United Nations and how their members are chosen.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Energy Control Problems: 2. General Analysis",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 1,
+   "topics": [
+    "International Control",
+    "Raw Materials & Industry"
+   ],
+   "summary": "A federation analysis divides inspection into materials and personnel problems and assesses methods for detecting illicit production of fissionable material.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Conference on Controls With Carnegie Group",
+   "authors": [],
+   "department": "The Federation of Atomic Scientists",
+   "category": "News & Notes",
+   "leaf": 3,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Scientists' Movement"
+   ],
+   "summary": "Reports a New York meeting of scientists and the Carnegie Endowment on inspecting mines and plants and on the politics of control.",
+   "people": [],
+   "mentions": [
+    "James T. Shotwell",
+    "Eugene Rabinowitch",
+    "J. A. Wheeler",
+    "Clark M. Eichelberger",
+    "T. H. Hogness"
+   ]
+  },
+  {
+   "title": "Legislative Conference",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 3,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Scientists' Movement"
+   ],
+   "summary": "Scientists meeting in Chicago judge the McMahon bill an acceptable solution that should be supported with amendments.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "National Committee on Atomic Information",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 3,
+   "topics": [
+    "Education & Public Opinion",
+    "Scientists' Movement"
+   ],
+   "summary": "Follows up on the new committee set up to inform the public about atomic energy.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

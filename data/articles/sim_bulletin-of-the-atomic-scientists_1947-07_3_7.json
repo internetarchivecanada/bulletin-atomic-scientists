@@ -1,0 +1,259 @@
+{
+ "cover": "What if the UN talks fail?",
+ "about": "Introduces the clock cover while asking what follows if international control fails, with Oppenheimer on the agency's research role, Navy views on the bomb, a critique of partial world government, and Soviet and American statements.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Harrison Brown",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  }
+ ],
+ "articles": [
+  {
+   "title": "If the UN Atomic Energy Commission Fails",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "World Government"
+   ],
+   "summary": "Explains the new clock cover, faults Soviet vagueness in the negotiations and considers what course to take if they fail.",
+   "people": [],
+   "mentions": [
+    "Andrei A. Gromyko",
+    "Harold C. Urey",
+    "Leo Szilard"
+   ]
+  },
+  {
+   "title": "The High-Energy Machines: Their Design and Application",
+   "authors": [
+    "Edward Teller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "Explains for lay readers the main kinds of particle accelerators, what physicists hope to learn from them and who pays for them.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Functions of the International Agency in Research and Development",
+   "authors": [
+    "J. Robert Oppenheimer"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 4,
+   "topics": [
+    "International Control",
+    "Science & Research Policy",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Testimony to a UN committee on why the control agency needs its own research and development and which activities it should monopolize.",
+   "people": [],
+   "mentions": [
+    "Enrico Fermi"
+   ]
+  },
+  {
+   "title": "Navy Department Thinking on the Atomic Bomb",
+   "authors": [
+    "Bernard Brodie"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 8,
+   "topics": [
+    "Military & Strategy",
+    "Arms Race & Weapons",
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Summarizes senior naval officers' views on how the bomb affects carriers, rockets, advanced bases, amphibious operations and fleet design.",
+   "people": [],
+   "mentions": [
+    "Chester W. Nimitz"
+   ]
+  },
+  {
+   "title": "Half a World... and None: Partial World Government Criticized",
+   "authors": [
+    "Philip Morrison",
+    "Robert R. Wilson"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "World Government",
+    "Soviet Union",
+    "Scientists' Movement"
+   ],
+   "summary": "Argues that a federation excluding the Soviet Union would deepen division, and urges scientists to keep working toward universal agreement.",
+   "people": [],
+   "mentions": [
+    "Harold C. Urey",
+    "Leo Szilard"
+   ]
+  },
+  {
+   "title": "The House of Lords Debates the Control of Atomic Energy",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 14,
+   "topics": [
+    "International Control",
+    "Europe & Other Nations",
+    "World Government"
+   ],
+   "summary": "Speeches by churchmen, scientists and philosophers on the stalled negotiations, sovereignty, inspection and the case for world federation.",
+   "people": [],
+   "mentions": [
+    "Bertrand Russell",
+    "Frederick Lindemann",
+    "Andrei A. Gromyko"
+   ]
+  },
+  {
+   "title": "Soviet Statements on Atomic Energy and U.S. Answers",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 18,
+   "topics": [
+    "Soviet Union",
+    "International Control"
+   ],
+   "summary": "Collects recent remarks by Stalin and Gromyko and American replies by Osborn, Lindsay and McMahon on inspection, ownership and majority rule.",
+   "people": [
+    "Joseph Stalin",
+    "Andrei A. Gromyko"
+   ],
+   "mentions": [
+    "Harold Stassen",
+    "Frederick Osborn",
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "UN Atomic Energy News",
+   "authors": [],
+   "department": "UN Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 24,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reports the Commission's parallel work on Soviet amendments and on the functions of the proposed international agency.",
+   "people": [],
+   "mentions": [
+    "Andrei A. Gromyko",
+    "Richard C. Tolman",
+    "David E. Lilienthal"
+   ]
+  },
+  {
+   "title": "Appeal to the Nations, by Norman Thomas",
+   "authors": [
+    "Quincy Wright"
+   ],
+   "department": "Books",
+   "category": "Book Reviews",
+   "leaf": 26,
+   "topics": [
+    "Soviet Union",
+    "World Government",
+    "International Control"
+   ],
+   "summary": "Praises a thoughtful, if incomplete, book by the Socialist leader on averting war with the Soviet Union.",
+   "people": [
+    "Norman Thomas"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Association of Scientists for Atomic Education",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 27,
+   "topics": [
+    "Education & Public Opinion",
+    "Scientists' Movement"
+   ],
+   "summary": "Describes a joint plan by three groups to coordinate atomic education, including one-day conferences held across three states.",
+   "people": [],
+   "mentions": [
+    "John Lofton",
+    "Albert Einstein"
+   ]
+  },
+  {
+   "title": "Important Omission in Account of World Government",
+   "authors": [
+    "Don Dennis",
+    "Harrison Brown"
+   ],
+   "department": "A Letter to the Editors",
+   "category": "Letters",
+   "leaf": 28,
+   "topics": [
+    "World Government"
+   ],
+   "summary": "Federal Union's director objects to being left out of Brown's survey of world government groups, and Brown apologizes.",
+   "people": [],
+   "mentions": [
+    "Harold C. Urey"
+   ]
+  },
+  {
+   "title": "Atomic Energy in the News",
+   "authors": [],
+   "department": "Atomic Energy in the News",
+   "category": "News & Notes",
+   "leaf": 30,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power",
+    "Europe & Other Nations"
+   ],
+   "summary": "Short items on secret data in court trials, Commission appointments and offices, nuclear propulsion research and British atomic plans and law.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

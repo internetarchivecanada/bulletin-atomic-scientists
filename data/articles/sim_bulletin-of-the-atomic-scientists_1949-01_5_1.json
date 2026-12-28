@@ -1,0 +1,287 @@
+{
+ "cover": "Science foundation and the atomic debate",
+ "about": "Weighs proposals for a National Science Foundation and a British debate on planning research, alongside Oppenheimer and Lilienthal on atomic policy and the Paris United Nations debates.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Mary M. Simpson",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Joan Bernick",
+   "role": "Editorial Assistant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "National Science Foundation, 1949",
+   "authors": [
+    "Howard A. Meyerhoff"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation",
+    "Scientists' Movement"
+   ],
+   "summary": "Urges scientists to campaign actively for a well-designed National Science Foundation as the new Congress opens, warning that apathy let others shape or block earlier legislation.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "The Open Mind",
+   "authors": [
+    "J. Robert Oppenheimer"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "International Control",
+    "Ethics & Religion"
+   ],
+   "summary": "A speech on the spirit that should guide American conduct during the atomic impasse, arguing for openness and against certainty that either peace or war is settled.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Private Industry and the Public Atom",
+   "authors": [
+    "David E. Lilienthal"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 7,
+   "topics": [
+    "Atomic Energy Commission",
+    "Raw Materials & Industry",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "The AEC chairman explains why atomic development remains a public responsibility and how the Commission is enlisting private industry in it.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Atomic Energy Debate at Paris: A French Appraisal",
+   "authors": [
+    "Francois de Rose"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "A French delegate assesses the General Assembly debate, the Soviet concession on simultaneous prohibition and control, and what the Atomic Energy Commission should discuss next.",
+   "people": [],
+   "mentions": [
+    "Andrei Vyshinsky",
+    "Paul Ramadier"
+   ]
+  },
+  {
+   "title": "Can Atomic Weapons Keep the Peace?",
+   "authors": [
+    "N. F. Mott"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Military & Strategy",
+    "Ethics & Religion",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Proposes that Britain and the United States pledge not to bomb cities unless their own or allied cities are attacked first.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Socialist Island",
+   "authors": [
+    "James R. Newman",
+    "Byron S. Miller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Atomic Energy Commission",
+    "Raw Materials & Industry",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Argues that the Atomic Energy Act placed a sweeping government-controlled sector inside the private economy, with wide powers over materials, patents and industry.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Does Control of Atomic Energy Involve a Controlled Economy?",
+   "authors": [
+    "A. P. Lerner"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Replies to Newman and Miller that public control of atomic energy need not undermine a mixed economy, and that arguments from economic purity should be set aside.",
+   "people": [],
+   "mentions": [
+    "James R. Newman",
+    "Byron S. Miller"
+   ]
+  },
+  {
+   "title": "The Case for Collective Research",
+   "authors": [
+    "J. D. Bernal"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "From a BBC debate, argues that science is already organized, mainly for war and profit, and should be planned to serve human welfare.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Case for Individualism",
+   "authors": [
+    "Michael Polanyi"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 20,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "Answers Bernal that scientific knowledge grows through the independent choices of researchers and that central planning would damage it.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "National Science Foundation Proposals: Background and Commentary",
+   "authors": [
+    "Reuben Frodin"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 22,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Traces science foundation legislation through the 80th Congress and examines unresolved disputes over the Senate and House bills.",
+   "people": [],
+   "mentions": [
+    "H. Alexander Smith",
+    "Charles A. Wolverton",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Uncertain Prospect: National Science Foundation",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 26,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "A Washington Association of Scientists committee sets out the kind of foundation it wants, with authority to shape a coherent national science policy.",
+   "people": [],
+   "mentions": [
+    "Clifford Grobstein",
+    "John Conly",
+    "Laurence A. Heilprin",
+    "Robert Stiehler"
+   ]
+  },
+  {
+   "title": "Scientists' Responsibilities: On the Way to Peace, and After",
+   "authors": [
+    "Cuthbert Daniel",
+    "Arthur M. Squires"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 28,
+   "topics": [
+    "Ethics & Religion",
+    "World Government",
+    "Arms Race & Weapons"
+   ],
+   "summary": "The authors answer critics of their earlier article on refusing weapons work, holding that weapon development is a human choice that scientists can influence.",
+   "people": [],
+   "mentions": [
+    "Harold C. Urey",
+    "A. P. Lerner",
+    "Max von Laue",
+    "Eric Ashby"
+   ]
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 30,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reviews the Paris General Assembly debates on atomic control and conventional arms, the resolutions adopted and the outlook for the Commission in 1949.",
+   "people": [],
+   "mentions": [
+    "Frederick H. Osborn",
+    "Yakov A. Malik",
+    "Andrew G. L. McNaughton",
+    "Vyacheslav Molotov"
+   ]
+  },
+  {
+   "title": "News Notes: AEC Appointments and the French Atomic Pile",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 33,
+   "topics": [
+    "Atomic Energy Commission",
+    "Europe & Other Nations"
+   ],
+   "summary": "Reports Kenneth Pitzer's appointment as AEC research director, W. W. Waymack's resignation from the Commission and France's first chain-reacting pile.",
+   "people": [],
+   "mentions": [
+    "Kenneth S. Pitzer",
+    "W. W. Waymack",
+    "Frederic Joliot-Curie",
+    "James B. Fisk"
+   ]
+  }
+ ]
+}

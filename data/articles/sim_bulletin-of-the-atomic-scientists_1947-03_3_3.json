@@ -1,0 +1,248 @@
+{
+ "cover": "Soviet amendments and the Lilienthal fight",
+ "about": "Examines Gromyko's amendments and March speech on atomic control, follows the Senate battle over confirming David Lilienthal, and includes Franck on scientists' duties and a study of urban vulnerability.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The Soviet Amendments and Mr. Gromyko's Speech",
+   "authors": [
+    "Edward Teller"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "Soviet Union",
+    "International Control",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Judges how far the Soviet Union has moved toward the American plan, pressing for real inspection and defending Lilienthal against Senate attacks.",
+   "people": [
+    "David E. Lilienthal",
+    "Andrei A. Gromyko"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "The Social Task of the Scientist",
+   "authors": [
+    "James Franck"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "Scientists' Movement",
+    "Ethics & Religion",
+    "Education & Public Opinion"
+   ],
+   "summary": "Explains why scientists left their ivory tower and argues that their social duty lies in honestly spreading the truth about what they know.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Reducing Vulnerability to Atomic Attack",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Military & Strategy",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "A condensed Social Science Research Council study of dispersal and protective measures that could blunt an atomic attack and discourage aggression.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Scientists Comment on Lilienthal",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 6,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Scientists' Movement"
+   ],
+   "summary": "Statements from prominent scientists urging Lilienthal's confirmation and warning that delay is stalling atomic research.",
+   "people": [
+    "David E. Lilienthal"
+   ],
+   "mentions": [
+    "Karl T. Compton"
+   ]
+  },
+  {
+   "title": "Senate Committee on Atomic Energy Interrogates Lilienthal and Other Commissioners",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 7,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Security & Loyalty"
+   ],
+   "summary": "Reports and quotes the confirmation hearings of the other commissioners and supporting witnesses, including Senator McKellar's accusations of secrets being given to Russia.",
+   "people": [
+    "David E. Lilienthal",
+    "Kenneth McKellar"
+   ],
+   "mentions": [
+    "Bernard M. Baruch",
+    "Vannevar Bush",
+    "Dean Acheson",
+    "Charles A. Thomas",
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "U.S. Organization for Atomic Energy Control",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 10,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "A chart and roster showing the Commission, its divisions, advisory and military committees, the congressional joint committee and their members.",
+   "people": [],
+   "mentions": [
+    "J. Robert Oppenheimer",
+    "James B. Conant",
+    "Enrico Fermi",
+    "Leslie R. Groves"
+   ]
+  },
+  {
+   "title": "A Critique of Planning: The Society for Freedom in Science",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "Science & Research Policy",
+    "Europe & Other Nations"
+   ],
+   "summary": "Describes British scientists organizing against government planning of research and their case that pure science needs freedom to order itself.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "How Far Have We Gone Towards International Control of Atomic Energy?",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 14,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "A member of the American UN delegation reviews the negotiations so far and weighs whether the Soviet Union will eventually accept control.",
+   "people": [],
+   "mentions": [
+    "Bernard M. Baruch",
+    "Andrei A. Gromyko"
+   ]
+  },
+  {
+   "title": "Disarmament and Atomic Energy in the Security Council",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 17,
+   "topics": [
+    "United Nations",
+    "Arms Race & Weapons",
+    "Soviet Union"
+   ],
+   "summary": "Summarizes the Council's wrangles over disarmament and the Commission report, ending in a return of the question to the Commission.",
+   "people": [],
+   "mentions": [
+    "Andrei A. Gromyko",
+    "Warren R. Austin"
+   ]
+  },
+  {
+   "title": "Soviet Amendments to the Report of the Atomic Energy Commission",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 18,
+   "topics": [
+    "Soviet Union",
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "Presents the twelve amendments Gromyko submitted, shown against the text of the Commission's findings and recommendations.",
+   "people": [],
+   "mentions": [
+    "Andrei A. Gromyko"
+   ]
+  },
+  {
+   "title": "Gromyko's March 5 Speech to the Security Council",
+   "authors": [
+    "Andrei A. Gromyko"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 21,
+   "topics": [
+    "Soviet Union",
+    "International Control"
+   ],
+   "summary": "The Soviet delegate attacks the American plan for international management and ownership while insisting that atomic weapons be outlawed first.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "UNESCO Holds First General Session in Paris",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 23,
+   "topics": [
+    "United Nations",
+    "Science & Research Policy",
+    "Europe & Other Nations"
+   ],
+   "summary": "Reports on UNESCO's first general conference and the programme its natural sciences subcommission drew up.",
+   "people": [],
+   "mentions": [
+    "William Benton"
+   ]
+  },
+  {
+   "title": "The Beginning or the End: A Review",
+   "authors": [],
+   "department": "",
+   "category": "Book Reviews",
+   "leaf": 30,
+   "topics": [
+    "Education & Public Opinion",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "A scientist's unfavorable review of MGM's film about the atomic bomb, which he found a grotesque version of reality.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

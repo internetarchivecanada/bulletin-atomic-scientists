@@ -1,0 +1,211 @@
+{
+ "cover": "Secrecy over the atomic stockpile",
+ "about": "McMahon asks whether the bomb stockpile should be disclosed, with articles on civil liberties, atomic power and reactors, and most of the AEC's fifth semiannual report.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Should We Reveal the Size of Our Atomic Stockpile?",
+   "authors": [
+    "Brien McMahon"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "Secrecy & Information",
+    "U.S. Politics & Legislation",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Weighs disclosure of bomb production figures against military risk, noting that Congress and the public cannot judge defense spending without them.",
+   "people": [],
+   "mentions": [
+    "Arthur H. Vandenberg",
+    "Homer Ferguson"
+   ]
+  },
+  {
+   "title": "AEC to Issue Report on Weapon Effects",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 5,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Civil Defense & Dispersal",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Announces a government report on the blast, heat and radiation effects of atomic weapons, being prepared at Los Alamos.",
+   "people": [],
+   "mentions": [
+    "Norris Bradbury",
+    "Joseph O. Hirschfelder",
+    "Arnold Kramish"
+   ]
+  },
+  {
+   "title": "Freedom Versus Security",
+   "authors": [
+    "Robert E. Cushman"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "Security & Loyalty",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Examines the tension between national security measures and civil liberties as loyalty and secrecy controls expand.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Power and Economic Development",
+   "authors": [
+    "Walter Isard",
+    "Vincent Whitney"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Assesses atomic power costs and their likely effect on industrial location and on regions and countries with differing energy resources.",
+   "people": [],
+   "mentions": [
+    "Sam H. Schurr",
+    "P. M. S. Blackett"
+   ]
+  },
+  {
+   "title": "FAS Proposes U.N. Distribution of Isotopes",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 16,
+   "topics": [
+    "United Nations",
+    "Peaceful Uses & Power",
+    "Scientists' Movement"
+   ],
+   "summary": "The Federation of American Scientists writes to Trygve Lie proposing United Nations supervision of the international distribution of radioactive isotopes.",
+   "people": [],
+   "mentions": [
+    "Trygve Lie"
+   ]
+  },
+  {
+   "title": "The Development of Nuclear Reactors",
+   "authors": [
+    "Robert F. Bacher"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 17,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Atomic Energy Commission"
+   ],
+   "summary": "An AEC commissioner reviews the state of reactor development and the program ahead.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "AEC Fifth Semiannual Report: Sections I and II",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 20,
+   "topics": [
+    "Atomic Energy Commission",
+    "Raw Materials & Industry",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Official report sections on producing fissionable materials, including raw materials and plants, and on weapon development, including the Los Alamos community.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Fifth Report: A Press View",
+   "authors": [
+    "Layton Lewis"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 30,
+   "topics": [
+    "Atomic Energy Commission",
+    "Education & Public Opinion"
+   ],
+   "summary": "A Washington journalist praises the fifth report's presentation and faults the press for sensational headlines that misrepresented its contents.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Secrecy Debated in Joint Congressional Committee",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 32,
+   "topics": [
+    "Secrecy & Information",
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Account of an open hearing where senators questioned AEC commissioners on what the semiannual report should disclose.",
+   "people": [],
+   "mentions": [
+    "Millard Tydings",
+    "Brien McMahon",
+    "David E. Lilienthal",
+    "Robert F. Bacher",
+    "Lewis L. Strauss"
+   ]
+  },
+  {
+   "title": "FAS Suggests Working Control Plan to UNAEC",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 33,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Scientists' Movement"
+   ],
+   "summary": "The Federation of American Scientists asks the reconvened Commission to detail organization, quotas, stages and sanctions for international control.",
+   "people": [],
+   "mentions": [
+    "Andrei Vyshinsky"
+   ]
+  },
+  {
+   "title": "News Notes: UNAEC, Science Foundation and Free Isotopes",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 33,
+   "topics": [
+    "United Nations",
+    "Science & Research Policy",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Reports the UN commission reconvening with a Soviet proposal, progress of the science foundation bill and free radioisotopes for cancer research.",
+   "people": [],
+   "mentions": [
+    "H. Alexander Smith",
+    "Elbert D. Thomas"
+   ]
+  }
+ ]
+}

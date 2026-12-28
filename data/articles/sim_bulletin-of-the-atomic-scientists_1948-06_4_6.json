@@ -1,0 +1,280 @@
+{
+ "cover": "Commissioners' confirmation, loyalty tests and Condon",
+ "about": "The fight over reconfirming the Atomic Energy Commissioners, military censorship, guilt by association and speeches defending Condon, plus Argonne, the UN commission's final report and Soviet and Western positions.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Kenneth S. Cole",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Samuel A. Goudsmit",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Martyl",
+   "role": "Cover and Designs"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Are Atoms Democratic or Republican?",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "The editorial objects to partisan attacks on the Atomic Energy Commission and proposals merely to extend the Commissioners' terms by two years.",
+   "people": [],
+   "mentions": [
+    "Bourke B. Hickenlooper",
+    "Edwin C. Johnson",
+    "David E. Lilienthal"
+   ]
+  },
+  {
+   "title": "The Debate Begins on Confirmation of the AEC",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 1,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "An account of Republican opposition to reappointing the Commissioners, with President Truman's nomination statement and Hickenlooper's bill extending their terms.",
+   "people": [
+    "David E. Lilienthal"
+   ],
+   "mentions": [
+    "Harry S. Truman",
+    "Robert A. Taft",
+    "Harold Stassen",
+    "Bourke B. Hickenlooper"
+   ]
+  },
+  {
+   "title": "How Far Should Military Censorship Extend?",
+   "authors": [
+    "Committee on Secrecy and Clearance, Federation of American Scientists"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 2,
+   "topics": [
+    "Secrecy & Information",
+    "Security & Loyalty",
+    "Military & Strategy"
+   ],
+   "summary": "The committee reports on military interference with its effort to learn about government clearance policies from scientists employed by federal agencies.",
+   "people": [],
+   "mentions": [
+    "Albert Einstein"
+   ]
+  },
+  {
+   "title": "Loyalty Tests and Guilt by Association",
+   "authors": [
+    "John Lord O'Brian"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 5,
+   "topics": [
+    "Security & Loyalty",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "O'Brian sets current loyalty programs against earlier restrictive legislation and legal principle, warning of the dangers in judging people by their associations.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "In Defense of Science and Freedom: Speeches at the Condon Dinner",
+   "authors": [
+    "Robert M. Hutchins",
+    "Harold C. Urey",
+    "Edward U. Condon"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 12,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy",
+    "Ethics & Religion"
+   ],
+   "summary": "Speakers at a New York dinner supporting Condon defend freedom of thought, the value of rare scientific talent and fairness against government by fear.",
+   "people": [
+    "Edward U. Condon"
+   ],
+   "mentions": [
+    "David E. Lilienthal",
+    "Max von Laue",
+    "Samuel A. Goudsmit"
+   ]
+  },
+  {
+   "title": "A Policy for Survival",
+   "authors": [
+    "Emergency Committee of Atomic Scientists"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 15,
+   "topics": [
+    "International Control",
+    "World Government",
+    "Scientists' Movement"
+   ],
+   "summary": "With UN talks collapsing, the committee restates its six points and calls for recognizing what the failure means for humanity.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Argonne National Laboratory",
+   "authors": [
+    "Farrington Daniels"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Atomic Energy Commission",
+    "Science & Research Policy",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Daniels recounts Argonne's wartime origins, organization and plans, and the restrictions under which its scientists work.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Third Report of the United Nations Atomic Energy Commission",
+   "authors": [
+    "United Nations Atomic Energy Commission"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 20,
+   "topics": [
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "The first section of the report explains why the majority broke off negotiations and referred international control to the Security Council.",
+   "people": [],
+   "mentions": [
+    "Andrei A. Gromyko"
+   ]
+  },
+  {
+   "title": "An International Moratorium on Atomic Energy for Power Uses",
+   "authors": [
+    "Association of Scientists for Atomic Education, Atlantic Region"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 22,
+   "topics": [
+    "International Control",
+    "Peaceful Uses & Power",
+    "United Nations"
+   ],
+   "summary": "The group asks the UN to consider banning manufacture of dangerous quantities of fissionable material as part of any control agreement.",
+   "people": [],
+   "mentions": [
+    "Alexander Cadogan",
+    "Frederick H. Osborn"
+   ]
+  },
+  {
+   "title": "The Narrow Way Out",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 24,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "With the UN effort failing, Rabinowitch urges changes in American foreign policy, including inducements to the Soviet Union, to reach immediate and long-term goals.",
+   "people": [],
+   "mentions": [
+    "Bernard M. Baruch"
+   ]
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 28,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Kihss reports the April vote ending discussion of Soviet proposals and the practical suspension of the commission's work on atomic control.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Defense of the Soviet Control Plan",
+   "authors": [
+    "Andrei A. Gromyko"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 30,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "United Nations"
+   ],
+   "summary": "A condensed speech rebutting the four-power report and arguing the Soviet proposals provide an international control organ with the powers it needs.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

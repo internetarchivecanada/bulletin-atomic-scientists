@@ -1,0 +1,293 @@
+{
+ "cover": "Einstein and Soviet scientists debate world government",
+ "about": "Prints four Soviet scientists' attack on Einstein and his reply, Oppenheimer on international control, a 1945 scientists' poll, loyalty procedures, bomb effects on a city and further Steelman report summaries.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  }
+ ],
+ "articles": [
+  {
+   "title": "A Year of Civilian Control of Atomic Energy",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Secrecy & Information"
+   ],
+   "summary": "The editorial defends civilian Commission rule after its first year, rejecting arguments that stalled international control removes the case for government monopoly.",
+   "people": [],
+   "mentions": [
+    "David E. Lilienthal",
+    "Karl Cohen"
+   ]
+  },
+  {
+   "title": "Open Letter to Dr. Einstein from Four Soviet Scientists",
+   "authors": [
+    "Sergei Vavilov",
+    "A. N. Frumkin",
+    "A. F. Ioffe",
+    "N. N. Semyonov"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "World Government",
+    "Soviet Union",
+    "Ethics & Religion"
+   ],
+   "summary": "Four Soviet academicians argue that world government serves capitalist imperialism and criticize Einstein for lending it his support.",
+   "people": [
+    "Albert Einstein"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "A Reply to the Soviet Scientists",
+   "authors": [
+    "Albert Einstein"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 2,
+   "topics": [
+    "World Government",
+    "Soviet Union",
+    "International Control"
+   ],
+   "summary": "Einstein answers that economic systems alone cannot secure peace, and that avoiding annihilation requires supranational authority which the Soviet Union should not simply reject.",
+   "people": [
+    "Albert Einstein"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "International Control of Atomic Energy",
+   "authors": [
+    "J. Robert Oppenheimer"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Oppenheimer recounts the hopes behind the American control proposals, why cooperation failed to materialize with the Soviet Union, and what the history implies for the future.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Henry L. Stimson"
+   ]
+  },
+  {
+   "title": "A Poll of Scientists at Chicago, July 1945",
+   "authors": [
+    "Arthur H. Compton",
+    "Farrington Daniels"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 11,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Ethics & Religion",
+    "Scientists' Movement"
+   ],
+   "summary": "The sponsors describe for the first time how Metallurgical Laboratory scientists were polled before Hiroshima on whether and how the bomb should be used.",
+   "people": [],
+   "mentions": [
+    "James Franck",
+    "Leo Szilard"
+   ]
+  },
+  {
+   "title": "Loyalty Procedures of the A. E. C.: A Report and Recommendations",
+   "authors": [
+    "Byron S. Miller",
+    "Harrison S. Brown"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission"
+   ],
+   "summary": "The authors find weaknesses in the Commission's likely clearance procedure and draft safeguards covering suspension, charges, hearings, appeal, secrecy and standards.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Bomb Explosions: Effects on an American City",
+   "authors": [
+    "R. E. Lapp"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Lapp traces blast and radiation damage from air and underwater bursts over a hypothetical city, applies them to Washington, and considers defensive measures.",
+   "people": [],
+   "mentions": [
+    "Leslie R. Groves"
+   ]
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 22,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Kihss reports December statements and meetings, including Austin's defense of the American proposal and Poland's parting complaint in the Security Council about stalled talks.",
+   "people": [],
+   "mentions": [
+    "Warren R. Austin",
+    "Frederick H. Osborn",
+    "Juliusz Katz-Suchy"
+   ]
+  },
+  {
+   "title": "Manpower for Research",
+   "authors": [
+    "George Sacher"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 24,
+   "topics": [
+    "Science & Research Policy",
+    "Education & Public Opinion",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "A summary of the Steelman report's fourth volume warns that scarce trained scientists limit research, with low salaries eroding university teaching.",
+   "people": [],
+   "mentions": [
+    "John R. Steelman"
+   ]
+  },
+  {
+   "title": "The Nation's Medical Research",
+   "authors": [
+    "E. S. Guzman Barron"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 26,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Barron summarizes the Steelman report's medical volume on funding sources, strained medical schools and federal organization, and wants more attention to training enough physicians.",
+   "people": [],
+   "mentions": [
+    "John R. Steelman"
+   ]
+  },
+  {
+   "title": "Scientist in Russia",
+   "authors": [],
+   "department": "",
+   "category": "Book Reviews",
+   "leaf": 28,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "A review praising Eric Ashby's balanced account of how Soviet science is planned and organized, and asking what turned Soviet policy against cooperation.",
+   "people": [
+    "Eric Ashby"
+   ],
+   "mentions": [
+    "Peter Kapitza"
+   ]
+  },
+  {
+   "title": "A Scientist Speaks for the Small Nations",
+   "authors": [
+    "Jan Belehradek"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 29,
+   "topics": [
+    "Raw Materials & Industry",
+    "International Control",
+    "Europe & Other Nations"
+   ],
+   "summary": "A Czechoslovak biologist and parliamentarian says his uranium-producing country uses radioactive material only peacefully and pleads for great-power atomic agreement.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The N. Y. Sun Retracts Inaccurate Statements about the Bulletin",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 30,
+   "topics": [
+    "Education & Public Opinion",
+    "Security & Loyalty"
+   ],
+   "summary": "The New York Sun withdraws a story that portrayed the Bulletin as Communist inspired, built on an article by David Cavers.",
+   "people": [
+    "David F. Cavers"
+   ],
+   "mentions": [
+    "Edward S. Greenbaum",
+    "Harold H. Stern"
+   ]
+  }
+ ]
+}

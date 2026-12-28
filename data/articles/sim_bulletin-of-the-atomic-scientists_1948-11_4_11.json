@@ -1,0 +1,305 @@
+{
+ "cover": "Paris Assembly takes up the atomic deadlock",
+ "about": "The General Assembly debates atomic control in Paris. Also Morse on free research, Truman answering Dewey, more comments on scientists' responsibility, radiation biology, UNESCO science and the AEC's fourth report.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "John A. Simpson",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Kenneth S. Cole",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Samuel A. Goudsmit",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Martyl",
+   "role": "Cover and Designs"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Atomic Energy and the General Assembly",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "The editorial laments that atomic control has become one quarrel among many, and urges continued reasonableness to keep open the path to peace.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Fred M. Vinson",
+    "Joseph Stalin"
+   ]
+  },
+  {
+   "title": "Report from Paris",
+   "authors": [
+    "Stephen White"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "White reports from the General Assembly on the atomic debate, overshadowed by the Berlin and Palestine crises.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Energy Debates in the UN",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 5,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Condensed speeches and draft resolutions from the Paris debate, with editorial notes on the positions of the United States, the Soviet Union and others.",
+   "people": [],
+   "mentions": [
+    "Andrei Vishinsky",
+    "Warren R. Austin",
+    "Bernard M. Baruch"
+   ]
+  },
+  {
+   "title": "Dr. Einstein's Letter",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 9,
+   "topics": [
+    "World Government"
+   ],
+   "summary": "Explains that the Polish version of Einstein's message was a garbled translation of an earlier letter to the congress organizing committee.",
+   "people": [
+    "Albert Einstein"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Freedom of Thought in Science",
+   "authors": [
+    "Philip M. Morse"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 14,
+   "topics": [
+    "Secrecy & Information",
+    "Science & Research Policy"
+   ],
+   "summary": "Morse warns against growing restrictions on scientific discussion and suggests where limits on exchanging information might safely be drawn.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "President Truman Answers Dewey",
+   "authors": [
+    "Harry S. Truman"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 15,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "International Control"
+   ],
+   "summary": "From a Milwaukee speech, Truman reaffirms civilian control of atomic energy and the pursuit of international agreement in reply to Dewey.",
+   "people": [],
+   "mentions": [
+    "Thomas E. Dewey"
+   ]
+  },
+  {
+   "title": "A Scientists' Strike Will Not Insure Peace",
+   "authors": [
+    "Harold C. Urey"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Ethics & Religion",
+    "World Government",
+    "Scientists' Movement"
+   ],
+   "summary": "Urey objects to scientists dictating policy by refusing weapons work and holds that only world government can secure peace.",
+   "people": [],
+   "mentions": [
+    "Cuthbert Daniel",
+    "Arthur M. Squires",
+    "A. P. Lerner"
+   ]
+  },
+  {
+   "title": "The World Needs New Ethical Standards",
+   "authors": [
+    "Max von Laue"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "Von Laue traces the decline since the nineteenth century in limits on warfare, seeing a loss of ethical standards behind the scientists' dilemma.",
+   "people": [],
+   "mentions": [
+    "Cuthbert Daniel",
+    "Arthur M. Squires"
+   ]
+  },
+  {
+   "title": "A Rebellious Scientist After Two Years",
+   "authors": [
+    "Norbert Wiener"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 17,
+   "topics": [
+    "Ethics & Religion",
+    "Scientists' Movement",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Wiener revisits his refusal to aid military work and finds scientists' degradation into morally irresponsible hired hands has advanced faster than he feared.",
+   "people": [],
+   "mentions": [
+    "Cuthbert Daniel",
+    "Arthur M. Squires"
+   ]
+  },
+  {
+   "title": "An English Physicist Considers His Obligations",
+   "authors": [
+    "H. S. W. Massey"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "A London physicist says scientists rarely picture the destructive use of their work, and that a suitable climate of opinion is needed to prompt conscience.",
+   "people": [],
+   "mentions": [
+    "Cuthbert Daniel",
+    "Arthur M. Squires"
+   ]
+  },
+  {
+   "title": "The \"Mystery\" of Biological Radiation Effects",
+   "authors": [
+    "Austin M. Brues"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 20,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Brues explains how radiation damages living cells, aiming to dispel fear that comes from treating a natural phenomenon as mysterious.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "FAS Forms a Scientists' Committee on Loyalty",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 21,
+   "topics": [
+    "Security & Loyalty",
+    "Scientists' Movement"
+   ],
+   "summary": "The Federation announces a Princeton-based committee to advise scientists facing clearance problems, press for fair hearings and inform the public.",
+   "people": [],
+   "mentions": [
+    "W. A. Higinbotham",
+    "A. S. Wightman",
+    "Albert Einstein",
+    "Edward U. Condon"
+   ]
+  },
+  {
+   "title": "UNESCO and the Physical Sciences",
+   "authors": [
+    "Bart J. Bok"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 22,
+   "topics": [
+    "Science & Research Policy",
+    "United Nations",
+    "Europe & Other Nations"
+   ],
+   "summary": "Bok reviews two years of UNESCO science programs and urges American scientists to help them serve peace.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Fourth Semi-Annual Report of the United States Atomic Energy Commission",
+   "authors": [
+    "U.S. Atomic Energy Commission"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 27,
+   "topics": [
+    "Atomic Energy Commission",
+    "Science & Research Policy",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Condensed chapters on particle accelerators, construction, raw materials and administration, including personnel security, Los Alamos land jurisdiction and patents.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

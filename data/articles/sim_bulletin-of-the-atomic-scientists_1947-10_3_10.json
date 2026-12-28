@@ -1,0 +1,281 @@
+{
+ "cover": "Atomic power versus world security",
+ "about": "Weighs postponing atomic power to secure control, debates the vetoed National Science Foundation bill, prints the Osborn and Gromyko exchange and the Soviet answers to British questions, and reports on radioisotope distribution.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Survival Before Progress",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "International Control",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "As the UN commission adopts its second report, argues that banning large-scale production of fissionable material deserves study as a way out of deadlock.",
+   "people": [],
+   "mentions": [
+    "Andrei A. Gromyko",
+    "Alexander Cadogan"
+   ]
+  },
+  {
+   "title": "Atomic Power Versus World Security",
+   "authors": [
+    "David F. Cavers"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "International Control",
+    "Peaceful Uses & Power",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Argues that postponing nuclear power would make seizure and cheating easier to prevent and might cost less than the armaments otherwise needed.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Is There Some Hope for World Government?",
+   "authors": [
+    "Glen H. Taylor"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "World Government",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "The Idaho senator describes growing congressional support for strengthening the United Nations into a government able to prevent war.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The National Science Foundation Bill and the President's Veto",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 9,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Summarizes the foundation bill Congress passed and quotes President Truman's reasons for vetoing its independent administrative arrangement.",
+   "people": [
+    "Harry S. Truman"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "The Deficiencies of the National Science Foundation Bill",
+   "authors": [
+    "Don K. Price"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Defends the veto, arguing that a part-time board would escape presidential responsibility and budget badly, and suggests changes.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 14,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reports the adoption of the Commission's second report, debates on quotas and inspection, and the British questionnaire on Soviet proposals.",
+   "people": [],
+   "mentions": [
+    "Andrei A. Gromyko",
+    "Alexander Cadogan",
+    "Ignace Zlotowski"
+   ]
+  },
+  {
+   "title": "The Russians Delay Action on Atomic Control",
+   "authors": [
+    "Frederick Osborn"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 18,
+   "topics": [
+    "Soviet Union",
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "The American deputy delegate blames the deadlock on Soviet positions on sovereignty, inspection and international operation of dangerous plants.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Russian Delegate's Reply to Osborn",
+   "authors": [
+    "Andrei A. Gromyko"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 20,
+   "topics": [
+    "Soviet Union",
+    "International Control"
+   ],
+   "summary": "Rejects Osborn's account and says the United States avoids fixing when control and inspection would begin.",
+   "people": [],
+   "mentions": [
+    "Frederick Osborn"
+   ]
+  },
+  {
+   "title": "Gromyko Replies to Cadogan Questionnaire",
+   "authors": [
+    "Andrei A. Gromyko"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 22,
+   "topics": [
+    "Soviet Union",
+    "International Control"
+   ],
+   "summary": "Full text of answers to British questions on the Soviet plan, including timing, the commission's recommendations and the scope of inspection.",
+   "people": [],
+   "mentions": [
+    "Alexander Cadogan"
+   ]
+  },
+  {
+   "title": "Joint Resolution to Strengthen the United Nations",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 23,
+   "topics": [
+    "World Government",
+    "United Nations",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Text of a congressional resolution asking the President to seek a UN conference to make the organization capable of enforcing world law.",
+   "people": [],
+   "mentions": [
+    "Glen H. Taylor"
+   ]
+  },
+  {
+   "title": "Report on Domestic Distribution of Radioisotopes",
+   "authors": [
+    "U.S. Atomic Energy Commission"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 24,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Atomic Energy Commission",
+    "Science & Research Policy"
+   ],
+   "summary": "Reviews a year of radioisotope shipments, transport safety rules and uses in medicine, research and industry.",
+   "people": [],
+   "mentions": [
+    "Edward H. Reinhard"
+   ]
+  },
+  {
+   "title": "World Distribution of Radioisotopes Announced",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 28,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Europe & Other Nations",
+    "Atomic Energy Commission"
+   ],
+   "summary": "President Truman announces that radioisotopes for medical and biological research will be offered abroad, with conditions for purchasers.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "On Understanding Science, by James B. Conant",
+   "authors": [
+    "David Hawkins"
+   ],
+   "department": "Books",
+   "category": "Book Reviews",
+   "leaf": 30,
+   "topics": [
+    "Science & Research Policy",
+    "Education & Public Opinion"
+   ],
+   "summary": "Praises Conant's historical approach to teaching science while questioning his hesitant view of the social sciences.",
+   "people": [
+    "James B. Conant"
+   ],
+   "mentions": []
+  }
+ ]
+}

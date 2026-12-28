@@ -1,0 +1,273 @@
+{
+ "cover": "Plans for international control take shape",
+ "about": "Condenses the State Department report proposing an Atomic Development Authority, prints a Chicago draft convention and comments, and reports a scientist's visit to Europe.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Plans for International Control Take Shape",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "International Control"
+   ],
+   "summary": "Introduces and compares the State Department report and the Chicago draft convention, two independent plans with notable similarities.",
+   "people": [],
+   "mentions": [
+    "Edward Teller",
+    "Harold C. Urey",
+    "Quincy Wright"
+   ]
+  },
+  {
+   "title": "Current Status of Domestic Legislation: An Amendment Is Amended",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 0,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Military & Strategy"
+   ],
+   "summary": "Follows the fight over the Vandenberg amendment, public protest against it, and Eisenhower's support for civilian control with military liaison.",
+   "people": [],
+   "mentions": [
+    "Arthur H. Vandenberg",
+    "Brien McMahon",
+    "Dwight D. Eisenhower",
+    "T. R. Hogness"
+   ]
+  },
+  {
+   "title": "State Department Report on the Control of Atomic Energy",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 1,
+   "topics": [
+    "International Control",
+    "Atomic Energy Commission",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Condensed text of the board of consultants' report proposing international ownership and management of dangerous atomic activities by an Atomic Development Authority.",
+   "people": [],
+   "mentions": [
+    "James F. Byrnes",
+    "Dean Acheson",
+    "David E. Lilienthal",
+    "J. Robert Oppenheimer"
+   ]
+  },
+  {
+   "title": "The State Dep't Report: A Ray of Hope",
+   "authors": [
+    "Edward Teller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 9,
+   "topics": [
+    "International Control"
+   ],
+   "summary": "Teller praises the report's bold plan for an authority that both develops atomic energy and prevents its military use.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Draft for a Convention on Atomic Energy",
+   "authors": [
+    "Quincy Wright"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 10,
+   "topics": [
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "A draft treaty prepared with Chicago scientists sets out definitions, inspection and administrative commissions, individual offenses and enforcement.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "H. C. Urey on State Dept. Report",
+   "authors": [
+    "Harold C. Urey"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "Urey calls the report the most statesmanlike proposal yet and says the central problem is safe control of dangerous materials.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Energy and the UNO Atomic Energy Commission",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Considers, from a British standpoint, the commission's terms of reference, sanctions, and why eliminating atomic weapons is the only acceptable policy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Scientist's Visit to England and France",
+   "authors": [
+    "J. A. Simpson"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "Scientists' Movement",
+    "Europe & Other Nations"
+   ],
+   "summary": "Simpson reports on a London conference on science and welfare, foreign scientists' organizations and European views of American atomic policy.",
+   "people": [],
+   "mentions": [
+    "A. V. Hill",
+    "P. M. S. Blackett",
+    "Frédéric Joliot"
+   ]
+  },
+  {
+   "title": "Association of Northern California Scientists",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 17,
+   "topics": [
+    "Scientists' Movement"
+   ],
+   "summary": "Introduces a vigorous new scientists' group among those emerging across the country.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Labor Leaders and Atomic Scientists Meet",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 17,
+   "topics": [
+    "Scientists' Movement",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Reports a first joint meeting of labor representatives and scientists on atomic energy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "National Committee for Civilian Control Announced",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 17,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Education & Public Opinion"
+   ],
+   "summary": "Announces a national committee formed to campaign for civilian control of atomic energy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "No Insurance for Atomic Bomb Victims",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 17,
+   "topics": [
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Notes a British insurer's announcement concerning atomic bomb risk in future life policies.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Navy Test Postponed",
+   "authors": [],
+   "department": "News",
+   "category": "News & Notes",
+   "leaf": 19,
+   "topics": [
+    "Military & Strategy",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Reports the postponement of the Bikini test and the appointment of a civilian commission and congressional observers.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Leverett Saltonstall"
+   ]
+  },
+  {
+   "title": "\"The Atomic Bomb\"",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 19,
+   "topics": [
+    "Education & Public Opinion"
+   ],
+   "summary": "Announces a second edition of the Chicago scientists' pamphlet.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Senator Ball on Control of Atomic Energy",
+   "authors": [
+    "Joseph H. Ball"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 19,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Military & Strategy"
+   ],
+   "summary": "The senator states his opposition to military control of atomic energy at home.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Baruch Appointed to UNO Atomic Energy Commission",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 19,
+   "topics": [
+    "United Nations",
+    "International Control"
+   ],
+   "summary": "Reports Bernard Baruch's appointment as American representative and the advisers he has named.",
+   "people": [
+    "Bernard M. Baruch"
+   ],
+   "mentions": [
+    "Herbert Bayard Swope",
+    "Harry S. Truman"
+   ]
+  }
+ ]
+}

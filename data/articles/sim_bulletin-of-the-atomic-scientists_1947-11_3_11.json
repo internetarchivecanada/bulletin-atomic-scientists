@@ -1,0 +1,269 @@
+{
+ "cover": "Britain, Canada and the atomic deadlock",
+ "about": "Presents British views favouring compromise on atomic control, a study of research secrecy rules, Canada's wartime atomic work, the UN commission's second report, Lilienthal on public and industrial roles, and guided missiles.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Virginia Penn",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward Teller",
+   "role": "Editorial Board"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Britain and the Atomic Bomb",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "International Control",
+    "Europe & Other Nations",
+    "Military & Strategy"
+   ],
+   "summary": "Introduces two British documents and explains why Britain seeks compromise, wary of serving as America's buffer in an atomic war.",
+   "people": [],
+   "mentions": [
+    "N. F. Mott"
+   ]
+  },
+  {
+   "title": "International Control: The Choice Before This Country",
+   "authors": [
+    "N. F. Mott"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "International Control",
+    "Europe & Other Nations",
+    "Military & Strategy"
+   ],
+   "summary": "A British physicist weighs what short-term agreement is possible and whether Britain should build atomic bombs.",
+   "people": [],
+   "mentions": [
+    "P. M. S. Blackett"
+   ]
+  },
+  {
+   "title": "British Association of Scientific Workers Analyzes the Deadlock",
+   "authors": [
+    "British Association of Scientific Workers"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 5,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "Europe & Other Nations"
+   ],
+   "summary": "A condensed memorandum listing points of agreement and urging less secrecy and wider negotiations to overcome the impasse.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Security Regulations in the Field of Nuclear Research",
+   "authors": [
+    "Bart J. Bok",
+    "Francis Friedman",
+    "Victor Weisskopf"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "Secrecy & Information",
+    "Science & Research Policy",
+    "Security & Loyalty"
+   ],
+   "summary": "Sets out American rules on declassification and control of nuclear information, with researchers' criticisms of their effect on science.",
+   "people": [],
+   "mentions": [
+    "Richard C. Tolman",
+    "David E. Lilienthal"
+   ]
+  },
+  {
+   "title": "Canada's Participation in Atomic Energy Development",
+   "authors": [
+    "George C. Laurence"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Europe & Other Nations",
+    "Science & Research Policy",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "A participant tells how Canadian scientists contributed to wartime atomic work at Ottawa, Montreal and Chalk River.",
+   "people": [],
+   "mentions": [
+    "C. J. Mackenzie",
+    "James Chadwick",
+    "R. H. Fowler"
+   ]
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 16,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reports the General Assembly debate, including Marshall's warning, Vishinsky's war-propaganda resolution and smaller nations' views.",
+   "people": [],
+   "mentions": [
+    "George C. Marshall",
+    "Andrei Y. Vishinsky",
+    "Herbert V. Evatt",
+    "Trygve Lie"
+   ]
+  },
+  {
+   "title": "The Second Report of the UN A.E.C. to the Security Council",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 19,
+   "topics": [
+    "United Nations",
+    "International Control"
+   ],
+   "summary": "A skeleton account of the second report, with its transmittal letter, topic list and extracts on agency powers.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Energy Is Your Business",
+   "authors": [
+    "David E. Lilienthal"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 22,
+   "topics": [
+    "Education & Public Opinion",
+    "Atomic Energy Commission"
+   ],
+   "summary": "An Indiana community speech urging citizens to keep atomic decisions in their own hands by informing themselves.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Energy and American Industry",
+   "authors": [
+    "David E. Lilienthal"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 26,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry",
+    "Atomic Energy Commission"
+   ],
+   "summary": "A Detroit speech inviting private industry into atomic development and listing the problems to solve before atomic power is practical.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "An Introduction to the Problem of Guided Missiles",
+   "authors": [
+    "Lawrence R. Hafstad"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 28,
+   "topics": [
+    "Arms Race & Weapons",
+    "Military & Strategy",
+    "Science & Research Policy"
+   ],
+   "summary": "Explains the engineering challenges of guided missiles and why they should be approached as research rather than design.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Heisenberg on the German Uranium Project",
+   "authors": [
+    "Samuel A. Goudsmit"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 30,
+   "topics": [
+    "Europe & Other Nations",
+    "Science & Research Policy",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Disputes Werner Heisenberg's account, which suggests German physicists chose not to build a bomb.",
+   "people": [
+    "Werner Heisenberg"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Association of Scientists for Atomic Education News",
+   "authors": [
+    "Walter C. Beard Jr."
+   ],
+   "department": "Association of Scientists for Atomic Education News",
+   "category": "News & Notes",
+   "leaf": 31,
+   "topics": [
+    "Education & Public Opinion",
+    "Scientists' Movement"
+   ],
+   "summary": "Reports the board's September meeting and plans to evaluate and unify its educational programmes.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "cover": "Pearl Harbor anniversary and international control",
+ "about": "The first issue urges international control of atomic weapons ahead of the Moscow conference, and reports on the Senate hearings and the new organizations of atomic scientists.",
+ "masthead": [],
+ "articles": [
+  {
+   "title": "Pearl Harbor Anniversary and the Moscow Conference",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 0,
+   "topics": [
+    "International Control",
+    "U.S. Politics & Legislation",
+    "Soviet Union"
+   ],
+   "summary": "A statement by the Chicago scientists urges Americans to work for international control of atomic weapons and welcomes talks on the subject at Moscow.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon",
+    "Harold C. Urey"
+   ]
+  },
+  {
+   "title": "The Atomic Scientists of Chicago",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 0,
+   "topics": [
+    "Scientists' Movement"
+   ],
+   "summary": "Describes the founding, aims, membership and officers of the Chicago organization of Manhattan Project scientists.",
+   "people": [],
+   "mentions": [
+    "James Franck",
+    "Glenn T. Seaborg",
+    "Harold C. Urey",
+    "Farrington Daniels",
+    "Eugene Rabinowitch",
+    "J. A. Simpson"
+   ]
+  },
+  {
+   "title": "The Federation of Atomic Scientists",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 1,
+   "topics": [
+    "Scientists' Movement"
+   ],
+   "summary": "Recounts how the project site associations formed a federation with a Washington office, and introduces the newer groups in New York and Oak Ridge.",
+   "people": [],
+   "mentions": [
+    "J. A. Simpson",
+    "Austin M. Brues",
+    "H. H. Goldsmith"
+   ]
+  },
+  {
+   "title": "The Policy of A.L.A.S.",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 1,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Scientists' Movement"
+   ],
+   "summary": "The Los Alamos association sets out its policy of seeking world control of nuclear energy and rejecting control by one nation or bloc.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Senate Hearings on Atomic Energy",
+   "authors": [],
+   "department": "Congressional News",
+   "category": "News & Notes",
+   "leaf": 2,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "International Control",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Summarizes early testimony before the McMahon committee by Sachs, Groves, Urey, Langmuir and Bush on the bomb, inspection, secrecy and control.",
+   "people": [
+    "Leslie R. Groves",
+    "Harold C. Urey",
+    "Irving Langmuir",
+    "Vannevar Bush"
+   ],
+   "mentions": [
+    "Brien McMahon",
+    "Alexander Sachs",
+    "Arthur H. Vandenberg",
+    "Leo Szilard",
+    "Albert Einstein"
+   ]
+  },
+  {
+   "title": "The May-Johnson Bill",
+   "authors": [],
+   "department": "Congressional News",
+   "category": "News & Notes",
+   "leaf": 2,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Scientists' Movement"
+   ],
+   "summary": "Reviews the Chicago scientists' campaign against the May-Johnson bill and the bill's stalled state in the House.",
+   "people": [],
+   "mentions": [
+    "Leo Szilard",
+    "Harold C. Urey",
+    "Arthur H. Compton",
+    "E. U. Condon",
+    "Edward Levi"
+   ]
+  },
+  {
+   "title": "Truman-Attlee-King Conference",
+   "authors": [],
+   "department": "Congressional News",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Assesses the three-power statement on atomic energy, welcoming its call for safeguards but faulting its lack of urgency and of prior understanding with Russia.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Clement Attlee",
+    "Mackenzie King"
+   ]
+  },
+  {
+   "title": "News of Scientific Societies",
+   "authors": [],
+   "department": "News of Scientific Societies",
+   "category": "News & Notes",
+   "leaf": 4,
+   "topics": [
+    "Scientists' Movement",
+    "Science & Research Policy"
+   ],
+   "summary": "Reports the conference founding a national scientists' federation, American Physical Society resolutions on control, and statements by the French Academy and the American Chemical Society.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Chicago Activities",
+   "authors": [],
+   "department": "Chicago Activities",
+   "category": "News & Notes",
+   "leaf": 5,
+   "topics": [
+    "Scientists' Movement",
+    "Education & Public Opinion"
+   ],
+   "summary": "Notes a forthcoming book on the bomb and the work of the Chicago group's speakers, radio, materials and records committees.",
+   "people": [],
+   "mentions": [
+    "J. Robert Oppenheimer",
+    "Leo Szilard",
+    "Harold C. Urey",
+    "Eugene P. Wigner",
+    "Philip Morrison",
+    "Katharine Way"
+   ]
+  }
+ ]
+}

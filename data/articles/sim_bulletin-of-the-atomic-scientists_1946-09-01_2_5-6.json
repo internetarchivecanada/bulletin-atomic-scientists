@@ -1,0 +1,361 @@
+{
+ "cover": "International science, Bikini and arms races",
+ "about": "Calls for an international organization of scientists and examines Bikini's public impact, disarmament, atomic power economics, arms races, the American control plan, the new Atomic Energy Act and national laboratories.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "International Cooperation of Scientists",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "Scientists' Movement",
+    "International Control"
+   ],
+   "summary": "Welcomes resumed scientific conferences but argues scientists need an international organization devoted to securing international control of atomic energy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Bikini Tests and Public Opinion",
+   "authors": [
+    "William L. Laurence"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Education & Public Opinion"
+   ],
+   "summary": "Argues that handling of the Bikini tests left the public wrongly reassured, although the underwater blast showed atomic weapons' grave dangers.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "How to Keep the Peace: An Analysis and a Proposal",
+   "authors": [
+    "Abba P. Lerner"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Arms Race & Weapons",
+    "International Control"
+   ],
+   "summary": "Analyzes sources of resistance to disarmament and proposes features an effective system needs, including inspection and collective security against aggressors.",
+   "people": [],
+   "mentions": [
+    "David E. Lilienthal"
+   ]
+  },
+  {
+   "title": "Two International Scientific Meetings in England",
+   "authors": [
+    "Henry A. Boorse"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Scientists' Movement",
+    "International Control"
+   ],
+   "summary": "Reports the Oxford atomic scientists' conference, with its discussion of control, power applications and international organization.",
+   "people": [],
+   "mentions": [
+    "Mark Oliphant",
+    "P. M. S. Blackett"
+   ]
+  },
+  {
+   "title": "A World Federation of Scientific Workers",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "Scientists' Movement",
+    "Science & Research Policy"
+   ],
+   "summary": "Describes the London meeting that founded a world federation of scientific workers' associations concerned with science's social responsibility.",
+   "people": [],
+   "mentions": [
+    "P. M. S. Blackett",
+    "J. D. Bernal",
+    "Henry A. Boorse",
+    "Paul Doty",
+    "E. H. S. Burhop"
+   ]
+  },
+  {
+   "title": "The Economic Aspects of Atomic Power",
+   "authors": [
+    "Jacob Marschak"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 7,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "An economist assesses how atomic power might affect fuel transport, production costs, national income and industry, and how military subsidy bears on international control.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Pattern of an Armaments Race",
+   "authors": [
+    "Gregory Bateson"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 9,
+   "topics": [
+    "Arms Race & Weapons",
+    "Military & Strategy"
+   ],
+   "summary": "Part one of an anthropologist's analysis of arms races as self-reinforcing interactions between nations, with suggestions for research and action.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The UN Atomic Energy Commission",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "United Nations",
+    "Soviet Union",
+    "International Control"
+   ],
+   "summary": "Follows committee debate on the Soviet proposal and the start of the Scientific and Technical Subcommittee's work through August.",
+   "people": [],
+   "mentions": [
+    "Andrei Gromyko",
+    "Richard C. Tolman",
+    "H. A. Kramers",
+    "J. Robert Oppenheimer",
+    "C. L. Hsia"
+   ]
+  },
+  {
+   "title": "The US Plan for Control of Atomic Energy",
+   "authors": [
+    "John M. Hancock"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 13,
+   "topics": [
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "Baruch's associate explains the American proposal, emphasizing effective safeguards, the veto, staged disclosure of information and eventual disposal of bombs.",
+   "people": [],
+   "mentions": [
+    "Bernard M. Baruch"
+   ]
+  },
+  {
+   "title": "Bill Permits Use of Surplus Sales for International Exchange of Students",
+   "authors": [
+    "William Benton"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 15,
+   "topics": [
+    "Europe & Other Nations",
+    "Science & Research Policy"
+   ],
+   "summary": "Explains the Fulbright act, which funds student and scholar exchanges from sales of surplus American property abroad.",
+   "people": [],
+   "mentions": [
+    "J. William Fulbright",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Prof. Auger on U. S. Control Plan",
+   "authors": [
+    "Pierre Auger"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 16,
+   "topics": [
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "A French physicist praises the American plan and suggests a generous gesture, such as halting bomb assembly, to improve the atmosphere.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Power Costs Reported to UN Commission",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 16,
+   "topics": [
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Newspaper excerpts on a report estimating that nuclear power plants would cost somewhat more to run than coal plants under present prices.",
+   "people": [],
+   "mentions": [
+    "Charles A. Thomas"
+   ]
+  },
+  {
+   "title": "The Atomic Energy Act: An Analysis",
+   "authors": [
+    "Edward H. Levi"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 17,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "Secrecy & Information"
+   ],
+   "summary": "A law professor examines the new Act's powers over information, property, production and research, noting how broadly its restrictions reach.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Plans for Nuclear Research in U.S.: The Argonne National Laboratory",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 19,
+   "topics": [
+    "Science & Research Policy",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Describes the organization of Argonne, run by the University of Chicago for a council of midwestern institutions, and its research plans.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Nuclear Research Center at Camp Upton, N.Y.",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 20,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "Nine eastern universities form a corporation to run a new Long Island laboratory with accelerators and a pile.",
+   "people": [],
+   "mentions": [
+    "Philip M. Morse"
+   ]
+  },
+  {
+   "title": "The Oak Ridge Institute",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 20,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "Southeastern universities propose a cooperative institute using Oak Ridge facilities for advanced nuclear research and training.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Debate on World Government or Discussion of Atomic Energy Control",
+   "authors": [
+    "William T. R. Fox"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 21,
+   "topics": [
+    "World Government",
+    "International Control",
+    "Secrecy & Information"
+   ],
+   "summary": "Argues the Lilienthal-Baruch proposals reconcile world government advocates and skeptics, criticizes censorship and lists questions still unresolved.",
+   "people": [],
+   "mentions": [
+    "David E. Lilienthal",
+    "Bernard M. Baruch",
+    "Robert M. Hutchins"
+   ]
+  },
+  {
+   "title": "Staff Reorganization in the National Committee on Atomic Information",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 22,
+   "topics": [
+    "Education & Public Opinion"
+   ],
+   "summary": "Announces staff changes at the committee, including a new acting director and editorial director.",
+   "people": [],
+   "mentions": [
+    "Daniel Melcher",
+    "Helen Dwight Reid",
+    "Livingston Hartley"
+   ]
+  },
+  {
+   "title": "“Our Atomic World” Published",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 23,
+   "topics": [
+    "Education & Public Opinion",
+    "Scientists' Movement"
+   ],
+   "summary": "Notes a new pamphlet by Los Alamos scientists with a foreword by Enrico Fermi.",
+   "people": [],
+   "mentions": [
+    "R. E. Marshak",
+    "E. C. Nelson",
+    "L. I. Schiff",
+    "Enrico Fermi"
+   ]
+  },
+  {
+   "title": "Federation of American Scientists",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 23,
+   "topics": [
+    "Scientists' Movement"
+   ],
+   "summary": "Announces the seven members elected to the Federation's incoming administrative committee.",
+   "people": [],
+   "mentions": [
+    "William A. Higinbotham",
+    "Philip Morrison",
+    "Melba Phillips",
+    "Robert R. Wilson",
+    "David Hawkins"
+   ]
+  }
+ ]
+}

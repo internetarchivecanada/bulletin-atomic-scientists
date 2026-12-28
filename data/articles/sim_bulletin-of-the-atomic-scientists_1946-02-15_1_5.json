@@ -1,0 +1,234 @@
+{
+ "cover": "The Navy's bomb test at Bikini",
+ "about": "Questions the planned Operation Crossroads test, and carries pieces on aerial survey, power economics, world government, religion and Soviet atomic capability.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Operation Crossroads: The Effect of the Atomic Bomb on Naval Power",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "Military & Strategy",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Criticizes the Navy's planned Bikini tests for neglecting radiation effects on crews and risking a false sense of security.",
+   "people": [],
+   "mentions": [
+    "W. H. P. Blandy",
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "Atomic Energy Controls: 4. Aerial Survey, an Aid in Mining Control",
+   "authors": [
+    "Jerome Fisher"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 0,
+   "topics": [
+    "International Control",
+    "Raw Materials & Industry"
+   ],
+   "summary": "A geologist argues that aerial photography would let international inspectors find unregistered uranium mines across most of the earth.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Economics of Atomic Power",
+   "authors": [
+    "Jacob Marschak"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Peaceful Uses & Power",
+    "International Control"
+   ],
+   "summary": "Weighs what nations would sacrifice by postponing atomic power to ease inspection, comparing likely energy costs and their effect on products.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Scientist Views the World Situation",
+   "authors": [
+    "Harold C. Urey"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "World Government",
+    "International Control",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Urey argues there is no defense against the bomb, rejects preventive war and armed camps, and calls for world government.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Senate Hearings on Atomic Energy",
+   "authors": [],
+   "department": "Congressional News",
+   "category": "News & Notes",
+   "leaf": 4,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Military & Strategy",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Resumes reports of committee testimony, including John von Neumann and Raymond Swing on atomic development and civilian control.",
+   "people": [],
+   "mentions": [
+    "John von Neumann",
+    "Raymond Gram Swing",
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "President Truman Endorses the McMahon Bill",
+   "authors": [],
+   "department": "Congressional News",
+   "category": "Documents & Statements",
+   "leaf": 4,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Prints the President's views on S. 1717, supporting civilian control through an atomic energy commission.",
+   "people": [
+    "Harry S. Truman"
+   ],
+   "mentions": [
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "The Common Moral Task",
+   "authors": [
+    "Bernard Iddings Bell"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 6,
+   "topics": [
+    "Ethics & Religion"
+   ],
+   "summary": "A churchman tells a Chicago conference that atomic scientists now face the moral collapse of modern society alongside religious leaders.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Russia and the Atomic Bomb",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 7,
+   "topics": [
+    "Soviet Union",
+    "Arms Race & Weapons",
+    "Science & Research Policy"
+   ],
+   "summary": "Dismisses rumors of Soviet bombs but cites Russian work, including the discovery of spontaneous fission, as evidence of strong nuclear research.",
+   "people": [],
+   "mentions": [
+    "Georgy Flerov",
+    "Konstantin Petrzhak"
+   ]
+  },
+  {
+   "title": "Declassification Committee Issues Report",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 8,
+   "topics": [
+    "Secrecy & Information",
+    "Science & Research Policy"
+   ],
+   "summary": "Reports the Tolman committee's plan for releasing Manhattan Project technical information in three categories.",
+   "people": [],
+   "mentions": [
+    "Richard C. Tolman",
+    "Leslie R. Groves",
+    "Arthur H. Compton",
+    "Ernest O. Lawrence",
+    "J. Robert Oppenheimer",
+    "Harold C. Urey"
+   ]
+  },
+  {
+   "title": "ASC Publishes Booklet \"The Atomic Bomb\"",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 8,
+   "topics": [
+    "Education & Public Opinion",
+    "Scientists' Movement"
+   ],
+   "summary": "Announces the Chicago scientists' popular booklet on atomic energy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "German Scientists in Russia",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 8,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "Considers German scientists now working in the Soviet Union and what they may add to its atomic development.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Quincy Wright and Edith Wynner Address the ASC",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 9,
+   "topics": [
+    "World Government",
+    "United Nations"
+   ],
+   "summary": "Reports two talks on whether the United Nations can control atomic energy or whether federal world government is needed.",
+   "people": [
+    "Quincy Wright",
+    "Edith Wynner"
+   ],
+   "mentions": [
+    "Emery Reves"
+   ]
+  },
+  {
+   "title": "Midwest Conference With Religious Leaders",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 9,
+   "topics": [
+    "Ethics & Religion",
+    "Scientists' Movement"
+   ],
+   "summary": "Records the resolution closing the conference of Midwestern religious leaders and scientists.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

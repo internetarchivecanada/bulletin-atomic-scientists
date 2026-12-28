@@ -1,0 +1,291 @@
+{
+ "cover": "Wallace dispute and control feasibility report",
+ "about": "Takes up Henry Wallace's criticism of the Baruch plan and Baruch's reply, reprints the UN scientists' report on whether control is feasible, and covers biological warfare, medical isotopes and world government.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Deadlock or Slow Progress?",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Asks whether the Baruch plan could be improved, urges willingness to negotiate amendments, and warns against splitting American support for international control along partisan lines.",
+   "people": [
+    "Bernard M. Baruch",
+    "Henry A. Wallace"
+   ],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "From the Letter to the President",
+   "authors": [
+    "Henry A. Wallace"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 1,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Wallace argues the American plan asks the Soviet Union to surrender its cards early and calls for an agreed schedule of stages.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Bernard M. Baruch"
+   ]
+  },
+  {
+   "title": "Memorandum to the President",
+   "authors": [
+    "Bernard M. Baruch"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 3,
+   "topics": [
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Rebuts Wallace's description of the American and Soviet proposals on stages, veto and enforcement; a note records their failure to agree on a joint statement.",
+   "people": [
+    "Henry A. Wallace"
+   ],
+   "mentions": [
+    "Harry S. Truman",
+    "Andrei Gromyko"
+   ]
+  },
+  {
+   "title": "The Scientific and Technical Aspects of Atomic Energy Control: A First Report",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 5,
+   "topics": [
+    "International Control",
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "The UN commission's scientific committee explains nuclear fuel production, uses and risks of diversion, concluding that effective control presents no insuperable technical obstacle.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "How Can Atomic Energy Be Controlled?",
+   "authors": [
+    "David E. Lilienthal"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "International Control"
+   ],
+   "summary": "Explains how the board of consultants approached the problem of control and why its reasoning led to an international authority.",
+   "people": [],
+   "mentions": [
+    "Bernard M. Baruch"
+   ]
+  },
+  {
+   "title": "Official Report on Biological Warfare",
+   "authors": [
+    "George W. Merck"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 15,
+   "topics": [
+    "Arms Race & Weapons",
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "Summarizes the American wartime biological warfare research program, its organization and findings on offensive feasibility and defense.",
+   "people": [],
+   "mentions": [
+    "Henry L. Stimson"
+   ]
+  },
+  {
+   "title": "The Atomic Bomb and the Prevention of War",
+   "authors": [
+    "Bertrand Russell"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "World Government",
+    "International Control",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Argues that only an international government holding a monopoly of armed force can prevent atomic war, and weighs other possible routes to peace.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Medical Uses of Atomic Energy",
+   "authors": [
+    "C. P. Rhoads"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 21,
+   "topics": [
+    "Peaceful Uses & Power"
+   ],
+   "summary": "A cancer researcher finds radioactive iodine and phosphorus useful for some disorders but disappointing against most cancers, while expecting later advances.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Research in France",
+   "authors": [
+    "Lew Kowarski"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 24,
+   "topics": [
+    "Europe & Other Nations",
+    "Peaceful Uses & Power",
+    "Science & Research Policy"
+   ],
+   "summary": "Describes the new French Atomic Energy Commission, its leadership, peaceful aims, research centers and prospects.",
+   "people": [],
+   "mentions": [
+    "Frédéric Joliot-Curie",
+    "Irène Joliot-Curie",
+    "Pierre Auger",
+    "Francis Perrin",
+    "Raoul Dautry"
+   ]
+  },
+  {
+   "title": "Summary of Council Sessions of the Federation of American Scientists",
+   "authors": [
+    "J. H. Rush"
+   ],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 24,
+   "topics": [
+    "Scientists' Movement"
+   ],
+   "summary": "Reports the Council's September meeting, including an international information center, study projects, discussion of UN negotiations and new officers.",
+   "people": [],
+   "mentions": [
+    "P. M. S. Blackett",
+    "Leo Szilard",
+    "J. Robert Oppenheimer",
+    "William A. Higinbotham",
+    "Robert R. Wilson",
+    "David Hawkins"
+   ]
+  },
+  {
+   "title": "The Pattern of an Armaments Race—Part II: An Analysis of Nationalism",
+   "authors": [
+    "Gregory Bateson"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 25,
+   "topics": [
+    "Arms Race & Weapons",
+    "World Government"
+   ],
+   "summary": "Analyzes nationalism as groups maximizing their own standing and suggests a world authority with many functions to diminish it.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Clinton Laboratories Training Program",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 27,
+   "topics": [
+    "Science & Research Policy",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Announces a year's training and research program on chain-reacting piles for about 35 scientists and engineers at Oak Ridge.",
+   "people": [],
+   "mentions": [
+    "Eugene P. Wigner",
+    "Frederick Seitz"
+   ]
+  },
+  {
+   "title": "A Compromise Suggestion by the British Association of Scientific Workers",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 28,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "Europe & Other Nations"
+   ],
+   "summary": "Explains Soviet objections to the Baruch plan and proposes an inspecting authority while nations keep ownership and operation of atomic plants.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Security Through the Sacrifice of Sovereignty",
+   "authors": [
+    "Chester I. Barnard"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 29,
+   "topics": [
+    "International Control",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Argues that control requires every nation to give up some sovereignty, and that failure would bring vulnerability, dispersal pressures and threats to democracy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Publications of the Baruch Office",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 31,
+   "topics": [
+    "Secrecy & Information",
+    "Education & Public Opinion"
+   ],
+   "summary": "Lists and describes four volumes of scientific information issued by the American delegation to the UN commission.",
+   "people": [],
+   "mentions": [
+    "Richard C. Tolman",
+    "J. Robert Oppenheimer",
+    "James Franck",
+    "Harold C. Urey",
+    "Ernest O. Lawrence"
+   ]
+  }
+ ]
+}

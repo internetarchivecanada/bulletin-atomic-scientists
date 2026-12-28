@@ -1,0 +1,222 @@
+{
+ "cover": "AEC cleared, Lilienthal resigns",
+ "about": "Reports on the Joint Committee's verdict on the AEC, security clearance, Lilienthal's resignation, the military weight of the bomb and the stalled United Nations talks.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Atomic Energy Commission, Congress and Scientists",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Secrecy & Information"
+   ],
+   "summary": "Weighs the end of the Hickenlooper affair and the softening of secrecy attitudes after the Soviet bomb, and urges bolder pursuit of atomic development.",
+   "people": [],
+   "mentions": [
+    "Bourke B. Hickenlooper",
+    "David E. Lilienthal",
+    "Harold C. Urey"
+   ]
+  },
+  {
+   "title": "Washington Notes",
+   "authors": [
+    "Anne Wilson Marks"
+   ],
+   "department": "Washington Notes",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Arms Race & Weapons",
+    "Military & Strategy"
+   ],
+   "summary": "Contrasts Washington's muted response to the Soviet bomb with 1945, covering production expansion, the AEC reports and the Army-Navy dispute.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon",
+    "Harry S. Truman",
+    "R. A. Ofstie",
+    "Omar N. Bradley"
+   ]
+  },
+  {
+   "title": "Mr. Lilienthal Resigns",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 3,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Reports Lilienthal's resignation after three years as AEC chairman, Truman's response and scientists' appreciation of his work.",
+   "people": [
+    "David E. Lilienthal"
+   ],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Joint Committee's Reports on AEC Investigation",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 5,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Security & Loyalty"
+   ],
+   "summary": "Summarizes the majority and minority findings on turnover, clearances, fellowships, isotopes, uranium loss, construction and reactors.",
+   "people": [],
+   "mentions": [
+    "Bourke B. Hickenlooper",
+    "David E. Lilienthal"
+   ]
+  },
+  {
+   "title": "AEC Security Clearance: The Scientists' Viewpoint",
+   "authors": [
+    "John A. Swartout"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission"
+   ],
+   "summary": "An Oak Ridge chemist and review board member describes how clearance works and suggests how employees and applicants could be treated more fairly.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Military Importance of the Atomic Bomb",
+   "authors": [
+    "Carl Kaysen"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "Military & Strategy",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Re-examines Blackett's analysis and argues that he understates the scale and effect of a possible atomic offensive.",
+   "people": [],
+   "mentions": [
+    "P. M. S. Blackett"
+   ]
+  },
+  {
+   "title": "General Bradley Outlines American Defense Plans",
+   "authors": [
+    "Omar N. Bradley"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 19,
+   "topics": [
+    "Military & Strategy",
+    "Europe & Other Nations"
+   ],
+   "summary": "Excerpts from an address setting out the basic defense plans of the United States.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Francis W. Carpenter"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 20,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reports the political committee debate on atomic control, including Romulo's letter and French-Canadian and Indian resolutions.",
+   "people": [],
+   "mentions": [
+    "Carlos P. Romulo",
+    "Lester B. Pearson"
+   ]
+  },
+  {
+   "title": "Interim Report on Six-Power Talks",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 22,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Record of the sponsoring powers' private meetings, their lists of topics and the persisting differences with the Soviet Union.",
+   "people": [],
+   "mentions": [
+    "Semyon K. Tsarapkin",
+    "Jean Chauvel"
+   ]
+  },
+  {
+   "title": "Must We Hide?",
+   "authors": [
+    "W. A. Shurcliff"
+   ],
+   "department": "",
+   "category": "Book Reviews",
+   "leaf": 27,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Reviews Ralph Lapp's book, which takes the discussion of bomb effects and defense well beyond Bradley's account of Bikini.",
+   "people": [
+    "Ralph E. Lapp"
+   ],
+   "mentions": [
+    "David Bradley"
+   ]
+  },
+  {
+   "title": "Peace or Pestilence",
+   "authors": [
+    "Franklin McLean"
+   ],
+   "department": "",
+   "category": "Book Reviews",
+   "leaf": 28,
+   "topics": [
+    "Arms Race & Weapons"
+   ],
+   "summary": "Reviews Theodor Rosebury's book on biological warfare, judging its technical analysis useful but its estimates of feasibility partly speculative.",
+   "people": [
+    "Theodor Rosebury"
+   ],
+   "mentions": [
+    "George W. Merck"
+   ]
+  }
+ ]
+}

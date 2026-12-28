@@ -1,0 +1,379 @@
+{
+ "cover": "Election politics and scientists' responsibility",
+ "about": "Scientists protest House committee methods; Truman, Lilienthal, Dewey and McMahon address science and atomic policy. A symposium opens on refusing weapons work, plus city dispersal and industrial location.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Alice Smith",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ruth Shils",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "T. H. Davies",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Clyde A. Hutchison Jr.",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Edward A. Shils",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "John A. Simpson",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Kenneth S. Cole",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Samuel A. Goudsmit",
+   "role": "Editorial Board"
+  },
+  {
+   "name": "Martyl",
+   "role": "Cover and Designs"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Eight Scientists Protest Thomas Committee's Methods",
+   "authors": [
+    "Harrison S. Brown",
+    "Karl T. Compton",
+    "Thorfin R. Hogness",
+    "Charles C. Lauritsen",
+    "Philip M. Morse",
+    "George B. Pegram"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 1,
+   "topics": [
+    "Security & Loyalty",
+    "U.S. Politics & Legislation",
+    "Science & Research Policy"
+   ],
+   "summary": "Eight scientists telegraph the President that House Un-American Activities Committee methods are harming government science and atomic energy work.",
+   "people": [],
+   "mentions": [
+    "J. Parnell Thomas",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "President Truman Speaks to the Scientists",
+   "authors": [
+    "Harry S. Truman"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 2,
+   "topics": [
+    "Science & Research Policy",
+    "Security & Loyalty",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Addressing the AAAS centennial, Truman discusses government's relation to research and the damage careless investigations do to scientific work.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "David E. Lilienthal",
+   "authors": [
+    "David E. Lilienthal"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 4,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission",
+    "Science & Research Policy"
+   ],
+   "summary": "Lilienthal warns that qualified people increasingly shun atomic work after Un-American activities investigations, and expresses faith that the public will judge fairly.",
+   "people": [
+    "David E. Lilienthal"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "A Message to the World Congress of Intellectuals",
+   "authors": [
+    "Albert Einstein"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 6,
+   "topics": [
+    "World Government",
+    "Ethics & Religion"
+   ],
+   "summary": "Einstein's correct text to the Breslau congress calls on intellectuals to overcome national loyalties and support a world government.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Challenge of the Atomic Age",
+   "authors": [
+    "Thomas E. Dewey"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 7,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "The Republican candidate's Phoenix speech on atomic energy stresses security and argues peaceful development should not be left solely to government.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Governor Dewey and the Atom",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 8,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission"
+   ],
+   "summary": "A New York Times editorial and the Bulletin's comment fault Dewey's speech, followed by a wire asking him to clarify his position.",
+   "people": [
+    "Thomas E. Dewey"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Author of Atomic Energy Act Comments on Governor Dewey's Speech",
+   "authors": [
+    "Brien McMahon"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 9,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission"
+   ],
+   "summary": "McMahon calls Dewey's speech vague and contradictory, showing misunderstanding of atomic development and the Act's provisions.",
+   "people": [
+    "Thomas E. Dewey"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Senator Vandenberg Reaffirms Support of Civilian Control",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 10,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Asked about reports that he backed DeCew's replacement bill, Vandenberg answers the Bulletin's wire and recalls no such correspondence.",
+   "people": [
+    "Arthur H. Vandenberg"
+   ],
+   "mentions": [
+    "Walter DeCew",
+    "Thomas E. Dewey",
+    "Joseph W. Martin",
+    "John W. Bricker"
+   ]
+  },
+  {
+   "title": "Freedom Demands Responsibility",
+   "authors": [
+    "Cuthbert Daniel",
+    "Arthur M. Squires"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "Ethics & Religion",
+    "Scientists' Movement",
+    "Arms Race & Weapons"
+   ],
+   "summary": "The authors propose that scientists and engineers refuse to take part in weapons research and development.",
+   "people": [],
+   "mentions": [
+    "P. W. Bridgman"
+   ]
+  },
+  {
+   "title": "Electronic Don Quixotes?",
+   "authors": [
+    "Eric Ashby"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "Ethics & Religion",
+    "Scientists' Movement"
+   ],
+   "summary": "Ashby congratulates Daniel and Squires on raising the problem but finds weaknesses, notably that they overrate scientists' importance in war and its prevention.",
+   "people": [],
+   "mentions": [
+    "Cuthbert Daniel",
+    "Arthur M. Squires"
+   ]
+  },
+  {
+   "title": "The Special Responsibility of Scientists",
+   "authors": [
+    "A. D. Ritchie"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Ethics & Religion",
+    "Scientists' Movement"
+   ],
+   "summary": "An Edinburgh philosopher agrees freedom requires responsibility, urging employed scientists to demand full information and act together with colleagues.",
+   "people": [],
+   "mentions": [
+    "Cuthbert Daniel",
+    "Arthur M. Squires"
+   ]
+  },
+  {
+   "title": "An Economist Comments",
+   "authors": [
+    "A. P. Lerner"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 17,
+   "topics": [
+    "Ethics & Religion",
+    "Scientists' Movement"
+   ],
+   "summary": "Lerner argues a Western scientists' strike would weaken the West, and that the real responsibility is political action for world government.",
+   "people": [],
+   "mentions": [
+    "Cuthbert Daniel",
+    "Arthur M. Squires"
+   ]
+  },
+  {
+   "title": "French A.Sc.W. Statement",
+   "authors": [
+    "French Association of Scientific Workers"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 20,
+   "topics": [
+    "Ethics & Religion",
+    "Arms Race & Weapons",
+    "Europe & Other Nations"
+   ],
+   "summary": "French scientific workers condemn devoting scientific effort to weapons of mass destruction and the use of force between nations.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Four French Scientists Speak",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 21,
+   "topics": [
+    "Arms Race & Weapons",
+    "Ethics & Religion",
+    "Europe & Other Nations"
+   ],
+   "summary": "Four French scientists blame war tension on propaganda and see America's atomic monopoly as a pivotal choice between domination and sharing.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Dispersal of Cities: A Feasible Program",
+   "authors": [
+    "Tracy B. Augur"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 23,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Augur argues that a fundamental regrouping of cities is desirable and achievable through the ongoing building of new urban districts and towns.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "National Security Factors in Industrial Location",
+   "authors": [
+    "National Security Resources Board"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 27,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Raw Materials & Industry",
+    "Military & Strategy"
+   ],
+   "summary": "A condensed report advises industry how to weigh atomic risk when locating or relocating plants.",
+   "people": [],
+   "mentions": [
+    "Arthur M. Hill"
+   ]
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 29,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Soviet Union"
+   ],
+   "summary": "Kihss reports latest developments as the atomic question moves to the General Assembly, including the British delegate's view of what openness is needed.",
+   "people": [],
+   "mentions": [
+    "Alexander Cadogan"
+   ]
+  },
+  {
+   "title": "Polish Version of Einstein's Message",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 31,
+   "topics": [
+    "World Government",
+    "Soviet Union"
+   ],
+   "summary": "A translation of the message attributed to Einstein in Poland, which omits his case for world government and differs completely from what he sent.",
+   "people": [
+    "Albert Einstein"
+   ],
+   "mentions": []
+  }
+ ]
+}

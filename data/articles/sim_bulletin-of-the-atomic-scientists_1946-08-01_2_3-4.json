@@ -1,0 +1,247 @@
+{
+ "cover": "McMahon Bill becomes law; UN deadlock",
+ "about": "Marks enactment of the Atomic Energy Act, reprinting its text, while following the stalled UN negotiations, British views, the Bikini test findings and the vulnerability of American cities.",
+ "masthead": [
+  {
+   "name": "H. H. Goldsmith",
+   "role": "Editor"
+  },
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "A Victory and An Impending Crisis",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 0,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "United Nations",
+    "Scientists' Movement"
+   ],
+   "summary": "Welcomes the McMahon Act as a win for civilian control, then warns that UN deadlock and an arms race could erode liberties and scientific freedom.",
+   "people": [
+    "Brien McMahon"
+   ],
+   "mentions": [
+    "Arthur H. Vandenberg",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "The UN Atomic Energy Commission",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reviews the Commission's work through August 1 in plenary speeches, committee study of the American plan and debate on the Soviet proposal, quoting key memoranda.",
+   "people": [],
+   "mentions": [
+    "Bernard M. Baruch",
+    "Andrei Gromyko",
+    "Herbert V. Evatt"
+   ]
+  },
+  {
+   "title": "British Views of Atomic Energy",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "International Control",
+    "Europe & Other Nations",
+    "Ethics & Religion"
+   ],
+   "summary": "Two editorials from Nature weigh the Lilienthal report, British scientists' memorandum, the government's atomic bill and a British Council of Churches study.",
+   "people": [],
+   "mentions": [
+    "David E. Lilienthal",
+    "Dean Acheson",
+    "H. E. Wimperis",
+    "J. H. Oldham",
+    "J. Middleton Murry"
+   ]
+  },
+  {
+   "title": "The United Nations Educational, Scientific and Cultural Organization",
+   "authors": [
+    "W. Albert Noyes, Jr."
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "United Nations",
+    "Science & Research Policy",
+    "Europe & Other Nations"
+   ],
+   "summary": "Explains how UNESCO is being organized and what it might do for international science, including support for scientific unions.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Atomic Energy Act of 1946",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 17,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Full text of the new law creating a civilian commission with powers over fissionable materials, research, production, military applications, information and patents.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Second Rocky Mountain Conference",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 24,
+   "topics": [
+    "Education & Public Opinion",
+    "Scientists' Movement"
+   ],
+   "summary": "Reports resolutions from an Estes Park atomic energy conference favoring international exchanges and an international association of atomic scientists.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Correction",
+   "authors": [
+    "A. V. Hill"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 24,
+   "topics": [
+    "Science & Research Policy",
+    "Europe & Other Nations"
+   ],
+   "summary": "Corrects an earlier wire story about secrecy at the Royal Society's Empire Scientific Conference, quoting its secretary's explanation of the private opening sessions.",
+   "people": [],
+   "mentions": [
+    "A. V. Hill"
+   ]
+  },
+  {
+   "title": "The Bikini Tests—Radiological Effects",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 25,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Military & Strategy"
+   ],
+   "summary": "Conclusions from the President's civilian evaluation commission and the Joint Chiefs' board on blast and lethal radioactivity in the two Bikini tests.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Karl T. Compton",
+    "Edward U. Condon",
+    "Carl A. Hatch",
+    "Leverett Saltonstall"
+   ]
+  },
+  {
+   "title": "Committee for Foreign Correspondence",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 25,
+   "topics": [
+    "Scientists' Movement",
+    "Secrecy & Information"
+   ],
+   "summary": "The Federation of American Scientists sets out a plan for personal letters and literature to foreign scientists to counter mistrust and an arms race.",
+   "people": [],
+   "mentions": [
+    "A. S. Bishop",
+    "Oliver Johnson"
+   ]
+  },
+  {
+   "title": "The Road to Security",
+   "authors": [
+    "William A. Higinbotham"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 26,
+   "topics": [
+    "International Control",
+    "U.S. Politics & Legislation",
+    "Scientists' Movement"
+   ],
+   "summary": "On the Alamogordo anniversary, sets world control against national defense measures such as city dispersal, and draws lessons from the fight for civilian control.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Atomic Bomb and Our Cities",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 28,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "The U.S. Strategic Bombing Survey draws on Hiroshima and Nagasaki to describe urban dangers and recommend shelters, stronger construction and decentralization.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Disarmament Pacts of the Past",
+   "authors": [
+    "E. N. van Kleffens"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 30,
+   "topics": [
+    "United Nations",
+    "Soviet Union",
+    "Arms Race & Weapons"
+   ],
+   "summary": "The Dutch delegate surveys failed weapon bans to argue that the Soviet proposal needs inspection, controls and sanctions to work.",
+   "people": [],
+   "mentions": [
+    "Andrei Gromyko"
+   ]
+  },
+  {
+   "title": "The British Atomic Scientists Association",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 30,
+   "topics": [
+    "Scientists' Movement",
+    "Europe & Other Nations"
+   ],
+   "summary": "Describes the new British association, its officers, activities and the American delegates to its Oxford conference.",
+   "people": [],
+   "mentions": [
+    "Nevill Mott",
+    "Rudolf Peierls",
+    "P. M. S. Blackett",
+    "Mark Oliphant",
+    "Herbert L. Anderson",
+    "Henry A. Boorse"
+   ]
+  }
+ ]
+}
