@@ -7,6 +7,7 @@ Standard library only. Run:  python3 build/harvest.py
 import concurrent.futures as cf
 import json
 import pathlib
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -41,6 +42,8 @@ def jpeg_height(data):
 
 def item(doc):
     ident = doc["identifier"]
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", ident):  # it becomes a file name
+        raise SystemExit(f"unexpected identifier: {ident!r}")
     meta = json.loads(get(f"https://archive.org/metadata/{ident}"))
     name = next(f["name"] for f in meta["files"] if f["name"].endswith("_djvu.xml"))
     path = RAW / f"{ident}.xml"

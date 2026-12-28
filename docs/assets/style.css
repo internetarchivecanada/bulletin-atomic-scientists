@@ -219,3 +219,4 @@ h1.plate{position:relative}
 .dial .dot{fill:var(--ink)}
 .dial .hour{stroke:var(--ink);stroke-width:6}
 .dial .minute{stroke:var(--red);stroke-width:2.5}
+ul.people details li a,ul.people details p a{display:inline-block;min-height:24px}

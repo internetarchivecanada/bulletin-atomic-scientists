@@ -141,7 +141,7 @@
         const li = el("li", {}, el("strong", {}, issue[2] ? el("a", { href: "issues/" + issue[2] + ".html" }, issue[1]) : issue[1]), " ");
         leaves.forEach((leaf) => {
           const a = reader(issue, leaf, issue[1] + ", page view " + (leaf + 1), [String(leaf + 1)], "pg");
-          a.setAttribute("aria-label", issue[1] + ", page view " + (leaf + 1));
+          a.setAttribute("aria-label", (leaf + 1) + ": page view in " + issue[1]);
           li.append(a);
         });
         list.append(li);
