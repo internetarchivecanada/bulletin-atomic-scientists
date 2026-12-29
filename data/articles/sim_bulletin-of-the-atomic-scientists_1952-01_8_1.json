@@ -1,0 +1,256 @@
+{
+ "cover": "Visa barriers and an interview with McMahon",
+ "about": "Protests the exclusion of foreign scientists under the McCarran Act, interviews Senator McMahon, and examines the amended Atomic Energy Act, domestic control of atomic energy, the AEC's semiannual report and scientific manpower.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Michael Amrine",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Martyl",
+   "role": "Art Consultant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "How to Lose Friends",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Security & Loyalty",
+    "U.S. Politics & Legislation",
+    "Science & Research Policy"
+   ],
+   "summary": "Condemns American immigration authorities for refusing or delaying visas to eminent foreign scientists and calls for amending the McCarran Act.",
+   "people": [
+    "Michael Polanyi",
+    "Ernst B. Chain"
+   ],
+   "mentions": [
+    "Manuel S. Vallarta",
+    "Marcus L. Oliphant",
+    "Rudolf Peierls",
+    "Pat McCarran"
+   ]
+  },
+  {
+   "title": "A Protest Against Visa Situation",
+   "authors": [
+    "Samuel K. Allison",
+    "Cyril S. Smith",
+    "John U. Nef"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 3,
+   "topics": [
+    "Security & Loyalty",
+    "U.S. Politics & Legislation",
+    "Science & Research Policy"
+   ],
+   "summary": "Three University of Chicago professors ask Chancellor Kimpton to press for amending visa rules that keep foreign scholars out of the country.",
+   "people": [],
+   "mentions": [
+    "Lawrence A. Kimpton",
+    "Dean Acheson"
+   ]
+  },
+  {
+   "title": "The Statue of Liberty Speaks",
+   "authors": [
+    "Geoffrey Sawer"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A poem contrasting wartime welcome of Allied scientists with postwar visa barriers, prompted by Oliphant's exclusion from a Chicago physics conference.",
+   "people": [
+    "Marcus L. Oliphant"
+   ],
+   "mentions": [
+    "Niels Bohr",
+    "James Chadwick",
+    "William G. Penney",
+    "Howard Florey",
+    "Frank Whittle",
+    "Emma Lazarus"
+   ]
+  },
+  {
+   "title": "An Interview with Senator McMahon",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 5,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "Arms Race & Weapons"
+   ],
+   "summary": "The Joint Committee chairman discusses scientists' political role, research funding, stockpile information, tactical atomic weapons, civil defense and dispersal, and expanding weapons production.",
+   "people": [
+    "Brien McMahon"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Energy Act: Second Stage",
+   "authors": [
+    "Byron S. Miller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Secrecy & Information",
+    "International Control"
+   ],
+   "summary": "Examines the first major amendment to the 1946 Act, which permits limited release of restricted information to other nations, and questions what it accomplishes.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon",
+    "Winston Churchill",
+    "Harry S. Truman",
+    "Omar N. Bradley",
+    "Bourke B. Hickenlooper"
+   ]
+  },
+  {
+   "title": "Excerpts from MacArthur Hearings, May 4, 1951",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 13,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Military & Strategy",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Testimony excerpts from the Senate hearings on General MacArthur's dismissal.",
+   "people": [
+    "Douglas MacArthur"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "A Bill to Amend the Atomic Energy Act of 1946, as Amended",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 15,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Secrecy & Information",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Text of the enacted amendment allowing certain exchanges of atomic information and materials with other countries under specified safeguards.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Domestic Control of Atomic Energy",
+   "authors": [
+    "Robert A. Dahl",
+    "Ralph S. Brown Jr."
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "Science & Research Policy"
+   ],
+   "summary": "First part of a digest of a social science study of how atomic energy policy is made by Congress, the executive and advisory groups.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Major Activities in U.S. Atomic Energy Programs, January-June, 1951",
+   "authors": [
+    "Anthony Turkevich"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 22,
+   "topics": [
+    "Atomic Energy Commission",
+    "Arms Race & Weapons",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Summarizes the AEC's tenth semiannual report, covering spending, weapons tests, raw materials, reactor development, research, isotopes and medicine.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Scientific Manpower",
+   "authors": [
+    "Leonard I. Katzin"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 26,
+   "topics": [
+    "Science & Research Policy",
+    "Education & Public Opinion"
+   ],
+   "summary": "Draws on a symposium on human resources to assess population, labor force and the supply of scientists, engineers and doctors.",
+   "people": [],
+   "mentions": [
+    "Frank W. Notestein"
+   ]
+  },
+  {
+   "title": "News and Notes",
+   "authors": [
+    "Peter Axel"
+   ],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 30,
+   "topics": [
+    "Atomic Energy Commission",
+    "Arms Race & Weapons",
+    "Science & Research Policy"
+   ],
+   "summary": "Reports on possible AEC expansion, the nuclear submarine, patent awards, Nobel prizes, visas, European research cooperation, disarmament and appointments.",
+   "people": [],
+   "mentions": [
+    "Gordon Dean",
+    "Edwin M. McMillan",
+    "Glenn T. Seaborg"
+   ]
+  },
+  {
+   "title": "Letters to the Editor",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 32,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Military & Strategy"
+   ],
+   "summary": "A congressman writes on the public's mistaken belief in push-button warfare and the question of secrecy about new weapons.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

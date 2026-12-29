@@ -1,0 +1,196 @@
+{
+ "cover": "Korea, Bohr's open world, freedom",
+ "about": "Considers atomic weapons in the Korean War, Polanyi on freedom in science, radiological poisons, French neutrality, Niels Bohr's call for an open world and American defense balance.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Atomic Weapons and the Korean War",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Military & Strategy",
+    "Arms Race & Weapons",
+    "Education & Public Opinion"
+   ],
+   "summary": "Weighs the possibility of using atomic bombs after the communist invasion of South Korea and the political and moral costs of doing so.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Freedom in Science",
+   "authors": [
+    "Michael Polanyi"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Science & Research Policy",
+    "Scientists' Movement"
+   ],
+   "summary": "Treats scientific freedom as a form of self-coordination sustained by shared tradition, mutual evaluation and the authority of scientific opinion.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "How Effective Are Radioactive Poisons in Warfare?",
+   "authors": [
+    "Louis N. Ridenour"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "Arms Race & Weapons",
+    "The Bomb & Its Effects",
+    "Military & Strategy"
+   ],
+   "summary": "Evaluates Hans Thirring's calculations on radiological warfare with fission products, including production, dose rates, shielding and ingestion hazards.",
+   "people": [],
+   "mentions": [
+    "Hans Thirring"
+   ]
+  },
+  {
+   "title": "Neutrality for France?",
+   "authors": [
+    "Etienne Gilson"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Europe & Other Nations",
+    "Military & Strategy",
+    "Soviet Union"
+   ],
+   "summary": "A French philosopher defends examining neutrality, questioning whether France should risk total sacrifice unless its own integrity is endangered.",
+   "people": [],
+   "mentions": [
+    "Leo Szilard",
+    "Raymond Aron"
+   ]
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Francis W. Carpenter"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "United Nations",
+    "International Control"
+   ],
+   "summary": "Reports Trygve Lie on a possible scientific conference, and appeals to the United Nations including Niels Bohr's open letter and the Red Cross.",
+   "people": [],
+   "mentions": [
+    "Trygve Lie",
+    "Niels Bohr"
+   ]
+  },
+  {
+   "title": "The Social Implications of Science",
+   "authors": [
+    "Kirtley F. Mather"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Science & Research Policy",
+    "Raw Materials & Industry",
+    "Education & Public Opinion"
+   ],
+   "summary": "A Harvard geologist surveys science's effects on interdependence, resources, population, power and individuals, finding abundance possible through cooperation.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "For an Open World",
+   "authors": [
+    "Niels Bohr"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 20,
+   "topics": [
+    "International Control",
+    "Secrecy & Information",
+    "United Nations"
+   ],
+   "summary": "Open letter to the United Nations, quoting memoranda to Roosevelt and later proposals, urging free access to information as the basis for cooperation.",
+   "people": [],
+   "mentions": [
+    "Franklin D. Roosevelt"
+   ]
+  },
+  {
+   "title": "A Citizen's View of Our National Security",
+   "authors": [
+    "Jerrold R. Zacharias"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 25,
+   "topics": [
+    "Military & Strategy",
+    "Arms Race & Weapons",
+    "Soviet Union"
+   ],
+   "summary": "Argues American defense relies too heavily on atomic weapons, rejects preventive war and calls for balanced military strength.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News and Notes",
+   "authors": [],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 27,
+   "topics": [
+    "Arms Race & Weapons",
+    "Security & Loyalty",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Items cover disarmament resolutions, Fuchs-related arrests, private atomic industry, international science, uranium sources, quotes and Senate opposition to Pike.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon",
+    "Harry Gold",
+    "David E. Lilienthal",
+    "Sumner T. Pike",
+    "Lloyd V. Berkner"
+   ]
+  },
+  {
+   "title": "Red Cross Appeal to Governments for Prohibition of Atomic Weapons",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 30,
+   "topics": [
+    "International Control",
+    "Arms Race & Weapons",
+    "Ethics & Religion"
+   ],
+   "summary": "The International Committee of the Red Cross asks Geneva Convention signatories to seek agreement prohibiting atomic weapons.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

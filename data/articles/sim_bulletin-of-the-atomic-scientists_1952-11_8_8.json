@@ -1,0 +1,250 @@
+{
+ "cover": "Private industry and civilian atomic power",
+ "about": "Leads with A. V. Hill on science's ethical dilemma and Gordon Dean, then weighs disarmament talks, private industry's role in nuclear power and the pace of reactor development.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Eunice Gram",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "Martyl",
+   "role": "Art Consultant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The Ethical Dilemma of Science",
+   "authors": [
+    "A. V. Hill"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "Major portions of a British Association presidential address on how science's benefits create new problems, and scientists' duties as citizens.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "An Interview with Gordon Dean",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "Atomic Energy Commission",
+    "Education & Public Opinion",
+    "Secrecy & Information"
+   ],
+   "summary": "The AEC chairman answers questions from Rabinowitch and John Simpson on public discussion, weapons effects, research, expansion and other policy matters.",
+   "people": [
+    "Gordon Dean"
+   ],
+   "mentions": [
+    "Eugene Rabinowitch",
+    "John A. Simpson"
+   ]
+  },
+  {
+   "title": "UN Disarmament Commission Proceedings",
+   "authors": [
+    "David R. Inglis"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Reviews the Disarmament Commission's slow progress since February and the obstacles raised by Soviet and American positions.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Private Industry and Atomic Power",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Peaceful Uses & Power",
+    "U.S. Politics & Legislation",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Introduces a symposium on industrial teams' studies of nuclear power feasibility and the legal changes their plans would need.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Prospects for Industry",
+   "authors": [
+    "Edwin J. Putzell Jr."
+   ],
+   "department": "Private Industry and Atomic Power: A Symposium",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Peaceful Uses & Power",
+    "U.S. Politics & Legislation",
+    "Raw Materials & Industry"
+   ],
+   "summary": "A Monsanto officer describes why his company seeks to build plants producing both electricity and plutonium, and the changes required.",
+   "people": [],
+   "mentions": [
+    "Charles A. Thomas"
+   ]
+  },
+  {
+   "title": "Policy Problems in the Development of Civilian Nuclear Power",
+   "authors": [
+    "Eugene M. Zuckert"
+   ],
+   "department": "Private Industry and Atomic Power: A Symposium",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "An AEC member outlines questions of ownership, patents, security and taxpayers' rights raised by bringing private industry into nuclear power.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Electric Power Systems and Nuclear Power",
+   "authors": [
+    "Walker L. Cisler"
+   ],
+   "department": "Private Industry and Atomic Power: A Symposium",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "The Detroit Edison president projects power demand and considers how nuclear reactors might supply heat to electric power systems.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Government Reactor Program: An Interview with Lawrence Hafstad",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 22,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "The AEC reactor development director answers whether the program has been too slow and what role private industry should play.",
+   "people": [
+    "Lawrence R. Hafstad"
+   ],
+   "mentions": [
+    "Kenneth S. Pitzer"
+   ]
+  },
+  {
+   "title": "Power Progress Too Slow",
+   "authors": [
+    "Kenneth S. Pitzer"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 26,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "A former AEC research director blames advisory committees and cautious procedures for delays in developing power reactors.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Comments on Mr. Pitzer's Speech",
+   "authors": [
+    "James B. Fisk",
+    "Farrington Daniels",
+    "John Cockcroft"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 27,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Fisk defends the General Advisory Committee, while Daniels and Cockcroft largely welcome Pitzer's criticisms and suggestions.",
+   "people": [],
+   "mentions": [
+    "Kenneth S. Pitzer"
+   ]
+  },
+  {
+   "title": "The Atom in National Defense",
+   "authors": [
+    "Gordon Dean"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 28,
+   "topics": [
+    "Military & Strategy",
+    "Arms Race & Weapons",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Describes the central and widening military role of atomic weapons and the expansion of the weapons program.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News and Notes",
+   "authors": [],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 30,
+   "topics": [
+    "Security & Loyalty",
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Reports on visa and passport hearings before a presidential commission and other atomic and scientific developments.",
+   "people": [],
+   "mentions": [
+    "Charles D. Coryell"
+   ]
+  },
+  {
+   "title": "Letters to the Editor",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 32,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy",
+    "Ethics & Religion"
+   ],
+   "summary": "Weisskopf reports that visa procedures have improved and science advisers help, though the law remains harmful; a reader responds to Rostand.",
+   "people": [],
+   "mentions": [
+    "Victor F. Weisskopf",
+    "Jean Rostand"
+   ]
+  }
+ ]
+}

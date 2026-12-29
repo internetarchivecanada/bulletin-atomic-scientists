@@ -1,0 +1,286 @@
+{
+ "cover": "Dispersing cities against atomic attack",
+ "about": "An issue devoted to defense through dispersal of cities and industry, with planners' proposals, official federal policy, political arguments and a reading list.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Michael Amrine",
+   "role": "Managing Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The Only Real Defense",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Argues that decentralizing cities and industry offers the real protection against atomic attack, though Congress and the public remain apathetic.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Program for Urban Dispersal",
+   "authors": [
+    "Donald Monson",
+    "Astrid Monson"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Two city planners propose a national agency, local area councils and new towns to decentralize cities while improving them.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Cities Are Here to Stay",
+   "authors": [
+    "Robert E. Merriam",
+    "Norman Elkin"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "A Chicago alderman and collaborator argue that cities will remain and defense must work through better metropolitan organization and planned decentralization.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Industrial Dispersion in the United States",
+   "authors": [
+    "Ralph E. Lapp"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Raw Materials & Industry",
+    "Military & Strategy"
+   ],
+   "summary": "Examines the concentration of essential industry, the federal program of tax certificates, a Seattle plan and the need to protect workers too.",
+   "people": [],
+   "mentions": [
+    "Joseph C. O'Mahoney"
+   ]
+  },
+  {
+   "title": "The Blight of Our Cities",
+   "authors": [
+    "Goodhue Livingston, Jr."
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 19,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Uses wartime German industry and crowded American cities to argue that dispersal is the insurance against surprise attack.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "President Truman's Statement on Dispersal",
+   "authors": [
+    "Harry S. Truman"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 22,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Announces an industrial dispersion policy to be followed by federal departments and agencies.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "NSRB Policy on Dispersal",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 23,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Raw Materials & Industry"
+   ],
+   "summary": "National Security Resources Board recommendations setting out the principle of industrial dispersion and the program to achieve it.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Is Your Plant a Target?",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 24,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Reproduces the federal booklet advising communities how to organize committees, choose secure sites and develop dispersed industry.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Federal Dispersion Policy Stresses Local Initiative",
+   "authors": [
+    "Jack Gorrie"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 29,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "The acting NSRB chairman traces the thinking behind the Seattle program and stresses that new plants should be dispersed through local action.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Federal Action Toward a National Dispersal Policy",
+   "authors": [
+    "William L. C. Wheaton"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 30,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Argues that dispersing industry alone is not enough and sets out seven federal powers, including housing and site acquisition, a program needs.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News and Notes",
+   "authors": [],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 35,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation",
+    "Security & Loyalty"
+   ],
+   "summary": "Items on dispersing Washington agencies, congressional votes against dispersal amendments and a plea for secrecy about defense sites.",
+   "people": [],
+   "mentions": [
+    "Dennis Chavez"
+   ]
+  },
+  {
+   "title": "Politics in Dispersal",
+   "authors": [
+    "Richard Bolling"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 37,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "A Missouri congressman argues that government in Washington should be dispersed and recounts why Congress has delayed.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Dispersal: A Selected Reading List",
+   "authors": [
+    "Berthold Altmann",
+    "Harry Moskowitz"
+   ],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 39,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "An annotated list of publications on dispersal and national security.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Civil Defense News",
+   "authors": [],
+   "department": "Civil Defense News",
+   "category": "News & Notes",
+   "leaf": 44,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Items on further appropriation cuts, federal booklets, fire protection, blast-resistant glass and a New York-New Jersey mutual aid pact.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Curtain Is Lifted",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 45,
+   "topics": [
+    "Secrecy & Information"
+   ],
+   "summary": "The Bulletin reports that the ban on mailing it to Iron Curtain countries has been lifted.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Letters to the Editor",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 46,
+   "topics": [
+    "Security & Loyalty",
+    "Scientists' Movement",
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Correspondence including an objection to Philip Wylie's article on the California oath and criticisms of the federal dispersal policy.",
+   "people": [],
+   "mentions": [
+    "Philip Wylie"
+   ]
+  },
+  {
+   "title": "Is \"Strategic Bombing\" Ineffective?",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 47,
+   "topics": [
+    "Military & Strategy",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Offers Goebbels diary entries on raids against Essen and Hamburg to counter claims that strategic bombing did little damage to German production.",
+   "people": [],
+   "mentions": [
+    "Joseph Goebbels",
+    "P. M. S. Blackett"
+   ]
+  }
+ ]
+}

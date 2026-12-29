@@ -1,0 +1,229 @@
+{
+ "cover": "Forrestal diaries and atomic weapons",
+ "about": "Prints excerpts from James Forrestal's diaries and Senator McMahon's call for many more atomic weapons, follows the news of a second Soviet bomb, and discusses arms negotiation, dispersal and radiation monitoring.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Michael Amrine",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The Labors of Sisyphus",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Scientists' Movement",
+    "International Control",
+    "Education & Public Opinion"
+   ],
+   "summary": "Likens scientists' efforts to the unending task of Sisyphus.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The NSF Story",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 2,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Recounts how Congress cut the National Science Foundation's appropriation and notes how little scientists did to defend it.",
+   "people": [],
+   "mentions": [
+    "Alan T. Waterman",
+    "Detlev W. Bronk",
+    "Albert Thomas",
+    "J. Robert Oppenheimer"
+   ]
+  },
+  {
+   "title": "Excerpts from the Forrestal Diaries: Pertaining to Atomic Policy",
+   "authors": [
+    "James Forrestal"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 3,
+   "topics": [
+    "The Bomb & Its Effects",
+    "International Control",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Diary entries on the decision to use the bomb, early Cabinet debate on sharing atomic knowledge and the weapon's place in the cold war.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Henry A. Wallace",
+    "John J. McCloy"
+   ]
+  },
+  {
+   "title": "Atomic Weapons and Defense",
+   "authors": [
+    "Brien McMahon"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 8,
+   "topics": [
+    "Arms Race & Weapons",
+    "Military & Strategy",
+    "Soviet Union"
+   ],
+   "summary": "A Senate speech urging mass production of atomic weapons for all services, with accompanying peace resolutions aimed at the Russian people.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Weeks of History and Mystery",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 13,
+   "topics": [
+    "Arms Race & Weapons",
+    "Soviet Union",
+    "Secrecy & Information"
+   ],
+   "summary": "Chronology of late September and early October 1951, including the security information order, the second Soviet bomb and official comment.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Mark W. Clark"
+   ]
+  },
+  {
+   "title": "A Deal before Midnight?",
+   "authors": [
+    "David R. Inglis",
+    "Donald A. Flanders"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "International Control",
+    "Arms Race & Weapons",
+    "Soviet Union"
+   ],
+   "summary": "Argues that atomic weapons are becoming a liability to both sides and that limited interim control arrangements should still be sought.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Urban Dispersal and Defense",
+   "authors": [
+    "Amos H. Hawley"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "A sociologist examines the practicalities and costs of redistributing metropolitan populations into cities of limited size.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Letters to the Editor",
+   "authors": [
+    "Richard L. Meier"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 23,
+   "topics": [
+    "Raw Materials & Industry"
+   ],
+   "summary": "Supplies a table omitted from his August article on minerals and explains its argument about limits of supply.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Radiological Monitoring for Civil Defense",
+   "authors": [
+    "J. B. H. Kuper"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 24,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Argues that radiation surveys need not be overcomplicated and describes teams, wardens, training and equipment.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News and Notes",
+   "authors": [
+    "Peter Axel"
+   ],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 26,
+   "topics": [
+    "Arms Race & Weapons",
+    "Atomic Energy Commission",
+    "Security & Loyalty"
+   ],
+   "summary": "Items on the nuclear submarine and airplane, missiles, tests, declassification, Condon's resignation, the Struik indictment and appointments.",
+   "people": [],
+   "mentions": [
+    "Edward U. Condon",
+    "Dirk J. Struik",
+    "Thomas F. Farrell",
+    "Bernard Peters"
+   ]
+  },
+  {
+   "title": "International Meetings",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 29,
+   "topics": [
+    "Science & Research Policy",
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "Says that entry permit troubles for foreign scientists at American meetings feed an image of political immaturity and hysteria.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Civil Defense and the Bulletin",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 30,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Scientists' Movement"
+   ],
+   "summary": "Explains why the journal gave so much space to dispersal and will keep following civil defense.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

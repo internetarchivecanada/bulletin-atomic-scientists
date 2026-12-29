@@ -1,0 +1,216 @@
+{
+ "cover": "Soviet science today and tactical atomic weapons",
+ "about": "Continues the symposium on Russian science, and weighs how tactical atomic weapons and new disarmament machinery change the problem of control, alongside domestic control and the future of AEC towns.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Michael Amrine",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Martyl",
+   "role": "Drawings"
+  },
+  {
+   "name": "Edward Kaufmann",
+   "role": "Editorial Assistant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Impressions from a Recent Moscow Visit",
+   "authors": [
+    "Kathleen Lonsdale"
+   ],
+   "department": "A Symposium: The State of Russian Science Today",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "A British crystallographer visiting Moscow with a Quaker delegation reports on Russian scientists and their strained relations with the West.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Soviet Psychology and Psychiatry",
+   "authors": [
+    "Ivan D. London"
+   ],
+   "department": "A Symposium: The State of Russian Science Today",
+   "category": "Articles",
+   "leaf": 5,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "Describes how Soviet psychology and psychiatry have been reshaped by party doctrine and the Pavlovian sessions.",
+   "people": [],
+   "mentions": [
+    "Ivan P. Pavlov"
+   ]
+  },
+  {
+   "title": "Science and Scientists in Russia",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "A Symposium: The State of Russian Science Today",
+   "category": "Articles",
+   "leaf": 9,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "Argues that Soviet science remains vigorous despite ideological dictatorship and corrects American misconceptions about its history and quality.",
+   "people": [],
+   "mentions": [
+    "Trofim D. Lysenko",
+    "Sergei I. Vavilov",
+    "Kathleen Lonsdale"
+   ]
+  },
+  {
+   "title": "Walter Gellhorn Receives the Hyman Goldsmith Memorial Award",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 11,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy"
+   ],
+   "summary": "Announces the first Goldsmith award, given to Gellhorn for his study of security policy and its effect on American science.",
+   "people": [
+    "Walter Gellhorn"
+   ],
+   "mentions": [
+    "Hyman H. Goldsmith",
+    "Samuel K. Allison",
+    "Cyril S. Smith",
+    "Clifton Utley"
+   ]
+  },
+  {
+   "title": "Tactical Atomic Weapons and the Problem of Ultimate Control",
+   "authors": [
+    "David R. Inglis"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Arms Race & Weapons",
+    "International Control",
+    "Military & Strategy"
+   ],
+   "summary": "Examines what tactical atomic weapons can really do and how reliance on them would make eventual atomic control harder to achieve.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "Atomic Controls in Disarmament Planning",
+   "authors": [
+    "David F. Cavers"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 19,
+   "topics": [
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "Argues that the new disarmament commission offers a chance to rethink atomic control, given secret production risks, diversion, seizure and changed conditions since 1946.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Domestic Control of Atomic Energy: Part III",
+   "authors": [
+    "Robert A. Dahl",
+    "Ralph S. Brown Jr."
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 23,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Concludes the research digest with the contractor system, private enterprise in atomic work and general questions for social science theory.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Future of Oak Ridge and Richland: The Recommendations of the Scurry Panel on AEC Community Operations",
+   "authors": [
+    "W. Frank McEldowney"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 27,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Summarizes a panel's recommendations for introducing private ownership and self-government in the communities owned and run by the AEC.",
+   "people": [],
+   "mentions": [
+    "Richardson G. Scurry",
+    "Lyman S. Moore"
+   ]
+  },
+  {
+   "title": "News and Notes",
+   "authors": [
+    "Peter Axel"
+   ],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 29,
+   "topics": [
+    "Atomic Energy Commission",
+    "Arms Race & Weapons",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Reports on the atomic budget and planned expansion, international research, atomic weapons, the National Science Foundation and other developments.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Letters to the Editor",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 31,
+   "topics": [
+    "Security & Loyalty",
+    "Scientists' Movement",
+    "Soviet Union"
+   ],
+   "summary": "Edward F. Bataille faults a phrase in the visa editorial; Norman Bauer and Leonard T. Pockman charge one-sidedness, and the editor replies.",
+   "people": [],
+   "mentions": [
+    "Edward F. Bataille",
+    "Norman Bauer",
+    "Leonard T. Pockman",
+    "Frederic Joliot-Curie",
+    "Kathleen Lonsdale",
+    "Joan Hinton"
+   ]
+  }
+ ]
+}

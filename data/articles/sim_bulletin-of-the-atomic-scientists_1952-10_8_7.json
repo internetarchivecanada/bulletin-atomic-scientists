@@ -1,0 +1,794 @@
+{
+ "cover": "American visa policy against foreign scientists",
+ "about": "A special issue, edited by Edward Shils, documenting how American visa and passport rules obstruct scientists, with statements, a committee report and many personal accounts.",
+ "masthead": [
+  {
+   "name": "Edward A. Shils",
+   "role": "Special Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "America's Paper Curtain",
+   "authors": [
+    "Edward A. Shils"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Security & Loyalty",
+    "U.S. Politics & Legislation",
+    "Science & Research Policy"
+   ],
+   "summary": "Argues that two security acts and their rigid application to foreign scholars undermine American efforts to defend and unite the free societies of the West.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "American Visa Policy: Albert Einstein",
+   "authors": [
+    "Albert Einstein"
+   ],
+   "department": "Eminent American Scientists Give Their Views on American Visa Policy",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Urges laying aside the obsession with subversion and turning to the political problem of making human life more secure.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "American Visa Policy: Hans A. Bethe",
+   "authors": [
+    "Hans A. Bethe"
+   ],
+   "department": "Eminent American Scientists Give Their Views on American Visa Policy",
+   "category": "Articles",
+   "leaf": 9,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Warns that refused and delayed visas will damage American science, which owes much to European scientists.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "American Visa Policy: Harold C. Urey",
+   "authors": [
+    "Harold C. Urey"
+   ],
+   "department": "Eminent American Scientists Give Their Views on American Visa Policy",
+   "category": "Articles",
+   "leaf": 9,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Finds the lack of court review of visa and passport decisions the central difficulty, threatening contact between American and European scientists.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "American Visa Policy: James Franck",
+   "authors": [
+    "James Franck"
+   ],
+   "department": "Eminent American Scientists Give Their Views on American Visa Policy",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Says travel restrictions on scientists harm the country's reputation and science, do nothing for security and imperil its future.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "American Visa Policy: Samuel Goudsmit",
+   "authors": [
+    "Samuel Goudsmit"
+   ],
+   "department": "Eminent American Scientists Give Their Views on American Visa Policy",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Argues that travel restrictions and secrecy damage science, which depends on the free worldwide exchange of ideas.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "American Visa Policy: Cyril S. Smith",
+   "authors": [
+    "Cyril S. Smith"
+   ],
+   "department": "Eminent American Scientists Give Their Views on American Visa Policy",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Contends that closing borders to suspect individuals loses friends and knowledge, while real security belongs at sensitive points.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "American Visa Policy: Arthur H. Compton",
+   "authors": [
+    "Arthur H. Compton"
+   ],
+   "department": "Eminent American Scientists Give Their Views on American Visa Policy",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Holds that free travel and exchange of ideas drove America's rise in science and that current procedures harm it.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "American Visa Policy: William P. Murphy",
+   "authors": [
+    "William P. Murphy"
+   ],
+   "department": "Eminent American Scientists Give Their Views on American Visa Policy",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Supports free scientific exchange while arguing that each applicant be judged on record, with exclusion only on security grounds.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Report to the FAS on the Visa Situation",
+   "authors": [
+    "Victor F. Weisskopf"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 12,
+   "topics": [
+    "Security & Loyalty",
+    "U.S. Politics & Legislation",
+    "Scientists' Movement"
+   ],
+   "summary": "A Federation committee documents the delays and refusals facing foreign scientists, their harm to American science and interests, and needed reforms.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Some British Experiences: Michael Polanyi",
+   "authors": [
+    "Michael Polanyi"
+   ],
+   "department": "Some British Experiences",
+   "category": "Documents & Statements",
+   "leaf": 14,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "Polanyi recounts, with correspondence, the long delay and final refusal of his visa to take up a Chicago professorship.",
+   "people": [
+    "Michael Polanyi"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Two Opinions on Professor Polanyi",
+   "authors": [
+    "John R. Baker",
+    "P. W. Bridgman"
+   ],
+   "department": "Some British Experiences",
+   "category": "Letters",
+   "leaf": 20,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "Baker and Bridgman attest to Polanyi's long, outspoken opposition to communism and Bridgman urges his immediate admission.",
+   "people": [
+    "Michael Polanyi"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some British Experiences: R. E. Peierls",
+   "authors": [
+    "R. E. Peierls"
+   ],
+   "department": "Some British Experiences",
+   "category": "Documents & Statements",
+   "leaf": 20,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A Birmingham physicist recounts waiting in vain for a visa to a Chicago conference, questioned about the Atomic Scientists' Association.",
+   "people": [
+    "R. E. Peierls"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some British Experiences: M. L. Oliphant",
+   "authors": [
+    "M. L. Oliphant"
+   ],
+   "department": "Some British Experiences",
+   "category": "Documents & Statements",
+   "leaf": 21,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "The Australian physicist, a wartime contributor to the atomic project, recounts the obstruction of his application to attend a conference.",
+   "people": [
+    "M. L. Oliphant"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some British Experiences: Paul Erdos",
+   "authors": [
+    "Paul Erdos"
+   ],
+   "department": "Some British Experiences",
+   "category": "Documents & Statements",
+   "leaf": 22,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "The mathematician describes waiting in vain for a re-entry permit, preventing him from lecturing as a prizewinner.",
+   "people": [
+    "Paul Erdos"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some British Experiences: R. E. Davies",
+   "authors": [
+    "R. E. Davies"
+   ],
+   "department": "Some British Experiences",
+   "category": "Documents & Statements",
+   "leaf": 22,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A Sheffield biochemist recounts visa obstacles to taking up an invitation as visiting professor at the University of Utah.",
+   "people": [
+    "R. E. Davies"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some British Experiences: E. A. Guggenheim",
+   "authors": [
+    "E. A. Guggenheim"
+   ],
+   "department": "Some British Experiences",
+   "category": "Documents & Statements",
+   "leaf": 22,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A Reading chemist recounts delays in a visa for conferences in New York, Washington and Boston, which led him to cancel arrangements.",
+   "people": [
+    "E. A. Guggenheim"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some British Experiences: E. A. Pringsheim",
+   "authors": [
+    "E. A. Pringsheim"
+   ],
+   "department": "Some British Experiences",
+   "category": "Documents & Statements",
+   "leaf": 23,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A Cambridge botanist recounts visa obstacles to giving a course of lectures at Yale.",
+   "people": [
+    "E. A. Pringsheim"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "The British Reactions to the McCarran Acts",
+   "authors": [
+    "Marcus Cunliffe"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 24,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations",
+    "Education & Public Opinion"
+   ],
+   "summary": "A Manchester lecturer describes how British academics view the McCarran Acts and what this does to opinion of America.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "American Visa Policy",
+   "authors": [
+    "Raymond Aron"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 25,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Accepts that democracies may exclude totalitarians but argues America loses more than it gains by barring noted communist scientists from conferences.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Some French Experiences: Jacques Monod",
+   "authors": [
+    "Jacques Monod"
+   ],
+   "department": "Some French Experiences",
+   "category": "Documents & Statements",
+   "leaf": 27,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "Explains to the American consul why, as a former Communist Party member, he will not seek exceptional admission.",
+   "people": [
+    "Jacques Monod"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some French Experiences: Jean Leray",
+   "authors": [
+    "Jean Leray"
+   ],
+   "department": "Some French Experiences",
+   "category": "Documents & Statements",
+   "leaf": 27,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A French mathematician recounts unexpected visa difficulties in returning to the Institute for Advanced Study.",
+   "people": [
+    "Jean Leray"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some French Experiences: Lawrence Schwartz",
+   "authors": [
+    "Lawrence Schwartz"
+   ],
+   "department": "Some French Experiences",
+   "category": "Documents & Statements",
+   "leaf": 28,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A French mathematician recounts how visa delays obstructed lectures and visits planned for Chicago and Princeton in 1949.",
+   "people": [
+    "Lawrence Schwartz"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some French Experiences: Daniel Chalonge",
+   "authors": [
+    "Daniel Chalonge"
+   ],
+   "department": "Some French Experiences",
+   "category": "Documents & Statements",
+   "leaf": 29,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A French astronomer recounts visa obstacles to an invitation to observe at the McDonald Observatory.",
+   "people": [
+    "Daniel Chalonge"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some French Experiences: Jacques Hadamard",
+   "authors": [
+    "Jacques Hadamard"
+   ],
+   "department": "Some French Experiences",
+   "category": "Documents & Statements",
+   "leaf": 31,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "Describes consular questioning over political signatures and the visa difficulties that followed.",
+   "people": [
+    "Jacques Hadamard"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some French Experiences: J. Wyart",
+   "authors": [
+    "J. Wyart"
+   ],
+   "department": "Some French Experiences",
+   "category": "Documents & Statements",
+   "leaf": 31,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A French crystallographer recounts being refused a visa to represent France at a 1948 crystallography congress in Massachusetts.",
+   "people": [
+    "J. Wyart"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some French Experiences: J. Coulomb",
+   "authors": [
+    "J. Coulomb"
+   ],
+   "department": "Some French Experiences",
+   "category": "Documents & Statements",
+   "leaf": 32,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A French geophysicist recounts how membership in a scientific workers' association held up a visa for a short transit visit.",
+   "people": [
+    "J. Coulomb"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some French Experiences: Charles Bruneau",
+   "authors": [
+    "Charles Bruneau"
+   ],
+   "department": "Some French Experiences",
+   "category": "Documents & Statements",
+   "leaf": 32,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A French philologist recounts visa difficulties that threatened his summer lectures at the University of Michigan.",
+   "people": [
+    "Charles Bruneau"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some French Experiences: Eugenie Cotton",
+   "authors": [
+    "Eugenie Cotton"
+   ],
+   "department": "Some French Experiences",
+   "category": "Documents & Statements",
+   "leaf": 33,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A French physicist says visa denials damage science and describes wanting to visit American laboratories studying rubber.",
+   "people": [
+    "Eugenie Cotton"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some French Experiences: Alfred Kastler",
+   "authors": [
+    "Alfred Kastler"
+   ],
+   "department": "Some French Experiences",
+   "category": "Documents & Statements",
+   "leaf": 33,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "Describes a consular interrogation and refusal that ended his planned visit, apparently over a peace movement he had joined.",
+   "people": [
+    "Alfred Kastler"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "A Declaration by French Members of the Teaching Profession in View of the Menace of a New World War",
+   "authors": [],
+   "department": "Some French Experiences",
+   "category": "Documents & Statements",
+   "leaf": 34,
+   "topics": [
+    "Arms Race & Weapons",
+    "Education & Public Opinion",
+    "Europe & Other Nations"
+   ],
+   "summary": "A declaration and covering letter from French teachers against the threat of war, printed because it figured in visa refusals.",
+   "people": [],
+   "mentions": [
+    "Alfred Kastler"
+   ]
+  },
+  {
+   "title": "Some French Experiences: Charles Sadron",
+   "authors": [
+    "Charles Sadron"
+   ],
+   "department": "Some French Experiences",
+   "category": "Documents & Statements",
+   "leaf": 35,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A Strasbourg physicist recounts seeking a visa to attend a chemistry congress as part of the official French delegation.",
+   "people": [
+    "Charles Sadron"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some French Experiences: Georges Friedmann",
+   "authors": [
+    "Georges Friedmann"
+   ],
+   "department": "Some French Experiences",
+   "category": "Documents & Statements",
+   "leaf": 37,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "Recounts the French industrial sociologist's visa application to attend a conference in Corning at American invitation.",
+   "people": [
+    "Georges Friedmann"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "French Physicists and U.S. Visas",
+   "authors": [
+    "Louis Leprince-Ringuet"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 38,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations",
+    "Science & Research Policy"
+   ],
+   "summary": "Reports that unexplained visa delays leave French physicists unable to plan visits, so many no longer apply.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Some Other European Experiences: Bruno Ferretti",
+   "authors": [
+    "Bruno Ferretti"
+   ],
+   "department": "Some Other European Experiences",
+   "category": "Documents & Statements",
+   "leaf": 38,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "An Italian physicist recounts visa trouble over an invitation to spend a year at the Institute for Advanced Study.",
+   "people": [
+    "Bruno Ferretti"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some Other European Experiences: F. E. Borgnis",
+   "authors": [
+    "F. E. Borgnis"
+   ],
+   "department": "Some Other European Experiences",
+   "category": "Documents & Statements",
+   "leaf": 39,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A physicist from Zurich recounts an eight-month visa delay, before the McCarran Act, in joining an American research project.",
+   "people": [
+    "F. E. Borgnis"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Some Other European Experiences: M. Minnaert",
+   "authors": [
+    "M. Minnaert"
+   ],
+   "department": "Some Other European Experiences",
+   "category": "Documents & Statements",
+   "leaf": 40,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A Utrecht professor recounts linked difficulties with a travel grant and visa for lectures and research in the United States.",
+   "people": [
+    "M. Minnaert"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "The Treatment of Good Neighbors: Manuel Sandoval Vallarta",
+   "authors": [
+    "Manuel Sandoval Vallarta"
+   ],
+   "department": "The Treatment of Good Neighbors",
+   "category": "Documents & Statements",
+   "leaf": 41,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "Explains why the Mexican physicists' delegation refused to attend an American Physical Society meeting after colleagues were denied visas.",
+   "people": [
+    "Manuel Sandoval Vallarta"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "The Treatment of Good Neighbors: Juan de Oyarzabal",
+   "authors": [
+    "Juan de Oyarzabal"
+   ],
+   "department": "The Treatment of Good Neighbors",
+   "category": "Documents & Statements",
+   "leaf": 42,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A Mexican researcher details the consular refusal that kept him from the Houston meeting of the American Physical Society.",
+   "people": [
+    "Juan de Oyarzabal"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "The Treatment of Good Neighbors: Marcos Moshinsky",
+   "authors": [
+    "Marcos Moshinsky"
+   ],
+   "department": "The Treatment of Good Neighbors",
+   "category": "Documents & Statements",
+   "leaf": 42,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A Kiev-born Mexican physicist details his visa application and the refusal that kept him from the Houston meeting.",
+   "people": [
+    "Marcos Moshinsky"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "The Treatment of Good Neighbors: Leonardo Guzman",
+   "authors": [
+    "Leonardo Guzman"
+   ],
+   "department": "The Treatment of Good Neighbors",
+   "category": "Documents & Statements",
+   "leaf": 43,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations"
+   ],
+   "summary": "A Chilean medical professor and former prime minister, a frequent past visitor, recounts his difficulty obtaining an American visa.",
+   "people": [
+    "Leonardo Guzman"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "My Efforts to Obtain a Passport",
+   "authors": [
+    "Linus Pauling"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 44,
+   "topics": [
+    "Security & Loyalty",
+    "U.S. Politics & Legislation",
+    "Science & Research Policy"
+   ],
+   "summary": "Pauling tells of the refusal of his passport for scientific travel, protests by scientists and the belated reversal.",
+   "people": [
+    "Linus Pauling"
+   ],
+   "mentions": [
+    "Albert Einstein",
+    "Enrico Fermi",
+    "Edward Teller",
+    "Harold C. Urey"
+   ]
+  },
+  {
+   "title": "The McCarran Act",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 48,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Security & Loyalty"
+   ],
+   "summary": "Passages of the 1952 Immigration and Nationality Act setting out grounds for refusing visas, with changes from the 1950 law marked.",
+   "people": [],
+   "mentions": [
+    "Pat McCarran"
+   ]
+  },
+  {
+   "title": "News and Notes",
+   "authors": [],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 50,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Reports on atomic energy in the party platforms, germ warfare charges at the Red Cross conference and other developments.",
+   "people": [],
+   "mentions": [
+    "Jacob A. Malik"
+   ]
+  }
+ ]
+}

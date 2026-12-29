@@ -1,0 +1,186 @@
+{
+ "cover": "Mobilizing scientists and judging the atom",
+ "about": "Addresses the stockpiling of scientific manpower, the military value of atomic weapons, industry's role in atomic power, four years of the Atomic Energy Act and the new Civil Defense Act.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Scientific Womanpower",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Science & Research Policy",
+    "Education & Public Opinion"
+   ],
+   "summary": "Urges that women be drawn much more fully into scientific training as part of meeting the national need for technical personnel.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Science and the Federal Government",
+   "authors": [
+    "Louis N. Ridenour"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "A physicist in government service asks how senior scientists can help administer the federal research effort.",
+   "people": [],
+   "mentions": [
+    "Hoyt S. Vandenberg"
+   ]
+  },
+  {
+   "title": "The Stockpiling and Rationing of Scientific Manpower",
+   "authors": [
+    "Henry D. Smyth"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 5,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "Proposes a Scientific Service Corps and manpower board to build and allocate the supply of scientists during a long emergency.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Comments on the Military Value of the Atom",
+   "authors": [
+    "J. Robert Oppenheimer"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Military & Strategy",
+    "Arms Race & Weapons",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Separates technical from policy questions about atomic weapons, discussing strategic bombing, tactical uses and ways the atom can serve military power.",
+   "people": [],
+   "mentions": [
+    "R. A. Ofstie"
+   ]
+  },
+  {
+   "title": "The Tactical Use of the Atomic Bomb",
+   "authors": [
+    "James M. Gavin"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "Military & Strategy",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "A general compares atomic attack with conventional bombardment and considers vulnerability, cost and World War II situations where the bomb could have helped tactically.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "How Can Private Industry Best Participate in the Development of Atomic Energy?",
+   "authors": [
+    "Philip Sporn"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "A utility executive weighs energy needs and the technical obstacles to atomic power, and considers how private industry might share in its development.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Four Years under Law",
+   "authors": [
+    "W. W. Waymack"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Security & Loyalty"
+   ],
+   "summary": "A former commissioner judges how the Atomic Energy Act has worked for security, information, civilian control, peaceful uses and congressional relations.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Local Government Looks at the Civil Defense Act",
+   "authors": [
+    "Frank P. Zeidler"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 24,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Criticizes the new law for relying on passive defense, routing authority through states, and leaving shelter funding and federal coordination unsettled.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Federal Civil Defense Act",
+   "authors": [],
+   "department": "  ",
+   "category": "Documents & Statements",
+   "leaf": 26,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Text of the Federal Civil Defense Act of 1950, setting out its administration, emergency powers and general provisions.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News in Brief",
+   "authors": [],
+   "department": "News in Brief",
+   "category": "News & Notes",
+   "leaf": 29,
+   "topics": [
+    "Atomic Energy Commission",
+    "The Bomb & Its Effects",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Items on the Nevada test site, AEC appropriations and Paducah plant, Korean land reform, a Canadian reactor, espionage, a physicist's death and declassification.",
+   "people": [],
+   "mentions": [
+    "Eugene Gardner",
+    "C. D. Howe",
+    "N. F. Mott",
+    "Harry S. Truman"
+   ]
+  }
+ ]
+}

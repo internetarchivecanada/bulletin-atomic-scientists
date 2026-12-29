@@ -1,0 +1,185 @@
+{
+ "cover": "Ten years of atomic energy and H-bomb",
+ "about": "Marks the tenth anniversary of the first chain reaction, covers the first British bomb test and the Eniwetok hydrogen explosion, and asks whether science will continue.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Eunice Gram",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "Martyl",
+   "role": "Art Consultant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Ten Years After",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "International Control",
+    "The Bomb & Its Effects",
+    "Education & Public Opinion"
+   ],
+   "summary": "Reflects that the hope for atomic control has failed, but that slow public education still matters and some lessons have taken hold.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Monte Bello Explosion",
+   "authors": [
+    "William Penney"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Arms Race & Weapons",
+    "Europe & Other Nations"
+   ],
+   "summary": "The scientific director of the British bomb test gives a broadcast account of choosing the site, preparations and watching the explosion.",
+   "people": [],
+   "mentions": [
+    "Winston Churchill"
+   ]
+  },
+  {
+   "title": "The \"Hydrogen Bomb\" Story",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Arms Race & Weapons",
+    "Secrecy & Information",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Assembles what is publicly known about thermonuclear weapons and the Eniwetok test, and weighs the costs of extreme official secrecy.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Hans A. Bethe",
+    "Hans Thirring",
+    "J. Robert Oppenheimer",
+    "Lee A. DuBridge",
+    "Vannevar Bush"
+   ]
+  },
+  {
+   "title": "Eyewitness Stories of the Bomb Test",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 7,
+   "topics": [
+    "Arms Race & Weapons",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Summarizes servicemen's published letters describing the November 1 explosion, its flash and cloud, and the disappearance of the test island.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Will Science Continue?",
+   "authors": [
+    "H. J. Muller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "Science & Research Policy",
+    "Education & Public Opinion",
+    "Ethics & Religion"
+   ],
+   "summary": "Considers, in light of human historical development, the chances that science will survive and what it may yet achieve.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Science and UNESCO",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 15,
+   "topics": [
+    "Science & Research Policy",
+    "United Nations"
+   ],
+   "summary": "Summarizes a conference work group's recommendations on how scientists can aid peace through the United Nations, including support for UNESCO's science program.",
+   "people": [],
+   "mentions": [
+    "Maurice B. Visscher",
+    "John S. Nicholas"
+   ]
+  },
+  {
+   "title": "News and Notes",
+   "authors": [],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 16,
+   "topics": [
+    "Secrecy & Information",
+    "Science & Research Policy",
+    "Europe & Other Nations"
+   ],
+   "summary": "Reports on British hopes for atomic exchange, science manpower and funding, foreign atomic projects, a new Soviet science purge and Nobel prizes.",
+   "people": [],
+   "mentions": [
+    "Winston Churchill",
+    "Omar N. Bradley",
+    "Ronald Richter",
+    "Richard Synge"
+   ]
+  },
+  {
+   "title": "Letter to the Editor",
+   "authors": [
+    "Kenneth S. Pitzer"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 19,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Pitzer objects that the abridgment of his speech omitted praise for project leaders and a call to give them more authority.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Civil Defense News",
+   "authors": [
+    "Eugene J. Sleevi"
+   ],
+   "department": "Civil Defense News",
+   "category": "News & Notes",
+   "leaf": 20,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Reports on the small civil defense appropriation for 1953, a survey of local directors and federal technical guidance.",
+   "people": [],
+   "mentions": [
+    "Millard Caldwell"
+   ]
+  }
+ ]
+}

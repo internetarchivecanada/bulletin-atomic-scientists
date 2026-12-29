@@ -1,0 +1,220 @@
+{
+ "cover": "World population, food and reactors",
+ "about": "Examines population growth against world resources, the Atomic Energy Commission's reactor program, a church report on weapons of mass destruction, research funding and the atomic spy trials.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Leonor Murphy",
+   "role": "Assistant to the Editor"
+  },
+  {
+   "name": "Eunice Gram",
+   "role": "Assistant to the Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "World Population and Resources",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Raw Materials & Industry",
+    "Science & Research Policy"
+   ],
+   "summary": "Introduces the issue's population articles, arguing that growth driven by modern medicine may prove as momentous as the military uses of science.",
+   "people": [],
+   "mentions": [
+    "Frank W. Notestein"
+   ]
+  },
+  {
+   "title": "The Needs of World Population",
+   "authors": [
+    "Frank W. Notestein"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Europe & Other Nations",
+    "Raw Materials & Industry"
+   ],
+   "summary": "A demographer explains how better health would accelerate population growth while birth rates resist change, creating large economic needs.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "World Needs and Resources",
+   "authors": [
+    "Dennis A. Fitzgerald"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 5,
+   "topics": [
+    "Raw Materials & Industry",
+    "Europe & Other Nations"
+   ],
+   "summary": "An economic aid official argues that no insuperable obstacle prevents world resources from providing gradually rising living standards, despite uneven distribution.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Food Resources and Population Growth",
+   "authors": [
+    "Karl Sax"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "Raw Materials & Industry",
+    "Europe & Other Nations"
+   ],
+   "summary": "Sees room to raise food output, particularly in the tropics, but warns that gains will be lost unless birth rates fall.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Letter to the Editor",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 11,
+   "topics": [
+    "Scientists' Movement",
+    "Ethics & Religion"
+   ],
+   "summary": "A supporter of the Society for Social Responsibility in Science defends refusal of war research against a December 1950 editorial.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Reactor Program of the Atomic Energy Commission",
+   "authors": [
+    "Lawrence R. Hafstad"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "The commission's reactor chief reviews construction progress, future reactor types, power costs and obstacles to industrial participation.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Christian Conscience and Weapons of Mass Destruction",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 18,
+   "topics": [
+    "Ethics & Religion",
+    "The Bomb & Its Effects",
+    "Military & Strategy"
+   ],
+   "summary": "A Federal Council of Churches commission considers when such weapons might be used, rejects preventive war and urges building democratic strength.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "AAAS Manpower Proposal",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 21,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "Reports the AAAS Council's vote on a resolution calling for full use of scientific and technical manpower in the emergency.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Effects of Government Support on Scientific Research",
+   "authors": [
+    "Eric A. Walker"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 22,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "The Research and Development Board's secretary weighs rising military research spending, its effect on technical manpower and possible civilian benefits.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The U.S. State Department and World Science",
+   "authors": [
+    "Gerhard J. Drechsler"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 24,
+   "topics": [
+    "Science & Research Policy",
+    "Europe & Other Nations"
+   ],
+   "summary": "Describes American support for international science through organizations, exchanges of people, publications, films and radio.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News and Notes",
+   "authors": [
+    "Peter Axel"
+   ],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 26,
+   "topics": [
+    "Military & Strategy",
+    "Security & Loyalty",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Covers the debate over ground forces or atomic air power, the atomic spy trials, Argentine claims, uranium supply, student deferment and appointments.",
+   "people": [
+    "Julius Rosenberg",
+    "David Greenglass"
+   ],
+   "mentions": [
+    "Dwight D. Eisenhower",
+    "Vannevar Bush",
+    "Hanson W. Baldwin",
+    "Harry Gold",
+    "Juan D. Peron",
+    "Alan T. Waterman"
+   ]
+  },
+  {
+   "title": "Civil Defense News",
+   "authors": [],
+   "department": "Civil Defense News",
+   "category": "News & Notes",
+   "leaf": 30,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Reports on federal civil defense funding and volunteer plans, the shelter program and reactions in states and cities.",
+   "people": [],
+   "mentions": [
+    "Millard F. Caldwell"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "cover": "McMahon's death and survival in the atomic age",
+ "about": "Mourns Senator McMahon and reprints his last plea for peace, with essays on uranium, biology's dangers, government and science, Soviet science, Moby Dick and civil defense.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Martyl",
+   "role": "Art Consultant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Senator Brien McMahon",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "International Control",
+    "Science & Research Policy"
+   ],
+   "summary": "A tribute to the senator, recalling his support for civilian control and science and his calls for bolder American peace efforts.",
+   "people": [
+    "Brien McMahon"
+   ],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Is It Wise to Use Uranium for Power?",
+   "authors": [
+    "Hans Thirring"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "An Austrian physicist questions burning scarce uranium in power plants while large untapped energy sources remain available.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Universality of the Sciences",
+   "authors": [
+    "Queen Juliana"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 3,
+   "topics": [
+    "Science & Research Policy",
+    "Education & Public Opinion"
+   ],
+   "summary": "Portions of an address at Columbia University warning against over-specialization and the growing prestige of experts.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Survival—the Real Issue of Our Times",
+   "authors": [
+    "Brien McMahon"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 4,
+   "topics": [
+    "Arms Race & Weapons",
+    "The Bomb & Its Effects",
+    "International Control"
+   ],
+   "summary": "McMahon argues that preventing atomic war, above all as hydrogen weapons arrive, is the paramount problem that political conventions have ignored.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Biology and the Burden of Our Times",
+   "authors": [
+    "Jean Rostand"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 7,
+   "topics": [
+    "Science & Research Policy",
+    "Ethics & Religion"
+   ],
+   "summary": "A French biologist weighs the hopes and dangers of biology, including germ warfare, human selection and the possible creation of superior humans.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Neuro-Surgery and the Problems It Raises",
+   "authors": [
+    "Christian Favre"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 9,
+   "topics": [
+    "Science & Research Policy",
+    "Ethics & Religion"
+   ],
+   "summary": "Considers how brain surgery and psychoanalysis can reshape personality and the danger of their abuse by a dictator.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Scientists and the Federal Government",
+   "authors": [
+    "E. U. Condon"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Science & Research Policy",
+    "Security & Loyalty",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "The former Bureau of Standards director discusses how government both supports and obstructs American science and scientists.",
+   "people": [],
+   "mentions": [
+    "Omar N. Bradley"
+   ]
+  },
+  {
+   "title": "Bolshevik Principles and Russian Physiology",
+   "authors": [
+    "W. Horsley Gantt"
+   ],
+   "department": "Russian Science Symposium",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "A former colleague of Pavlov assesses party doctrine's effect on Russian physiology against the background of Russian history and culture.",
+   "people": [],
+   "mentions": [
+    "Ivan P. Pavlov",
+    "Ivan M. Sechenov",
+    "Joseph Stalin"
+   ]
+  },
+  {
+   "title": "The Diamat and Modern Science",
+   "authors": [
+    "Paul S. Epstein"
+   ],
+   "department": "Russian Science Symposium",
+   "category": "Articles",
+   "leaf": 21,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "Explains how dialectical materialism affects Soviet science and why scientists' conditions differ from those of writers and artists.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Moby Dick and the Atom",
+   "authors": [
+    "Gilbert Wilson"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 26,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Education & Public Opinion",
+    "Ethics & Religion"
+   ],
+   "summary": "A muralist reads Melville's novel as a warning for the atomic age, noting where the fictional tragedy lies relative to weapons test sites.",
+   "people": [],
+   "mentions": [
+    "Herman Melville"
+   ]
+  },
+  {
+   "title": "History Without Statesmen",
+   "authors": [
+    "Elizabeth Mann Borgese"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 29,
+   "topics": [
+    "World Government",
+    "Education & Public Opinion"
+   ],
+   "summary": "Reviews Thirring's Homo Sapiens, welcoming its optimism about human progress and education while finding it sometimes superficial.",
+   "people": [
+    "Hans Thirring"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Strangely Beautiful",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 33,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Arms Race & Weapons"
+   ],
+   "summary": "A Business Week reporter's account of watching a Nevada atomic test, reprinted with permission.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Civil Defense and the Nevada Tests",
+   "authors": [
+    "Frank P. Zeidler"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 35,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "The Bomb & Its Effects",
+    "Education & Public Opinion"
+   ],
+   "summary": "Milwaukee's mayor finds the April test did little to shake civil defense inertia, since a desert burst conveys little of urban destruction.",
+   "people": [],
+   "mentions": [
+    "John Butler",
+    "Rodney Q. Selby"
+   ]
+  },
+  {
+   "title": "News and Notes",
+   "authors": [],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 38,
+   "topics": [
+    "Atomic Energy Commission",
+    "Arms Race & Weapons",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Reports on the Nautilus keel laying, the Nevada test series and other atomic energy developments.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Gordon Dean"
+   ]
+  },
+  {
+   "title": "Letters to the Editor",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 40,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "Correspondents, including Philip Paul Preuher and John S. Streger, respond on the papal statements on science and dispute calling them ex cathedra.",
+   "people": [],
+   "mentions": [
+    "Philip Paul Preuher",
+    "John S. Streger",
+    "Pope Pius XII"
+   ]
+  }
+ ]
+}

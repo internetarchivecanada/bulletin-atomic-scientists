@@ -1,0 +1,175 @@
+{
+ "cover": "Science Foundation budget and disarmament talks",
+ "about": "Covers the National Science Foundation's budget struggle, Cockcroft on pure science, a Quaker proposal on foreign policy, UN disarmament talks and atomic power's regional economic effects.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Michael Amrine",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Martyl",
+   "role": "Drawings"
+  },
+  {
+   "name": "Edward Kaufmann",
+   "role": "Editorial Assistant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "National Science Foundation: Another Round",
+   "authors": [
+    "Clifford Grobstein"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Reviews the Foundation's first year and argues its central tasks remain unfulfilled as Congress again moves to cut its budget.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "Pure Science",
+   "authors": [
+    "John Cockcroft"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "A lecture on freedom and responsibility in research, covering planning, organization of personnel, publication and the release of information.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Hearings on the National Science Foundation Budget",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 7,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation",
+    "Education & Public Opinion"
+   ],
+   "summary": "Testimony on the Foundation's 1953 budget, covering science policy, research support, fellowships, loyalty affidavits and duplication of government research.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Quaker View of American Foreign Policy: A Summary of Steps to Peace",
+   "authors": [
+    "William B. Edgerton"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 14,
+   "topics": [
+    "Soviet Union",
+    "United Nations",
+    "Ethics & Religion"
+   ],
+   "summary": "A condensed American Friends Service Committee report proposes alternatives to military confrontation: negotiation, a stronger United Nations, disarmament and mutual aid.",
+   "people": [],
+   "mentions": [
+    "Omar N. Bradley"
+   ]
+  },
+  {
+   "title": "United Nations Disarmament News",
+   "authors": [
+    "Elizabeth Sterenberg"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 19,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Recounts the merging of UN commissions into a Disarmament Commission and the remaining disagreements between the Western powers and the Soviet Union.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Andrei Vishinsky",
+    "Dean Acheson"
+   ]
+  },
+  {
+   "title": "Atomic Power and Regional Development",
+   "authors": [
+    "Walter Isard",
+    "Vincent Whitney"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 22,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Uses input-output analysis and a hypothetical region to assess how cheap atomic power might affect industry, capital, markets and population.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Mr. President, by William Hillman",
+   "authors": [
+    "Michael Amrine"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 28,
+   "topics": [
+    "The Bomb & Its Effects",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Reviews a book drawn from Truman's papers, quoting his account of the decision to use the bomb and Wallace's reply to a diary passage.",
+   "people": [
+    "Harry S. Truman"
+   ],
+   "mentions": [
+    "William Hillman",
+    "Henry A. Wallace",
+    "Henry L. Stimson",
+    "George C. Marshall"
+   ]
+  },
+  {
+   "title": "News and Notes",
+   "authors": [
+    "Peter Axel"
+   ],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 30,
+   "topics": [
+    "Science & Research Policy",
+    "Atomic Energy Commission",
+    "Security & Loyalty"
+   ],
+   "summary": "Reports on a European nuclear laboratory, Science Foundation grants and appropriations, appointments, cooperation with Britain, security matters and the nuclear plane.",
+   "people": [],
+   "mentions": [
+    "James B. Conant"
+   ]
+  }
+ ]
+}

@@ -24,12 +24,12 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 BASE = "https://internetarchivecanada.github.io/bulletin-atomic-scientists/"
 TITLE = "Bulletin of the Atomic Scientists Explorer"
-DESC = ("Read and search the Bulletin of the Atomic Scientists of the 1940s, December 1945 to December 1949. "
+DESC = ("Read and search the Bulletin of the Atomic Scientists December 1945 to December 1952. "
         "Browse by issue, topic, category and writer.")
 # Set only after the accessibility checker passes, e.g. "Meets WCAG 2.2 Level AA ..., checked <date> ..."
 A11Y_FILE = ROOT / "data/accessibility.txt"
 COLLECTION = "https://archive.org/details/pub_bulletin-of-the-atomic-scientists"
-INDEX = "sim_bulletin-of-the-atomic-scientists_1949_5_index"  # the printed index to volume 5
+# items whose identifier ends "_index" are the printed annual indexes, listed apart from the issues
 CATEGORIES = ["Articles", "Editorials", "Documents & Statements", "News & Notes", "Book Reviews", "Letters"]
 MONTHS = ["", "January", "February", "March", "April", "May", "June", "July", "August", "September",
           "October", "November", "December"]
@@ -79,7 +79,7 @@ def load():
 
     issues, articles, staff = [], [], defaultdict(list)
     for ident, it in sorted(items.items(), key=lambda kv: (kv[1]["date"], kv[0])):
-        if ident == INDEX:
+        if ident.endswith("_index"):
             continue
         rec = json.loads((ROOT / "data/articles" / f"{ident}.json").read_text())
         year, month = int(it["date"][:4]), int(it["date"][5:7])
@@ -122,7 +122,7 @@ def built_at():
 
 STAMP = built_at()
 NAV = [("issues.html", "Issues"), ("topics.html", "Topics"), ("categories.html", "Categories"),
-       ("writers.html", "Writers"), ("people.html", "People covered"), ("later.html", "1960s–1990s"), ("about.html", "About")]
+       ("writers.html", "Writers"), ("people.html", "People covered"), ("later.html", "1953–1999"), ("about.html", "About")]
 written = []
 
 
@@ -326,13 +326,13 @@ def build_site(items, issues, articles, staff):
 </section>"""
     page("index.html", TITLE, body, search_box=False, brand=False)
 
-    index_item = items[INDEX]
+    indexes = sorted((i for i in items if i.endswith("_index")), key=lambda i: int(items[i]["volume"]))
+    index_links = ", ".join(read_link(i, 0, f"Volume {items[i]['volume']}", f"Index to volume {items[i]['volume']}", "read") for i in indexes)
     body = f"""<h1>Issues</h1>
 <p class="lede">{plural(len(issues), "issue")}, {issues[0]["label"]} to {issues[-1]["label"]}. Choose a cover to see what is inside.</p>
 {jump}{shelf.replace("<h3 ", "<h2 ").replace("</h3>", "</h2>")}
-<h2>The printed index</h2>
-<p>{read_link(INDEX, 0, E(index_item["title"]), "Index to volume 5", "read")}. Its pages are included in the page search."""
-    body += "</p>"
+<h2>The printed indexes</h2>
+<p>{index_links}. Their pages are included in the page search.</p>"""
     page("issues.html", "Issues", body, here="issues.html")
 
     for n, i in enumerate(issues):
@@ -373,7 +373,7 @@ def build_site(items, issues, articles, staff):
 {f'<p class="near">Written most often by: {", ".join(f"""<a href="../writers/{slug(w)}.html">{E(w)}</a> ({c})""" for w, c in who)}</p>' if who else ""}
 {f'<p class="near">Often discussed with: {", ".join(f"""<a href="{slug(x)}.html">{E(x)}</a>""" for x, _ in near)}</p>' if near else ""}
 {filtered_list(arts, "../")}"""
-        page(f"topics/{slug(t)}.html", t, body, here="topics.html", desc=f"Bulletin articles about {t}, 1945-1949.")
+        page(f"topics/{slug(t)}.html", t, body, here="topics.html", desc=f"Bulletin articles about {t}, 1945-1952.")
 
     cards = ""
     for c in [c for c in CATEGORIES if c in cats]:
@@ -470,19 +470,19 @@ def build_site(items, issues, articles, staff):
          here="search.html", search_box=False, script="assets/search.js")
 
     body = f"""<h1>About</h1>
-<p class="lede">{TITLE} is a way into the first four years of the <em>Bulletin of the Atomic Scientists</em>, begun in Chicago in December 1945 by scientists who had worked on the atomic bomb.</p>
+<p class="lede">{TITLE} is a way into the first seven years of the <em>Bulletin of the Atomic Scientists</em>, begun in Chicago in December 1945 by scientists who had worked on the atomic bomb.</p>
 <h2>The project</h2>
 <p>Built so that students, researchers and anyone curious can find what the magazine said, who said it, and read it on the page. It is not published by or affiliated with the Bulletin of the Atomic Scientists, and the magazine’s text and pages remain the work of their rights holders.</p>
 <h2>Source of materials</h2>
 <p>Microfilm scans in the Internet Archive’s <a href="{COLLECTION}">Bulletin of the Atomic Scientists collection</a>. Every article links to its page in the scan.</p>
 <h2>Dates covered</h2>
-<p>{issues[0]["label"]} to {issues[-1]["label"]}: {plural(len(issues), "issue")} (volumes 1 to 5) and {plural(len(articles), "article")}, plus the printed index to volume 5.</p>
+<p>{issues[0]["label"]} to {issues[-1]["label"]}: {plural(len(issues), "issue")} (volumes 1 to 8) and {plural(len(articles), "article")}, plus the printed indexes to volumes 5 to 8.</p>
 <h2>Topics covered</h2>
 <p>International control of atomic energy, the Atomic Energy Commission, the Soviet Union, world government, secrecy and loyalty, civil defense, science policy and more. See <a href="topics.html">all topics</a>.</p>
 <h2>When the numbers were taken</h2>
 <p>From the collection as it was on the date in the footer.</p>
 <h2>What is left out</h2>
-<p>The 1950s and later are not indexed here; for 1960 to 1999 there are <a href="later.html">links to Google Books</a>. Advertisements are not in the article index. The microfilm is black and white, so the magazine’s colors are not shown.</p>
+<p>1953 and later are not indexed here; for 1953 to 1999 there are <a href="later.html">links to Google Books</a>. Advertisements are not in the article index. The microfilm is black and white, so the magazine’s colors are not shown.</p>
 <h2>How it was built</h2>
 <p>A program written in Python builds plain HTML, CSS and JavaScript pages from the items’ records and the text read from the scans by optical character recognition (OCR), which the Internet Archive ran when the pages were scanned. The page search records which words are on which page; it does not copy the text. Article titles, bylines, categories, topics and the short summaries were compiled by Claude, an AI model, reading that text. They can contain mistakes. The scanned page is the authority, and we welcome corrections.</p>
 <p>This site was made by Claude, an AI model made by Anthropic, working in Claude Code at the direction of Mark Graham (Internet Archive). Mark Graham decided what it should be and what it should cover; Claude did the research and wrote the code.</p>
@@ -496,13 +496,14 @@ def build_site(items, issues, articles, staff):
 <p>Web archives are welcome to capture this site. If your crawler has trouble capturing it, contact info@archive.org.</p>"""
     decades = "".join(
         f'<li><a href="https://books.google.com/books?id=sgsAAAAAMBAJ&amp;source=gbs_all_issues_r&amp;cad=1&amp;atm_aiy={d}'
-        f'#all_issues_anchor">Issues of the {d}s on Google Books</a></li>' for d in (1960, 1970, 1980, 1990))
+        f'#all_issues_anchor">Issues of the {d}s on Google Books</a></li>' for d in (1950, 1960, 1970, 1980, 1990))
     ranges = "".join(
         f'<option value="bkt:m,cdr:1,cd_min:1/1/{a},cd_max:12/31/{b}">{t}</option>'
-        for t, a, b in [("1960 to 1999", 1960, 1999)] + [(f"{d}s", d, d + 9) for d in (1960, 1970, 1980, 1990)])
-    later = f"""<h1>1960s to 1990s</h1>
-<p class="lede">These decades are not part of this explorer’s index. You can search and read them on Google Books.</p>
-<form class="find" action="https://www.google.com/search" method="get" role="search" aria-label="Google Books, 1960 to 1999">
+        for t, a, b in [("1953 to 1999", 1953, 1999), ("1953 to 1959", 1953, 1959)]
+        + [(f"{d}s", d, d + 9) for d in (1960, 1970, 1980, 1990)])
+    later = f"""<h1>1953 to 1999</h1>
+<p class="lede">These years are not part of this explorer’s index. You can search and read them on Google Books.</p>
+<form class="find" action="https://www.google.com/search" method="get" role="search" aria-label="Google Books, 1953 to 1999">
 <input type="hidden" name="tbm" value="bks">
 <input type="hidden" name="as_epq" value="Bulletin of the Atomic Scientists">
 <label for="gq">Search these years on Google Books</label>
@@ -512,9 +513,9 @@ def build_site(items, issues, articles, staff):
 <p>Results come from Google, not from this site. They can include other magazines that mention the Bulletin, so check the title of each result.</p>
 <h2>Browse issue by issue</h2>
 <ul>{decades}</ul>
-<p>The 1940s can be searched and browsed here: <a href="issues.html">see the issues</a>.</p>"""
-    page("later.html", "1960s to 1990s", later, here="later.html", post_to=" https://www.google.com",
-         desc="Where to search and read the Bulletin of the Atomic Scientists of the 1960s to 1990s.")
+<p>1945 to 1952 can be searched and browsed here: <a href="issues.html">see the issues</a>.</p>"""
+    page("later.html", "1953 to 1999", later, here="later.html", post_to=" https://www.google.com",
+         desc="Where to search and read the Bulletin of the Atomic Scientists from 1953 to 1999.")
 
     page("about.html", "About", body, here="about.html")
 
@@ -530,9 +531,10 @@ def build_data(items, issues, articles):
     data = DOCS / "data"
     shutil.rmtree(data, ignore_errors=True)
     (data / "words").mkdir(parents=True)
-    ids = [i["id"] for i in issues] + [INDEX]
+    indexes = sorted(i for i in items if i.endswith("_index"))
+    ids = [i["id"] for i in issues] + indexes
     listed = [[i["id"], i["label"], i["slug"], i["year"]] for i in issues]
-    listed.append([INDEX, "Index to volume 5 (1949)", "", 1949])
+    listed.extend([i, f"Index to volume {items[i]['volume']}", "", 1944 + int(items[i]["volume"])] for i in indexes)
     rows = [[listed_n, a["leaf"], a["title"], a["authors"], a["category"], a["topics"], a["summary"], a["people"],
              a["department"], a["mentions"]]
             for listed_n, i in enumerate(issues) for a in i["articles"]]

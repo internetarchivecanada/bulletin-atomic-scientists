@@ -1,0 +1,216 @@
+{
+ "cover": "Five years on; scientists in public life",
+ "about": "Marks the Bulletin's fifth anniversary, examines scientists' part in politics, and reviews 1950 for scientists' organizations, the United Nations and atomic affairs in Washington.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Five Years After",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 2,
+   "topics": [
+    "Scientists' Movement",
+    "International Control",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Looks back on the hopes behind the Bulletin's founding and argues that, with East and West split, scientists must now work patiently on immediate problems.",
+   "people": [],
+   "mentions": [
+    "Leo Szilard"
+   ]
+  },
+  {
+   "title": "Encouragement of Science",
+   "authors": [
+    "J. Robert Oppenheimer"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 5,
+   "topics": [
+    "Science & Research Policy",
+    "Education & Public Opinion",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Addressing young science students, weighs science's material and intellectual gifts, its effect on warfare, and what its spirit of open enquiry teaches public affairs.",
+   "people": [],
+   "mentions": [
+    "Thomas Jefferson"
+   ]
+  },
+  {
+   "title": "The Conflict of Science and Society",
+   "authors": [
+    "C. D. Darlington"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "A British geneticist describes the resistance to discovery that comes from within science, from vested interests and institutions, and from society outside.",
+   "people": [],
+   "mentions": [
+    "Charles Darwin"
+   ]
+  },
+  {
+   "title": "The Political Philosophy of Scientists",
+   "authors": [
+    "Wayne A. R. Leys"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Scientists' Movement",
+    "Education & Public Opinion"
+   ],
+   "summary": "Assesses the strengths and weaknesses of scientists as political actors and why some of their proposals provoke distrust.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Note on the Compleat Expert",
+   "authors": [
+    "John W. McReynolds"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Scientists' Movement",
+    "Education & Public Opinion"
+   ],
+   "summary": "A political scientist warns that scientists offering pat answers on politics risk losing public confidence unless they educate themselves in human affairs.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Washington Notes",
+   "authors": [
+    "Anne Wilson Marks"
+   ],
+   "department": "Washington Notes",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Atomic Energy Commission",
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Reports on a turbulent Washington season, covering civil defense hearings, declassification, speculation about the H-bomb program and large new atomic appropriations.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Democratic Local Government in the AEC Communities",
+   "authors": [
+    "Lyman S. Moore"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "A city management expert discusses moving Oak Ridge, Hanford and Los Alamos toward private ownership and self-government.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "To Sagittarius",
+   "authors": [
+    "Edward Teller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 21,
+   "topics": [
+    "Scientists' Movement",
+    "Science & Research Policy"
+   ],
+   "summary": "A verse reply in which a physicist answers a poet about peace, science and the means once relied upon.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Scientists' Organizations in 1950",
+   "authors": [
+    "Clifford Grobstein",
+    "A. H. Shapley"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 22,
+   "topics": [
+    "Scientists' Movement",
+    "Science & Research Policy",
+    "Security & Loyalty"
+   ],
+   "summary": "Reviews the 1950 work of American and British scientists' groups, including the H-bomb debate, the National Science Foundation and the national emergency.",
+   "people": [],
+   "mentions": [
+    "Hans A. Bethe"
+   ]
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [],
+   "department": "United Nations Atomic Energy News",
+   "category": "News & Notes",
+   "leaf": 27,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Recounts the General Assembly debate on an eight-power resolution, the Soviet counterproposal and replies to Andrei Vishinsky.",
+   "people": [],
+   "mentions": [
+    "Andrei Y. Vishinsky",
+    "Keith Officer",
+    "John Sherman Cooper",
+    "Gladwyn Jebb"
+   ]
+  },
+  {
+   "title": "News in Brief",
+   "authors": [
+    "Peter Axel"
+   ],
+   "department": "News in Brief",
+   "category": "News & Notes",
+   "leaf": 29,
+   "topics": [
+    "Atomic Energy Commission",
+    "The Bomb & Its Effects",
+    "Science & Research Policy"
+   ],
+   "summary": "Items on the Korea atomic bomb remarks, AEC expansion, manpower mobilization, the National Science Foundation, declassification, uranium purchases and monitoring instruments.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Clement Attlee",
+    "James B. Conant",
+    "Philip N. Powers"
+   ]
+  }
+ ]
+}

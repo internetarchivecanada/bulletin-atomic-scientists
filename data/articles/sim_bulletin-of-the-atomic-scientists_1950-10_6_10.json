@@ -1,0 +1,186 @@
+{
+ "cover": "Cobalt bomb, science diplomacy, reactors",
+ "about": "Assesses the hydrogen-cobalt bomb, the Berkner report on science in foreign relations, French atomic research, industrial atomic power, the AEC's semiannual report and civil defense news.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The Hydrogen-Cobalt Bomb",
+   "authors": [
+    "James R. Arnold"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Tests Szilard's claims that a cobalt-jacketed hydrogen bomb could destroy mankind, finding production conceivable but complete worldwide killing by fallout improbable.",
+   "people": [],
+   "mentions": [
+    "Leo Szilard"
+   ]
+  },
+  {
+   "title": "Galloping Atom",
+   "authors": [
+    "Sagittarius"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Europe & Other Nations",
+    "Education & Public Opinion"
+   ],
+   "summary": "Satirical verse from the New Statesman answering an American poll with British misgivings about using the atomic bomb while within reach of reprisals.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Science and Foreign Relations: Berkner Report to the U.S. Department of State",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 4,
+   "topics": [
+    "Science & Research Policy",
+    "Secrecy & Information",
+    "Europe & Other Nations"
+   ],
+   "summary": "Presents findings and recommendations on international scientific exchange, including a State Department science office and overseas science staffs.",
+   "people": [],
+   "mentions": [
+    "Lloyd V. Berkner"
+   ]
+  },
+  {
+   "title": "French Atomic Scientists Report on Their Work in 1949",
+   "authors": [
+    "Frederic Joliot-Curie",
+    "L. Kowarski",
+    "J. Gueron",
+    "B. Goldschmidt",
+    "J. Stohr",
+    "M. Surdin"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 10,
+   "topics": [
+    "Europe & Other Nations",
+    "Peaceful Uses & Power",
+    "Science & Research Policy"
+   ],
+   "summary": "Six condensed statements describe the French commission's program, physics, chemistry, isotope production and facilities at Chatillon and Saclay.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Prospects in Industrial Application of Atomic Energy",
+   "authors": [
+    "Philip Sporn"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "A utility executive examines reactor development problems, costs, possible industrial effects and why economic atomic power remains some way off.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Highlights of 1950 in U.S. Atomic Energy Programs: A USAEC Eighth Semiannual Report",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 18,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power",
+    "Secrecy & Information"
+   ],
+   "summary": "Condenses the commission's report on production, weapons, reactors, construction, research, fellowships, communities, security and control of information.",
+   "people": [],
+   "mentions": [
+    "Klaus Fuchs"
+   ]
+  },
+  {
+   "title": "The New Reactor at Brookhaven",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 25,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Science & Research Policy"
+   ],
+   "summary": "Describes Brookhaven's new air-cooled graphite research pile, its construction, uses by regional researchers and security arrangements.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Civil Defense News",
+   "authors": [],
+   "department": "Civil Defense News",
+   "category": "News & Notes",
+   "leaf": 26,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Reports the national civil defense plan, federal, military, state and city preparations, the Chicago test, biological warfare study and Britain's corps.",
+   "people": [],
+   "mentions": [
+    "Paul J. Larsen",
+    "Lucius Clay",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Hanson Baldwin on Preventive War",
+   "authors": [
+    "Hanson W. Baldwin"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 29,
+   "topics": [
+    "Military & Strategy",
+    "Soviet Union",
+    "Ethics & Religion"
+   ],
+   "summary": "Excerpts from the New York Times military expert argue that hopes of a quick victory through preventive war are unrealistic.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News in Brief",
+   "authors": [],
+   "department": "News in Brief",
+   "category": "News & Notes",
+   "leaf": 30,
+   "topics": [
+    "Atomic Energy Commission",
+    "Science & Research Policy",
+    "Security & Loyalty"
+   ],
+   "summary": "Items cover National Science Foundation funding, AEC salaries and security reviews, and press quotes on atomic reactor programs.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

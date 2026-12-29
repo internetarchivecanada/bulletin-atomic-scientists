@@ -1,0 +1,321 @@
+{
+ "cover": "World energy, nuclear power, California oath",
+ "about": "Surveys world energy and nuclear power's history, radiation safety, the University of California loyalty oath, civil defense, UN debates and reviews of new books.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Man's Use of Energy",
+   "authors": [
+    "Harold Hartley"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry",
+    "Science & Research Policy"
+   ],
+   "summary": "The British Association president traces humanity's use of energy, present consumption and resources, needed efficiency and future sources including solar and nuclear.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Development and Future of Nuclear Energy",
+   "authors": [
+    "John Cockcroft"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Science & Research Policy",
+    "International Control"
+   ],
+   "summary": "Oxford lecture tracing nuclear physics from radioactivity to fission, wartime work and British development, and assessing prospects for nuclear power.",
+   "people": [],
+   "mentions": [
+    "Ernest Rutherford",
+    "James Chadwick",
+    "Frederic Joliot-Curie"
+   ]
+  },
+  {
+   "title": "The Atomic Age and the Belief in Progress",
+   "authors": [
+    "Michael Amrine"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Ethics & Religion",
+    "Education & Public Opinion"
+   ],
+   "summary": "Presents Amrine's argument that the atomic age has shattered Western faith in inevitable progress.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Control of Radiation Hazards in the U.S. Atomic Energy Program",
+   "authors": [
+    "George V. LeRoy"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 11,
+   "topics": [
+    "Atomic Energy Commission",
+    "Science & Research Policy"
+   ],
+   "summary": "Summarizes the first part of the AEC's Eighth Semiannual Report on radiation protection and the program's safety record.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Academic Freedom on Trial at the University of California",
+   "authors": [
+    "Geoffrey Chew"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Security & Loyalty",
+    "Education & Public Opinion"
+   ],
+   "summary": "Recounts the faculty's fight with the Regents over a special non-communist oath, the motives on each side and the unresolved outcome.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Civil Defense: Community Problems and the NSRB Plan",
+   "authors": [
+    "Frank P. Zeidler"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Milwaukee's mayor discusses the national civil defense plan and the difficulties communities face in organizing under it.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Civil Defense News",
+   "authors": [],
+   "department": "Civil Defense News",
+   "category": "News & Notes",
+   "leaf": 17,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Reports on the national plan, mayors' criticisms, state laws and pacts, shelters, records protection, radiation training and British exercises.",
+   "people": [],
+   "mentions": [
+    "Thomas E. Dewey",
+    "Earl Warren",
+    "Alfred E. Driscoll"
+   ]
+  },
+  {
+   "title": "Review of New Manuals on Civilian Protection",
+   "authors": [],
+   "department": "Civil Defense News",
+   "category": "Book Reviews",
+   "leaf": 19,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Assesses new civil defense manuals and pamphlets, American and British, on surviving atomic attack.",
+   "people": [],
+   "mentions": [
+    "John L. Balderston Jr.",
+    "Gordon W. Hewes",
+    "Richard Gerstell"
+   ]
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Francis W. Carpenter"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "Articles",
+   "leaf": 21,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reports Acheson's seven-power peace resolution, a proposed five-power meeting, Soviet proposals and the continuing atomic energy stalemate.",
+   "people": [],
+   "mentions": [
+    "Dean Acheson",
+    "John Foster Dulles"
+   ]
+  },
+  {
+   "title": "Minutes to Midnight",
+   "authors": [
+    "Peter Kihss"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 23,
+   "topics": [
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "A UN correspondent praises Rabinowitch's documentary history of control negotiations while noting omissions and disputing some interpretations.",
+   "people": [
+    "Eugene Rabinowitch"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Minutes to Midnight",
+   "authors": [
+    "Robert W. Frase"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 24,
+   "topics": [
+    "International Control",
+    "United Nations"
+   ],
+   "summary": "Judges the documentary collection an excellent history despite minor inaccuracies, thin source references and debatable choices of material.",
+   "people": [
+    "Eugene Rabinowitch"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Minutes to Midnight",
+   "authors": [
+    "Donald Meiklejohn"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 25,
+   "topics": [
+    "International Control",
+    "Scientists' Movement",
+    "Education & Public Opinion"
+   ],
+   "summary": "Values the book for showing a revolution in scientists' attitudes and bringing life-and-death matters into public understanding.",
+   "people": [
+    "Eugene Rabinowitch"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Energy",
+   "authors": [
+    "Maurice M. Shapiro"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 26,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Education & Public Opinion"
+   ],
+   "summary": "Reviews the Peierls and Crammer collection of nine articles on atomic energy published in England.",
+   "people": [],
+   "mentions": [
+    "R. E. Peierls",
+    "J. L. Crammer"
+   ]
+  },
+  {
+   "title": "The History of Nature",
+   "authors": [
+    "David Hawkins"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 27,
+   "topics": [
+    "Science & Research Policy",
+    "Ethics & Religion"
+   ],
+   "summary": "Reviews C. F. von Weizsacker's book on the history of nature and its passage between scientific knowledge and broader claims.",
+   "people": [
+    "C. F. von Weizsacker"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Uranium Procurement Policies",
+   "authors": [
+    "J. J. Katz"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 28,
+   "topics": [
+    "Raw Materials & Industry",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Examines how the AEC encourages uranium exploration and production through price and purchase guarantees as defense demand grows.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Scientists Discuss War and Peace",
+   "authors": [
+    "William A. Higinbotham"
+   ],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 29,
+   "topics": [
+    "Scientists' Movement",
+    "International Control",
+    "Secrecy & Information"
+   ],
+   "summary": "Reports an Oxford meeting of British and American scientists on military significance of science, openness and international cooperation.",
+   "people": [],
+   "mentions": [
+    "L. Kowarski",
+    "Niels Bohr"
+   ]
+  },
+  {
+   "title": "News in Brief",
+   "authors": [],
+   "department": "News in Brief",
+   "category": "News & Notes",
+   "leaf": 30,
+   "topics": [
+    "Atomic Energy Commission",
+    "Security & Loyalty",
+    "Science & Research Policy"
+   ],
+   "summary": "Items include Glennan joining the AEC, priorities, carbon dating, radiation instruments, quotes and Senator McCarthy's charges against scientists.",
+   "people": [],
+   "mentions": [
+    "Thomas Keith Glennan",
+    "Gordon Dean",
+    "Stewart Alsop",
+    "Joseph McCarthy"
+   ]
+  }
+ ]
+}

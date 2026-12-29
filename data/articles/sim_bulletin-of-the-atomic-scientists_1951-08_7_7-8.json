@@ -1,0 +1,289 @@
+{
+ "cover": "World resources, food and development",
+ "about": "A double issue on population, food, minerals, solar energy and aid to poorer countries, with Philip Wylie and Kathleen Lonsdale on scientists' freedom and ethics, and reports from the AEC and Harwell.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Michael Amrine",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Eunice Gram",
+   "role": "Editorial Assistant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Korea Must Be Rebuilt—A Task for the UN",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "United Nations",
+    "Europe & Other Nations",
+    "Soviet Union"
+   ],
+   "summary": "Writing as armistice talks begin, argues that the United Nations should undertake Korea's reconstruction, since deeds speak louder than propaganda.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Impure Science",
+   "authors": [
+    "Philip Wylie"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "Scientists' Movement",
+    "Security & Loyalty",
+    "Secrecy & Information"
+   ],
+   "summary": "Argues that scientists failed to defend their own freedom after the war and should have protested or rebelled against secrecy and security restrictions.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Ethical Problems of Scientists",
+   "authors": [
+    "Kathleen Lonsdale"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "A British crystallographer compares ethical systems and considers the choices war poses for scientists from a Christian standpoint.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "How Much Is Left in the Hat?",
+   "authors": [
+    "Richard L. Meier"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Science & Research Policy",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Questions the childlike faith that science can remove any obstacle to economic progress and asks what it can still be expected to deliver.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Culture, Technology, and Population Change",
+   "authors": [
+    "Irene B. Taeuber"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "Europe & Other Nations",
+    "Raw Materials & Industry"
+   ],
+   "summary": "A demographer examines population pressure where Western technology has penetrated other cultures, and the changes needed to bring birth and death rates into balance.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Problems of Food Production",
+   "authors": [
+    "Edgar Taschdjian"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Raw Materials & Industry",
+    "Science & Research Policy"
+   ],
+   "summary": "Surveys limits on farm output and unconventional food sources, including hydroponics, plankton and algae, then problems of matching production with consumption.",
+   "people": [],
+   "mentions": [
+    "Thor Heyerdahl"
+   ]
+  },
+  {
+   "title": "The Long-Term Prospects for Essential Minerals",
+   "authors": [
+    "Richard L. Meier"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 21,
+   "topics": [
+    "Raw Materials & Industry"
+   ],
+   "summary": "Reviews mineral consumption and supply, arguing that low-grade deposits can be worked if enough energy is available.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Future Uses of Solar Energy",
+   "authors": [
+    "Maria Telkes"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 24,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry",
+    "Science & Research Policy"
+   ],
+   "summary": "Describes available sunlight, the principles and limits of converting it, and prospects for using it for heat and power.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "ECA: Plans and Prospects",
+   "authors": [
+    "Paul R. Porter"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 27,
+   "topics": [
+    "Europe & Other Nations",
+    "Raw Materials & Industry",
+    "Military & Strategy"
+   ],
+   "summary": "An aid administrator reports results of American economic assistance, the case for European defense production and the needs of Southeast Asia.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Technical Programs in Underdeveloped Areas",
+   "authors": [
+    "Michael Amrine"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 30,
+   "topics": [
+    "Europe & Other Nations",
+    "Raw Materials & Industry",
+    "United Nations"
+   ],
+   "summary": "Reviews technical and material aid efforts, including American programs, the Colombo Plan, Point Four and Economic Cooperation Administration work.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Ninth Semiannual Report of the USAEC: Part Two",
+   "authors": [
+    "Bennett Boskey"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 34,
+   "topics": [
+    "Atomic Energy Commission",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Summarizes the commission's account of its contract policy, the reasons for operating through contractors and the kinds of contracts used.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Korean Appeal for Textbooks",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 35,
+   "topics": [
+    "Education & Public Opinion",
+    "Europe & Other Nations"
+   ],
+   "summary": "Reports a South Korean appeal for textbooks for students being taught outdoors.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Report on Harwell",
+   "authors": [
+    "John Cockcroft",
+    "T. G. Pickavance",
+    "H. A. C. McKay",
+    "P. C. L. Pfeil",
+    "A. S. White",
+    "J. F. Loutit"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 36,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Science & Research Policy",
+    "Europe & Other Nations"
+   ],
+   "summary": "Scientists at Britain's atomic research establishment describe its work in physics, chemistry, metallurgy, engineering and biology.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Civil Defense News",
+   "authors": [
+    "Arthur H. Jaffey"
+   ],
+   "department": "Civil Defense News",
+   "category": "News & Notes",
+   "leaf": 41,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Items on lagging volunteer drives, warnings about air attack, test exercises, newsletters and a civil defense research group.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Manpower",
+   "authors": [
+    "Leonard Katzin"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 43,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy",
+    "Education & Public Opinion"
+   ],
+   "summary": "Uses population and labor figures to show why educated and technically trained people are in growing demand during mobilization.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News and Notes",
+   "authors": [
+    "Peter Axel"
+   ],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 46,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Security & Loyalty",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Covers the official account of the Eniwetok tests, the California loyalty oath litigation and other atomic items.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon"
+   ]
+  }
+ ]
+}

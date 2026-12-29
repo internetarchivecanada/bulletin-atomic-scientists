@@ -1,0 +1,185 @@
+{
+ "cover": "Debating the H-bomb and negotiating",
+ "about": "Covers censorship of H-bomb discussion, Bacher on the bomb's military value, Canadian and Norwegian reactors, Morgenthau on negotiating with Russia, uranium deposits and AEC research.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "It's Not What's Said It's Who Says It",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Secrecy & Information",
+    "Atomic Energy Commission",
+    "Education & Public Opinion"
+   ],
+   "summary": "Protests the AEC's suppression of a scientist's published hydrogen bomb article, arguing that secrecy withholds material the public needs to judge great decisions.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Science Foundation Bill Passed by Congress",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 3,
+   "topics": [
+    "Science & Research Policy",
+    "Security & Loyalty",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Notes passage of the National Science Foundation bill with its loyalty provisions modified in conference.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Hydrogen Bomb",
+   "authors": [
+    "Robert F. Bacher"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Military & Strategy",
+    "Secrecy & Information"
+   ],
+   "summary": "A former AEC member argues the hydrogen bomb adds little military security and that secrecy has left citizens badly misjudging it.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Letter to the Editors",
+   "authors": [
+    "J. H. Rush"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 9,
+   "topics": [
+    "Secrecy & Information",
+    "Scientists' Movement",
+    "Education & Public Opinion"
+   ],
+   "summary": "Objects strongly to the Bulletin's admission that it had withheld discussion of fusion bombs for four years, and asks it to renounce such censorship.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Canadian Atomic Energy Project",
+   "authors": [
+    "W. Bennett Lewis"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Europe & Other Nations",
+    "Peaceful Uses & Power",
+    "Science & Research Policy"
+   ],
+   "summary": "The project's director describes prospects for atomic power, its organization, the Chalk River NRX pile, research achievements and isotope production.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Planning for Atomic Physics in Norway",
+   "authors": [
+    "Gunnar Randers"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "Europe & Other Nations",
+    "Peaceful Uses & Power",
+    "Science & Research Policy"
+   ],
+   "summary": "Explains why Norway is building a heavy-water reactor at Kjeller and how its new institute and physics laboratories are organized.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "On Negotiating with the Russians",
+   "authors": [
+    "Hans J. Morgenthau"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Soviet Union",
+    "Military & Strategy",
+    "International Control"
+   ],
+   "summary": "Answers arguments against negotiation and argues that lasting settlement needs both strength and overlapping interests, such as recognized spheres of influence.",
+   "people": [],
+   "mentions": [
+    "Dean Acheson",
+    "Winston Churchill",
+    "Cordell Hull"
+   ]
+  },
+  {
+   "title": "Occurrence of Uranium Deposits",
+   "authors": [
+    "W. H. Bradley"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 20,
+   "topics": [
+    "Raw Materials & Industry"
+   ],
+   "summary": "The Geological Survey's chief geologist describes uranium in veins, sedimentary rocks, pegmatites and other deposits, using recently declassified work.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "AEC Seventh Semiannual Report",
+   "authors": [
+    "Anthony Turkevich"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 24,
+   "topics": [
+    "Atomic Energy Commission",
+    "Science & Research Policy",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Condenses the commission's report on research in its laboratories, services to researchers, fellowships, information, costs and university contracts.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Medicine",
+   "authors": [
+    "George V. LeRoy"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 31,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Finds C. F. Behrens's book a reliable, useful guide for physicians to radiation injury, while wishing isotope uses were treated more critically.",
+   "people": [
+    "C. F. Behrens"
+   ],
+   "mentions": []
+  }
+ ]
+}

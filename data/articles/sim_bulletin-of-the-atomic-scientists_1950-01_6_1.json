@@ -1,0 +1,212 @@
+{
+ "cover": "Physics, control plans, Soviet bomb",
+ "about": "Weighs physics' new prominence, the national laboratories, proposals for atomic control or an armistice after the Soviet explosion, American reaction to that news, and civil defense for Washington.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The State of Physics; or the Perils of Being Important",
+   "authors": [
+    "Samuel K. Allison"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "Science & Research Policy",
+    "Security & Loyalty",
+    "Secrecy & Information"
+   ],
+   "summary": "Looks uneasily at physics' wartime-won prestige, its military dependence, secrecy, and clearance requirements for fellowships.",
+   "people": [],
+   "mentions": [
+    "Richard C. Tolman",
+    "Albert Einstein"
+   ]
+  },
+  {
+   "title": "The Role of the National Laboratories in Atomic Energy Development",
+   "authors": [
+    "Henry D. Smyth"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "Atomic Energy Commission",
+    "Science & Research Policy",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "An AEC commissioner explains why the commission supports National Laboratories, how they originated, who runs them and what their future may be.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Can We Have International Control of Atomic Energy?",
+   "authors": [
+    "Leo Szilard"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "Europe & Other Nations"
+   ],
+   "summary": "Asks whether American goals in Europe remain attainable once Russia has bombs, and outlines a general settlement including atomic disarmament.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "An Interim Plan for International Control of Atomic Energy",
+   "authors": [
+    "David F. Cavers"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "International Control",
+    "Peaceful Uses & Power",
+    "Soviet Union"
+   ],
+   "summary": "Proposes a stopgap control arrangement that postpones industrial atomic power, concentrates dangerous facilities and stockpiles, and relies on inspection.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Proposal for an Atomic Armistice",
+   "authors": [
+    "Cuthbert Daniel",
+    "John L. Balderston"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 18,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "A letter to UN General Assembly delegates urging that large-scale atomic explosive production stop, keeping only isotopes, since atomic power remains remote.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Francis W. Carpenter"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "Articles",
+   "leaf": 19,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reviews the autumn General Assembly debates, Vishinsky's claims about peaceful explosions, and the resolution asking the permanent members to keep consulting.",
+   "people": [],
+   "mentions": [
+    "Andrei Y. Vishinsky"
+   ]
+  },
+  {
+   "title": "The Conquest of the United States by Germany",
+   "authors": [
+    "Hans J. Morgenthau"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 22,
+   "topics": [
+    "Soviet Union",
+    "Military & Strategy",
+    "Education & Public Opinion"
+   ],
+   "summary": "Attacks official and press complacency about the Soviet bomb, arguing that underrating Russia echoes German errors and that war or negotiated settlement must be faced.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Omar N. Bradley",
+    "Winston Churchill"
+   ]
+  },
+  {
+   "title": "Science, Politics, and Citizenship",
+   "authors": [
+    "Robert Watson-Watt"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 28,
+   "topics": [
+    "Science & Research Policy",
+    "Education & Public Opinion",
+    "Ethics & Religion"
+   ],
+   "summary": "Argues that scientists must accept politics and civic duty, while politicians and citizens must better understand scientific motives and methods.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The City of Washington and an Atomic Bomb Attack",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 30,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "An AEC memorandum to the National Security Resources Board estimates an air burst's effects on Washington and favors dispersal over shelters.",
+   "people": [],
+   "mentions": [
+    "John R. Steelman",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Progress in AEC Reactor Program",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 32,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Reports contractor choices and design progress for breeder, materials testing and ship propulsion reactors and the Idaho testing station.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Constructive Uses of Atomic Energy",
+   "authors": [
+    "Austin M. Brues"
+   ],
+   "department": "Book Review",
+   "category": "Book Reviews",
+   "leaf": 33,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Education & Public Opinion"
+   ],
+   "summary": "Reviews S. C. Rothmann's anthology on peaceful applications, finding it coherent, accurate and readable without demanding technical knowledge.",
+   "people": [],
+   "mentions": [
+    "S. C. Rothmann",
+    "Arthur H. Compton"
+   ]
+  }
+ ]
+}

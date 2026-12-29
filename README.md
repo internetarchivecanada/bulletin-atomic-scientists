@@ -1,9 +1,9 @@
 # Bulletin of the Atomic Scientists Explorer
 
-Read and search the *Bulletin of the Atomic Scientists*, December 1945 to December 1949, from the
+Read and search the *Bulletin of the Atomic Scientists*, December 1945 to December 1952, from the
 microfilm scans in the Internet Archive's
 [serials collection](https://archive.org/details/pub_bulletin-of-the-atomic-scientists).
-51 issues (volumes 1 to 5) and the printed index to volume 5. Not published by or affiliated with the Bulletin.
+82 issues (volumes 1 to 8) and the printed indexes to volumes 5 to 8. Not published by or affiliated with the Bulletin.
 
 ## Build
 

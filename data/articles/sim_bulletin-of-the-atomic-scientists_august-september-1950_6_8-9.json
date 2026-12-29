@@ -1,0 +1,300 @@
+{
+ "cover": "Civil defense against atomic attack",
+ "about": "A double issue on civil defense: planning, bomb effects, dispersal, fire, psychology, radiation sickness, past experience and state preparations, plus industrial atomic power and UNESCO.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Civil Defense: The Long-Range View",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 3,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Arms Race & Weapons",
+    "Education & Public Opinion"
+   ],
+   "summary": "Introduces the double issue, urging preparation now for a possible all-out atomic attack some years ahead.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Importance of Civil Defense Planning",
+   "authors": [
+    "W. Stuart Symington"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Soviet Union",
+    "Education & Public Opinion"
+   ],
+   "summary": "The National Security Resources Board chairman outlines Russian military strength, argues for candor with the public and stresses community responsibility.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Government's Role in Civil Defense",
+   "authors": [
+    "Paul J. Larsen"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 10,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Statements from two addresses by the federal civil defense director on its relation to mobilization, shared responsibilities and steps already taken.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Effects of Atomic Weapons",
+   "authors": [
+    "Joseph O. Hirschfelder"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Summarizes blast, radiation and shielding data for high air bursts and low or underwater explosions and their implications for protection.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Strategy of Civil Defense",
+   "authors": [
+    "Ralph E. Lapp"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "The Bomb & Its Effects",
+    "Military & Strategy"
+   ],
+   "summary": "Argues that dispersal is key to atomic defense, considers an attack on Chicago, warning time, delivery methods and public education.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Dispersal Is Good Business",
+   "authors": [
+    "Tracy B. Augur"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 21,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Raw Materials & Industry"
+   ],
+   "summary": "A federal urban planner argues that rebuilding industry and cities in dispersed form is economical and would pay for itself.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Fire Aspects of Civil Defense",
+   "authors": [
+    "Horatio Bond"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 23,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Applies wartime fire experience to atomic attack, emphasizing space between buildings, stored water, fire guards and public fire departments.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Mayor Looks at the Civil Defense Problem",
+   "authors": [
+    "Frank P. Zeidler"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 26,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Milwaukee's mayor describes the city's civil disaster organization, questions put to the Joint Committee and needs cities face.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Lessons from the Last War",
+   "authors": [
+    "Marc Peter Jr."
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 29,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Military & Strategy",
+    "Europe & Other Nations"
+   ],
+   "summary": "A former civil defense attache in London draws on British and German experience of mobilization, coordination, mutual aid, shelters and evacuation.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Psychological Problems of A-Bomb Defense",
+   "authors": [
+    "Irving L. Janis"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 33,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "The Bomb & Its Effects",
+    "Education & Public Opinion"
+   ],
+   "summary": "Excerpts from a RAND report on emotional reactions, morale, panic, evacuation and shelters, drawing on Japanese and British bombing experience.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Treatment of Irradiation Sickness",
+   "authors": [
+    "J. Garrott Allen",
+    "Peter V. Moulder",
+    "Daniel M. Enerson"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 40,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Summarizes six years of research on irradiation injury, including bleeding, infection and benefits of aureomycin with blood transfusions.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "History of Civil Defense in the United States",
+   "authors": [
+    "Elwyn A. Mauck"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 42,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Traces civil defense from World War I through the Office of Civilian Defense and postwar planning, with a chronology.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Preparing Now for Civil Defense Responsibility",
+   "authors": [
+    "S. A. Anthony Jr."
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 48,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "Education & Public Opinion"
+   ],
+   "summary": "A New York volunteer leader urges informal discussions among future volunteers and officials, followed by a selected civil defense bibliography.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Civil Defense Across the Nation",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 53,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Surveys federal interim planning and the preparations, legislation and appointments of states and cities region by region.",
+   "people": [],
+   "mentions": [
+    "Lucius D. Clay",
+    "Adlai E. Stevenson"
+   ]
+  },
+  {
+   "title": "Easing Controls over Industrial Development: A Comment on the Lilienthal Proposals",
+   "authors": [
+    "Byron S. Miller"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 56,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Atomic Energy Commission",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Doubts that relaxing government controls as Lilienthal proposes would draw private capital into atomic power, given inevitable regulation and financial factors.",
+   "people": [],
+   "mentions": [
+    "David E. Lilienthal"
+   ]
+  },
+  {
+   "title": "UNESCO and International Scientific Organization",
+   "authors": [
+    "Wang Ging-Hsi"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 60,
+   "topics": [
+    "Science & Research Policy",
+    "United Nations"
+   ],
+   "summary": "Reviews the history of international scientific cooperation and UNESCO's grants and support for scientific unions and services.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News in Brief",
+   "authors": [],
+   "department": "News in Brief",
+   "category": "News & Notes",
+   "leaf": 64,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power",
+    "Security & Loyalty"
+   ],
+   "summary": "Items cover AEC appointments, Du Pont's hydrogen bomb plant, British progress, security matters and a search law for smuggled bombs.",
+   "people": [],
+   "mentions": [
+    "Thomas Keith Glennan",
+    "Harry S. Truman"
+   ]
+  }
+ ]
+}

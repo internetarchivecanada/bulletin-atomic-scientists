@@ -1,0 +1,214 @@
+{
+ "cover": "Loyalty, fear and Forrestal's diaries",
+ "about": "Includes Francis Biddle on the climate of fear, a second installment of the Forrestal diaries, industry and congressional views of the atomic program, fire defense, public opinion and book reviews.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Michael Amrine",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "World War III—or Next Week's Movie?",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Education & Public Opinion",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Starting from a cartoon of broadcasters amid atomic ruins, criticizes a popular treatment of a third world war as presumptuous and irresponsible.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Sickness of Fear",
+   "authors": [
+    "Francis Biddle"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Security & Loyalty",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "A former attorney general attacks loyalty programs and political hysteria, drawing historical parallels and warning of harm to scientists and free thought.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Harlow Shapley",
+    "J. Willard Gibbs"
+   ]
+  },
+  {
+   "title": "Excerpts from the Forrestal Diaries: Pertaining to Atomic Energy, II",
+   "authors": [
+    "James Forrestal"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 6,
+   "topics": [
+    "Military & Strategy",
+    "Atomic Energy Commission",
+    "Soviet Union"
+   ],
+   "summary": "Diary entries on military strategy, sharing information with wartime allies, Soviet progress, custody of atomic weapons and the Bikini tests.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Bourke B. Hickenlooper",
+    "David E. Lilienthal",
+    "Walter Bedell Smith"
+   ]
+  },
+  {
+   "title": "The Electric Power Industry and the AEC",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 11,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry",
+    "Atomic Energy Commission"
+   ],
+   "summary": "An advisory committee reports on the power industry's interest in atomic energy, shared concerns and a program for continuing cooperation.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Defense against Fire Effects of Atomic Bombs",
+   "authors": [
+    "Horatio Bond"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "A fire protection engineer explains radiated heat and secondary fires and suggests protective measures for different buildings.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "What Are the People Thinking?",
+   "authors": [
+    "Charles A. Metzner",
+    "Julia B. Kessler"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 20,
+   "topics": [
+    "Education & Public Opinion"
+   ],
+   "summary": "Reports Survey Research Center studies of public interest in atomic energy, finding much impassivity and reliance on experts and government.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Joint Committee Reviews the U.S. Atomic Energy Project",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 21,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Presents the congressional committee's five-year review covering legislation, production, contracting, security, intelligence and the commission's administration.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Report of British Atomic Scientists' Annual Meeting",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 24,
+   "topics": [
+    "Scientists' Movement",
+    "Europe & Other Nations"
+   ],
+   "summary": "Reprints an account of the British association's meeting, including debate on its policy toward matters with political implications.",
+   "people": [],
+   "mentions": [
+    "Lord Cherwell"
+   ]
+  },
+  {
+   "title": "Science and Loyalty",
+   "authors": [
+    "J. H. Rush"
+   ],
+   "department": "",
+   "category": "Book Reviews",
+   "leaf": 25,
+   "topics": [
+    "Security & Loyalty"
+   ],
+   "summary": "Reviews several recent books on loyalty and security, including a novel about blacklisting in radio.",
+   "people": [],
+   "mentions": [
+    "Walter Gellhorn",
+    "Irwin Shaw"
+   ]
+  },
+  {
+   "title": "The Forrestal Diaries",
+   "authors": [
+    "Walter Johnson"
+   ],
+   "department": "",
+   "category": "Book Reviews",
+   "leaf": 26,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "Military & Strategy"
+   ],
+   "summary": "Reviews the edition by Walter Millis and E. S. Duffield, discussing the difficulties of selecting from the diaries.",
+   "people": [
+    "James Forrestal"
+   ],
+   "mentions": [
+    "Walter Millis",
+    "E. S. Duffield"
+   ]
+  },
+  {
+   "title": "News and Notes",
+   "authors": [],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 29,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission",
+    "Secrecy & Information"
+   ],
+   "summary": "Items on the California loyalty oath, a new AEC research director, Britain's atomic controller and senators pressing for disclosure.",
+   "people": [],
+   "mentions": [
+    "Thomas H. Johnson",
+    "Frederick E. Morgan",
+    "Kenneth McKellar",
+    "Patrick McCarran"
+   ]
+  }
+ ]
+}

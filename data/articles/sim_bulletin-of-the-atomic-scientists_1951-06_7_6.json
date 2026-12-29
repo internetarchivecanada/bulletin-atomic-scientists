@@ -1,0 +1,220 @@
+{
+ "cover": "Isotopes, secrecy and British fears",
+ "about": "Ranges over the futility of imitating Soviet secrecy, British attitudes to atomic war, the National Science Foundation, a portrait of the scientific professions and atomic energy's economic role.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Leonor Murphy",
+   "role": "Assistant to the Editor"
+  },
+  {
+   "name": "Eunice Gram",
+   "role": "Assistant to the Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "We Can't Play That Game",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Secrecy & Information",
+    "Security & Loyalty"
+   ],
+   "summary": "Argues that a free society cannot match a regimented one at secrecy and should not try to win by that method.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The British and the Bomb",
+   "authors": [
+    "Stewart Alsop"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "Europe & Other Nations",
+    "Military & Strategy",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Examines how Britain's exposure to atomic attack shapes its views on the use of the American stockpile and on the alliance.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Present Role of the National Science Foundation",
+   "authors": [
+    "Alan T. Waterman"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "The new director describes the foundation's planning, its relation to naval research, its part in the emergency and the state of physics.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "General MacArthur: War Is Obsolete",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 6,
+   "topics": [
+    "Military & Strategy",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Quotes testimony to Senate committees in which MacArthur calls for abolishing war.",
+   "people": [
+    "Douglas MacArthur"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "The Origins of the Scientific Species",
+   "authors": [
+    "Richard L. Meier"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "Sketches the social origins, temperaments, tastes and ethics of chemists, engineers, physicists and biologists, and of the coming generation.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "New Horizons for Industry in the Isotopes Field",
+   "authors": [
+    "T. Keith Glennan"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "An AEC commissioner traces isotope research and considers conditions for moving isotope production from government to private enterprise.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Ninth Semiannual Report of the USAEC: Part One",
+   "authors": [
+    "Anthony Turkevich"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 16,
+   "topics": [
+    "Atomic Energy Commission",
+    "Peaceful Uses & Power",
+    "Science & Research Policy"
+   ],
+   "summary": "Condenses the commission's account of 1950 progress in weapons, reactors, research, health studies, isotope distribution and security.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Council Meeting of the Federation of American Scientists",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 21,
+   "topics": [
+    "Scientists' Movement",
+    "Security & Loyalty",
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Excerpts from the federation newsletter on future programs, student deferment, loyalty standards and civil defense.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Uranium Resources",
+   "authors": [
+    "J. J. Katz"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 23,
+   "topics": [
+    "Raw Materials & Industry"
+   ],
+   "summary": "Summarizes recent information on uranium minerals, world deposits and prospects for American supply.",
+   "people": [],
+   "mentions": [
+    "Paul F. Kerr"
+   ]
+  },
+  {
+   "title": "The Role of Atomic Energy in the World Economy",
+   "authors": [
+    "Gordon Dean"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 24,
+   "topics": [
+    "Atomic Energy Commission",
+    "Raw Materials & Industry",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "The AEC chairman describes the program's structure, uranium availability and atomic energy's limited impact so far on law and personnel procedures.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News and Notes",
+   "authors": [],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 28,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission",
+    "Science & Research Policy"
+   ],
+   "summary": "Items on the loyalty program, Eniwetok tests, industrial reactor studies, personnel, science advisers, zirconium, Argentina and foreign atomic developments.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "K. S. Pitzer",
+    "Oliver E. Buckley",
+    "Gordon Dean",
+    "Ronald Richter"
+   ]
+  },
+  {
+   "title": "Civil Defense News",
+   "authors": [],
+   "department": "Civil Defense News",
+   "category": "News & Notes",
+   "leaf": 31,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Reports on Philadelphia's test exercise, a national civil defense conference and a proposed public atomic test.",
+   "people": [],
+   "mentions": [
+    "Millard F. Caldwell"
+   ]
+  }
+ ]
+}

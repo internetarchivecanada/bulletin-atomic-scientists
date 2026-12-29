@@ -1,0 +1,326 @@
+{
+ "cover": "Germ warfare charges and an arms census",
+ "about": "Answers Soviet germ warfare accusations, assesses U.S. proposals for a world arms census, and presents papal statements on science, Vandenberg on atomic energy and Soviet statistics.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Michael Amrine",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Martyl",
+   "role": "Drawings"
+  },
+  {
+   "name": "Edward Kaufmann",
+   "role": "Editorial Assistant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "FAS Asks Clarification of U.S. Policies on Germ Warfare",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 1,
+   "topics": [
+    "Arms Race & Weapons",
+    "Education & Public Opinion",
+    "Scientists' Movement"
+   ],
+   "summary": "The Federation of American Scientists urges a clearer official statement on American biological warfare aims to counter Soviet charges about Korea.",
+   "people": [],
+   "mentions": [
+    "Frederic Joliot-Curie"
+   ]
+  },
+  {
+   "title": "Nine Nobel Prize-Winners Address Joliot-Curie",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 2,
+   "topics": [
+    "Arms Race & Weapons",
+    "Soviet Union",
+    "Scientists' Movement"
+   ],
+   "summary": "Nine Nobel laureates question communist germ warfare charges and ask Joliot-Curie to withdraw his support for them.",
+   "people": [
+    "Frederic Joliot-Curie"
+   ],
+   "mentions": [
+    "Jacob A. Malik"
+   ]
+  },
+  {
+   "title": "The New Working Paper and U.S. Atomic Policy",
+   "authors": [
+    "David R. Inglis"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Asks how realistic the American arms census proposal is and whether its stress on inspection signals a change in atomic control policy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "U.S. Proposals for World Arms Census",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 6,
+   "topics": [
+    "International Control",
+    "United Nations",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Text of the American working paper on progressive, verified disclosure of armed forces and armaments, including atomic weapons, in stages.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Use of Tactical Atomic Weapons",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 8,
+   "topics": [
+    "Arms Race & Weapons",
+    "Military & Strategy",
+    "United Nations"
+   ],
+   "summary": "The Federation's Council warns that any use of atomic weapons has worldwide political effects and should be decided by top civilian authority.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "Does the Neutrino Really Exist?",
+   "authors": [
+    "S. M. Dancoff"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "A posthumously published physics lecture on the neutrino and what it means to call a particle real.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Science and the Catholic Church: Two Documents",
+   "authors": [
+    "Pope Pius XII"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 13,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "Excerpts from an encyclical on evolution and an address on cosmogony setting out the Catholic Church's attitude toward science.",
+   "people": [],
+   "mentions": [
+    "Edmund Whittaker"
+   ]
+  },
+  {
+   "title": "Science and Politics in Britain: The Paymaster-General",
+   "authors": [
+    "Edmund Dews"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "Science & Research Policy",
+    "Europe & Other Nations",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Describes Lord Cherwell's wartime role as Churchill's adviser and his return to office with responsibility for scientific and atomic matters.",
+   "people": [
+    "Lord Cherwell"
+   ],
+   "mentions": [
+    "Winston Churchill"
+   ]
+  },
+  {
+   "title": "Senator Vandenberg on Atomic Energy",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 22,
+   "topics": [
+    "U.S. Politics & Legislation",
+    "International Control",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Excerpts from Vandenberg's private papers on the first bombs, international control, civilian versus military control, British cooperation and the hydrogen bomb.",
+   "people": [
+    "Arthur H. Vandenberg"
+   ],
+   "mentions": [
+    "Brien McMahon",
+    "Leslie R. Groves",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "The Federalists in Europe",
+   "authors": [
+    "Henry Usborne"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 28,
+   "topics": [
+    "World Government",
+    "Europe & Other Nations"
+   ],
+   "summary": "A British Labour MP reviews the world government movement in Europe and the work of its parliamentary supporters.",
+   "people": [],
+   "mentions": [
+    "Arthur Henderson"
+   ]
+  },
+  {
+   "title": "Statistics in the Soviet Union",
+   "authors": [
+    "Stuart A. Rice"
+   ],
+   "department": "A Symposium: The State of Russian Science Today",
+   "category": "Articles",
+   "leaf": 30,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy",
+    "Secrecy & Information"
+   ],
+   "summary": "Argues that party-line philosophy distorts Soviet statistics more in theoretical interpretation than in practice, and notes the secrecy surrounding data.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Methods of Operations Research, by Philip M. Morse and George E. Kimball",
+   "authors": [
+    "Leonard I. Katzin"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 34,
+   "topics": [
+    "Military & Strategy",
+    "Science & Research Policy"
+   ],
+   "summary": "Finds the authoritative exposition of operations research somewhat disappointing, perhaps because of censorship and many trivial examples.",
+   "people": [],
+   "mentions": [
+    "Philip M. Morse",
+    "George E. Kimball"
+   ]
+  },
+  {
+   "title": "World Population and Future Resources, edited by Paul K. Hatt",
+   "authors": [
+    "R. L. Meier"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 34,
+   "topics": [
+    "Raw Materials & Industry",
+    "Science & Research Policy"
+   ],
+   "summary": "Praises a conference volume on population and resources but faults scientists for neglecting systematic theories of world development.",
+   "people": [],
+   "mentions": [
+    "Paul K. Hatt",
+    "Kingsley Davis",
+    "Farrington Daniels"
+   ]
+  },
+  {
+   "title": "Nobel: The Man and His Prizes",
+   "authors": [
+    "Leonard I. Katzin"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 35,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "Welcomes an authoritative history of Alfred Nobel, the awarding institutions and the prizes.",
+   "people": [
+    "Alfred Nobel"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "An International Bibliography on Atomic Energy, Vol. II: Scientific Aspects",
+   "authors": [],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 35,
+   "topics": [
+    "Science & Research Policy"
+   ],
+   "summary": "Brief notice of a comprehensive bibliography of technical nuclear literature from the past twenty-five years.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Civil Defense in Modern War, by Augustin M. Prentiss",
+   "authors": [
+    "Douglas P. Adams"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 35,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Praises a thorough roster of civil defense problems, especially useful to senior personnel, despite a dry style and much repetition.",
+   "people": [],
+   "mentions": [
+    "Augustin M. Prentiss"
+   ]
+  },
+  {
+   "title": "News and Notes",
+   "authors": [
+    "Peter Axel"
+   ],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 37,
+   "topics": [
+    "Atomic Energy Commission",
+    "Secrecy & Information",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Reports on the revised declassification guide, AEC sites and advisory committees, the Nevada bomb tests and other developments.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

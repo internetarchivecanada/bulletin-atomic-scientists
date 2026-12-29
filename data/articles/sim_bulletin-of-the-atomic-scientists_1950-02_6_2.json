@@ -1,0 +1,249 @@
+{
+ "cover": "AEC fellowships cut over FBI clearance",
+ "about": "Covers the curtailment of AEC fellowships over loyalty investigations, reactor design, Polanyi on scientific belief, the UN disarmament debate, Szilard's satirical diary and reports from scientists' organizations.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The Curtailment of the AEC Fellowship Program",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 1,
+   "topics": [
+    "Security & Loyalty",
+    "Atomic Energy Commission",
+    "Science & Research Policy"
+   ],
+   "summary": "Presents National Academy of Sciences and AEC correspondence, statements and new rules as clearance requirements drastically shrink the fellowship program.",
+   "people": [],
+   "mentions": [
+    "Alfred N. Richards",
+    "Carroll L. Wilson"
+   ]
+  },
+  {
+   "title": "The Science Foundation",
+   "authors": [
+    "L. A. DuBridge"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Recalls the Bulletin's years of support for a National Science Foundation and argues that Congress should now pass the legislation.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Breeder and the Homogeneous Reactor",
+   "authors": [
+    "Lawrence R. Hafstad"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Atomic Energy Commission",
+    "Raw Materials & Industry"
+   ],
+   "summary": "The AEC's reactor development director explains the breeder principle and the homogeneous reactor, and the chemical engineering problems they address.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Scientific Convictions and the Free Society",
+   "authors": [
+    "Michael Polanyi"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 5,
+   "topics": [
+    "Science & Research Policy",
+    "Ethics & Religion",
+    "Soviet Union"
+   ],
+   "summary": "Argues that science rests on committed, communally held beliefs, contrasting Western and Marxist conceptions and defending a free society that acknowledges them.",
+   "people": [],
+   "mentions": [
+    "Trofim D. Lysenko"
+   ]
+  },
+  {
+   "title": "Debates in U.N. General Assembly: Soviet Union Reverses Position on Quotas",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 10,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reprints speeches by Vishinsky and delegates from France, the United States, Britain, Canada and others on inspection, quotas and atomic power.",
+   "people": [],
+   "mentions": [
+    "Andrei Y. Vishinsky",
+    "John D. Hickerson",
+    "Alexander Cadogan",
+    "Andrew G. L. McNaughton",
+    "Dmitri Z. Manuilsky",
+    "Vladimir Clementis"
+   ]
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Francis W. Carpenter"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "Articles",
+   "leaf": 17,
+   "topics": [
+    "United Nations",
+    "International Control"
+   ],
+   "summary": "Reports the Six Sponsoring Powers returning to closed-door talks, General Romulo's letter urging progress, and the slim prospects of agreement.",
+   "people": [],
+   "mentions": [
+    "Carlos P. Romulo",
+    "Andrew G. L. McNaughton"
+   ]
+  },
+  {
+   "title": "The Diary of Dr. Davis",
+   "authors": [
+    "Leo Szilard"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "Soviet Union",
+    "International Control",
+    "World Government"
+   ],
+   "summary": "A satirical fiction, seven diary entries written as if from 1980, imagining President Willkie's dealings with Stalin over the bomb and world organization.",
+   "people": [],
+   "mentions": [
+    "Wendell Willkie",
+    "Joseph Stalin"
+   ]
+  },
+  {
+   "title": "The Federation of American Scientists",
+   "authors": [
+    "Clifford Grobstein"
+   ],
+   "department": "The Scientists' Organizations in 1949",
+   "category": "Articles",
+   "leaf": 25,
+   "topics": [
+    "Scientists' Movement",
+    "Security & Loyalty",
+    "International Control"
+   ],
+   "summary": "The FAS vice-chairman reviews two years of the federation's work on loyalty cases, international control and public education.",
+   "people": [],
+   "mentions": [
+    "Edward U. Condon"
+   ]
+  },
+  {
+   "title": "The British Atomic Scientists' Association",
+   "authors": [
+    "R. E. Peierls"
+   ],
+   "department": "The Scientists' Organizations in 1949",
+   "category": "Articles",
+   "leaf": 26,
+   "topics": [
+    "Scientists' Movement",
+    "Education & Public Opinion",
+    "Europe & Other Nations"
+   ],
+   "summary": "Its president describes the British association's membership, discussions of international control and public education work since 1946.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "New York Committee on Atomic Information",
+   "authors": [
+    "Max Spitalny"
+   ],
+   "department": "The Scientists' Organizations in 1949",
+   "category": "Articles",
+   "leaf": 27,
+   "topics": [
+    "Scientists' Movement",
+    "Education & Public Opinion"
+   ],
+   "summary": "Outlines the committee's purposes, activities, working committees and officers in coordinating atomic energy education in New York City.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Religious and Welfare Committee of NYCAI",
+   "authors": [
+    "L. C. Longarzo"
+   ],
+   "department": "The Scientists' Organizations in 1949",
+   "category": "Articles",
+   "leaf": 27,
+   "topics": [
+    "Scientists' Movement",
+    "Ethics & Religion",
+    "Education & Public Opinion"
+   ],
+   "summary": "Describes a committee joining religious, welfare, scientific and educational leaders to study the moral and social problems atomic energy raises.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Council on Atomic Implications",
+   "authors": [
+    "Albert Gotlieb"
+   ],
+   "department": "The Scientists' Organizations in 1949",
+   "category": "Articles",
+   "leaf": 28,
+   "topics": [
+    "Scientists' Movement",
+    "Education & Public Opinion"
+   ],
+   "summary": "Describes a University of Southern California based educational nonprofit that grew from a 1946 student-faculty discussion of atomic energy.",
+   "people": [],
+   "mentions": [
+    "Robert B. Pettengill"
+   ]
+  },
+  {
+   "title": "News in Brief",
+   "authors": [],
+   "department": "News in Brief",
+   "category": "News & Notes",
+   "leaf": 31,
+   "topics": [
+    "Atomic Energy Commission",
+    "The Bomb & Its Effects",
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Short items include new Eniwetok weapon tests, AEC security survey panel, a reactor training school, civil defense courses and French plutonium.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "cover": "The hydrogen bomb decision",
+ "about": "Reacts to Truman's order to pursue the hydrogen bomb, with scientists' statements, proposals from Morgenthau and McMahon, the Fuchs espionage arrest and physicists' military research.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The President Orders Exploration of the Super Bomb",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 3,
+   "topics": [
+    "Arms Race & Weapons",
+    "U.S. Politics & Legislation",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Traces how Senator Johnson's televised remarks brought the hydrogen bomb into public view and led to Truman's decision to proceed.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Edwin C. Johnson"
+   ]
+  },
+  {
+   "title": "Secrets Will Out",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 4,
+   "topics": [
+    "Secrecy & Information",
+    "Arms Race & Weapons",
+    "Education & Public Opinion"
+   ],
+   "summary": "Explains the thermonuclear principle and argues that the accidental disclosure should serve fuller public knowledge and debate about the super bomb.",
+   "people": [],
+   "mentions": [
+    "Edwin C. Johnson",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Dr. Klaus Fuchs to Stand Trial for Espionage",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 5,
+   "topics": [
+    "Security & Loyalty",
+    "Secrecy & Information",
+    "Soviet Union"
+   ],
+   "summary": "Reports the charges against Fuchs and judges his betrayal grave, yet insists Soviet capability, not spying, chiefly explains their bomb.",
+   "people": [
+    "Klaus Fuchs"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "The Super Bomb",
+   "authors": [
+    "Hans Thirring"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 6,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Arms Race & Weapons"
+   ],
+   "summary": "An Austrian physicist's 1946 account of how a fission detonator might ignite deuterium or lithium hydride, and the energy released.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Arms Can Bring No Security",
+   "authors": [
+    "Albert Einstein"
+   ],
+   "department": "What the Scientists Are Saying",
+   "category": "Documents & Statements",
+   "leaf": 8,
+   "topics": [
+    "Arms Race & Weapons",
+    "World Government",
+    "Ethics & Religion"
+   ],
+   "summary": "Calls security through armament a disastrous illusion and urges trust and a supranational order instead.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Back to the Laboratories",
+   "authors": [
+    "Edward Teller"
+   ],
+   "department": "What the Scientists Are Saying",
+   "category": "Documents & Statements",
+   "leaf": 8,
+   "topics": [
+    "Arms Race & Weapons",
+    "Scientists' Movement",
+    "Military & Strategy"
+   ],
+   "summary": "Urges scientists to return to weapons work, saying the decision on using the hydrogen bomb belongs to citizens they should inform.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Should America Build the Hydrogen Bomb?",
+   "authors": [
+    "Harold C. Urey"
+   ],
+   "department": "What the Scientists Are Saying",
+   "category": "Documents & Statements",
+   "leaf": 9,
+   "topics": [
+    "Arms Race & Weapons",
+    "Soviet Union",
+    "World Government"
+   ],
+   "summary": "Concludes reluctantly that the United States should build the bomb before Russia does, and seek closer union among free nations.",
+   "people": [],
+   "mentions": [
+    "Edwin C. Johnson"
+   ]
+  },
+  {
+   "title": "Let the People Decide!",
+   "authors": [
+    "Arthur H. Compton"
+   ],
+   "department": "What the Scientists Are Saying",
+   "category": "Documents & Statements",
+   "leaf": 11,
+   "topics": [
+    "Arms Race & Weapons",
+    "Education & Public Opinion",
+    "Ethics & Religion"
+   ],
+   "summary": "A statement made before the presidential announcement, holding that whether to develop a far more destructive weapon is for the public to decide.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Fateful Decision",
+   "authors": [
+    "J. Robert Oppenheimer"
+   ],
+   "department": "What the Scientists Are Saying",
+   "category": "Documents & Statements",
+   "leaf": 12,
+   "topics": [
+    "Arms Race & Weapons",
+    "Secrecy & Information",
+    "Ethics & Religion"
+   ],
+   "summary": "Broadcast remarks warning that decisions of basic moral weight about the bomb are being taken on facts kept secret from the public.",
+   "people": [],
+   "mentions": [
+    "Eleanor Roosevelt"
+   ]
+  },
+  {
+   "title": "Let Us Pledge Not to Use H-Bomb First!",
+   "authors": [
+    "Samuel K. Allison",
+    "K. T. Bainbridge",
+    "Hans A. Bethe",
+    "R. B. Brode",
+    "C. C. Lauritsen",
+    "F. Wheeler Loomis",
+    "George B. Pegram",
+    "Bruno Rossi",
+    "Frederick Seitz",
+    "Merle A. Tuve",
+    "Victor F. Weisskopf",
+    "M. G. White"
+   ],
+   "department": "What the Scientists Are Saying",
+   "category": "Documents & Statements",
+   "leaf": 12,
+   "topics": [
+    "Arms Race & Weapons",
+    "Ethics & Religion",
+    "International Control"
+   ],
+   "summary": "Twelve physicists call the hydrogen bomb a means of extermination and urge a solemn national pledge never to use it first.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman",
+    "Brien McMahon"
+   ]
+  },
+  {
+   "title": "Break the Deadlock!",
+   "authors": [],
+   "department": "What the Scientists Are Saying",
+   "category": "Documents & Statements",
+   "leaf": 11,
+   "topics": [
+    "International Control",
+    "Arms Race & Weapons",
+    "Scientists' Movement"
+   ],
+   "summary": "The Federation of American Scientists responds to the hydrogen bomb order by urging renewed efforts to break the atomic control stalemate.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "The H-Bomb and After",
+   "authors": [
+    "Hans J. Morgenthau"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "Military & Strategy",
+    "Soviet Union",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Surveys disarmament precedents and argues that only political settlement with Russia, not disarmament itself, can offer hope of peace.",
+   "people": [],
+   "mentions": [
+    "Edward Grey"
+   ]
+  },
+  {
+   "title": "Chicago Atomic Scientists Offer Free Legal Counsel to AEC Employees",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 16,
+   "topics": [
+    "Security & Loyalty",
+    "Scientists' Movement"
+   ],
+   "summary": "The Atomic Scientists of Chicago retain a lawyer to advise atomic employees facing security doubts before they resign.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Letter to the Editors",
+   "authors": [
+    "J. M. Burgers"
+   ],
+   "department": "",
+   "category": "Letters",
+   "leaf": 16,
+   "topics": [
+    "Arms Race & Weapons",
+    "Ethics & Religion",
+    "Europe & Other Nations"
+   ],
+   "summary": "A Delft professor asks Americans to decide, on moral grounds, against using a hydrogen bomb in any conflict.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A New Bid for Atomic Peace",
+   "authors": [
+    "Brien McMahon"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 17,
+   "topics": [
+    "International Control",
+    "Soviet Union",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Senate speech rejecting disarmament by example and proposing large annual American aid in exchange for atomic control and arms reduction.",
+   "people": [],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Physicists and the Cold War",
+   "authors": [
+    "Frederick Seitz"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 20,
+   "topics": [
+    "Military & Strategy",
+    "Science & Research Policy",
+    "Scientists' Movement"
+   ],
+   "summary": "Contrasts Western and Russian ideals, urges physicists to support military preparedness, and examines why many hesitate to do military research.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Francis W. Carpenter"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "Articles",
+   "leaf": 27,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Reports the Soviet walkout from the six-power consultations, the other powers' communique and Frederick Osborn's resignation.",
+   "people": [],
+   "mentions": [
+    "Frederick H. Osborn",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Modern Arms and Free Men: The Military Aspects",
+   "authors": [
+    "W. S. Parsons"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 28,
+   "topics": [
+    "Military & Strategy",
+    "Science & Research Policy"
+   ],
+   "summary": "A rear admiral welcomes Vannevar Bush's book on science and warfare, with cautions about its emphasis on technical developments.",
+   "people": [
+    "Vannevar Bush"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Modern Arms and Free Men: The Political Aspects",
+   "authors": [
+    "Hans J. Morgenthau"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 30,
+   "topics": [
+    "Military & Strategy",
+    "Soviet Union",
+    "Education & Public Opinion"
+   ],
+   "summary": "Examines the political half of Vannevar Bush's book, its popularity and its treatment of democracy's contest with Russia.",
+   "people": [
+    "Vannevar Bush"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Ape and Essence",
+   "authors": [
+    "Robert Redfield"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 32,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Ethics & Religion"
+   ],
+   "summary": "Reviews Aldous Huxley's satire set in Southern California after a third world war, doubting its power to stir deeper impulses.",
+   "people": [
+    "Aldous Huxley"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "This I Do Believe: An American Credo",
+   "authors": [
+    "David Phillips"
+   ],
+   "department": "Book Reviews",
+   "category": "Book Reviews",
+   "leaf": 33,
+   "topics": [
+    "Atomic Energy Commission",
+    "Ethics & Religion",
+    "Education & Public Opinion"
+   ],
+   "summary": "Praises David Lilienthal's statement of personal and political philosophy as the refreshing testament of a practical idealist.",
+   "people": [
+    "David E. Lilienthal"
+   ],
+   "mentions": []
+  }
+ ]
+}

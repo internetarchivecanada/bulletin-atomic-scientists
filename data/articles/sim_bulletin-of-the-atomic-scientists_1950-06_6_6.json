@@ -1,0 +1,271 @@
+{
+ "cover": "Science foundation and Joliot-Curie's appeal",
+ "about": "Marks passage of the National Science Foundation Act, debates Joliot-Curie's call to ban atomic weapons, and covers new weapons, uranium, Soviet genetics, science in society and British security rules.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "National Science Foundation Act",
+   "authors": [
+    "L. A. DuBridge"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Welcomes the enacted foundation bill and reviews its provisions, urging public support for strong basic science.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Three Points of Professor Joliot-Curie",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 2,
+   "topics": [
+    "International Control",
+    "Scientists' Movement"
+   ],
+   "summary": "Welcomes Joliot-Curie's contribution while questioning a simple prohibition and asking what control mechanisms he would accept.",
+   "people": [
+    "Frederic Joliot-Curie"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Truman's Statement on National Science Foundation Bill",
+   "authors": [
+    "Harry S. Truman"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 4,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "On signing the bill, the President explains why it meets his earlier objections and states the foundation's importance to national strength.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Proposal toward the Elimination of the Atomic Danger",
+   "authors": [
+    "Frederic Joliot-Curie"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 5,
+   "topics": [
+    "International Control",
+    "Scientists' Movement",
+    "Arms Race & Weapons"
+   ],
+   "summary": "Defends the Stockholm Appeal, proposing prohibition of atomic weapons with strict international control and treating first use as a crime against humanity.",
+   "people": [],
+   "mentions": [
+    "Albert Einstein",
+    "Leo Szilard"
+   ]
+  },
+  {
+   "title": "Winston Churchill on European Unity and Settlement with Russia",
+   "authors": [
+    "Winston Churchill"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 7,
+   "topics": [
+    "Europe & Other Nations",
+    "Soviet Union",
+    "Military & Strategy"
+   ],
+   "summary": "Speech urging Franco-German reconciliation within a united Europe and a top-level attempt to settle with Russia while time allows.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Are There Peaceful Engineering Uses of Atomic Explosives?",
+   "authors": [
+    "Frederick Reines"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Peaceful Uses & Power",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "A Los Alamos scientist examines the technical feasibility of using nuclear explosions for large-scale engineering, especially underground cratering.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "False Parallel",
+   "authors": [
+    "Livingston Hartley"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "Military & Strategy",
+    "Arms Race & Weapons",
+    "Soviet Union"
+   ],
+   "summary": "Argues that the non-use of gas in World War II is no assurance that fear of retaliation will prevent atomic warfare.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "New Weapons: Report of the Secretary of Defense",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 13,
+   "topics": [
+    "Military & Strategy",
+    "Arms Race & Weapons",
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "The Defense Department's semiannual report describes military uses of atomic energy, radiological warfare and biological warfare and defenses against it.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Uranium Exploration in the U.S.",
+   "authors": [
+    "J. J. Katz"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Raw Materials & Industry",
+    "Atomic Energy Commission"
+   ],
+   "summary": "Summarizes Phillip Merritt's account of the AEC's uranium exploration campaign and the regions that appear promising.",
+   "people": [],
+   "mentions": [
+    "Phillip L. Merritt"
+   ]
+  },
+  {
+   "title": "A Soviet Professor's Letter",
+   "authors": [
+    "I. E. Glushchenko"
+   ],
+   "department": "Science in the Soviet Union",
+   "category": "Letters",
+   "leaf": 17,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "A Soviet geneticist attacks Julian Huxley's criticism of Soviet biology and defends Michurin science.",
+   "people": [],
+   "mentions": [
+    "Julian Huxley"
+   ]
+  },
+  {
+   "title": "A British Scientist's Reply",
+   "authors": [
+    "Eric Ashby"
+   ],
+   "department": "Science in the Soviet Union",
+   "category": "Letters",
+   "leaf": 18,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "A botanist replies that Soviet restrictions on free exchange prevent Western geneticists from being convinced by Glushchenko's experiments.",
+   "people": [],
+   "mentions": [
+    "I. E. Glushchenko",
+    "Julian Huxley"
+   ]
+  },
+  {
+   "title": "The Place of Science in a Free Society",
+   "authors": [
+    "Henry D. Smyth"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 19,
+   "topics": [
+    "Science & Research Policy",
+    "Secrecy & Information",
+    "Education & Public Opinion"
+   ],
+   "summary": "Discusses motives of science and technology, conditions favoring each, their social impact, and the dangers of secrecy to freedom.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Civil Service Purge in Britain",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 24,
+   "topics": [
+    "Security & Loyalty",
+    "Europe & Other Nations",
+    "Scientists' Movement"
+   ],
+   "summary": "A British Atomic Scientists' Association statement records divided views on new security rules and opposes extending them to universities and industry.",
+   "people": [],
+   "mentions": [
+    "Klaus Fuchs"
+   ]
+  },
+  {
+   "title": "The National Science Foundation",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 25,
+   "topics": [
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Presents the complete text of the act establishing the foundation, including its board, divisions, fellowships, patents and security provisions.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News in Brief",
+   "authors": [],
+   "department": "News in Brief",
+   "category": "News & Notes",
+   "leaf": 30,
+   "topics": [
+    "Security & Loyalty",
+    "Arms Race & Weapons",
+    "International Control"
+   ],
+   "summary": "Short items include Joliot-Curie's dismissal by France, Britain's atomic budget, international control proposals, AEC pay, Truman on using the bomb and doubts about early atomic power.",
+   "people": [
+    "Frederic Joliot-Curie"
+   ],
+   "mentions": []
+  }
+ ]
+}

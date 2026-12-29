@@ -1,0 +1,294 @@
+{
+ "cover": "Russian science and atomic secrecy",
+ "about": "Einstein on the scientist's moral obligation, Wallace on the 1945 cabinet debate, the opening of a symposium on Soviet science, and pieces on dispersal, military training and domestic control.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Michael Amrine",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Martyl",
+   "role": "Art Consultant"
+  }
+ ],
+ "articles": [
+  {
+   "title": "On the Moral Obligation of the Scientist",
+   "authors": [
+    "Albert Einstein"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "Ethics & Religion",
+    "Science & Research Policy"
+   ],
+   "summary": "Argues that scientists face a tragic predicament, their independent inquiry having produced tools now used to destroy intellectual freedom, and urges conscious moral reflection.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Maginot Line of Secrecy",
+   "authors": [
+    "Henry A. Wallace"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "Secrecy & Information",
+    "U.S. Politics & Legislation",
+    "International Control"
+   ],
+   "summary": "Recalls the September 1945 cabinet meeting on sharing atomic information, disputing accounts that he proposed giving the bomb to Russia.",
+   "people": [
+    "Henry A. Wallace"
+   ],
+   "mentions": [
+    "James V. Forrestal",
+    "Harry S. Truman",
+    "Henry L. Stimson"
+   ]
+  },
+  {
+   "title": "A Note on Mr. Wallace's Article",
+   "authors": [],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Secrecy & Information",
+    "U.S. Politics & Legislation",
+    "International Control"
+   ],
+   "summary": "Traces how peacetime atomic secrecy began, quoting Stimson's 1945 memorandum urging an approach to the Soviet Union on the bomb.",
+   "people": [
+    "Henry L. Stimson"
+   ],
+   "mentions": [
+    "Henry A. Wallace",
+    "Harry S. Truman",
+    "Leslie R. Groves"
+   ]
+  },
+  {
+   "title": "From Hearings Before the Committee on Un-American Activities, January 26, 1950",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 6,
+   "topics": [
+    "Secrecy & Information",
+    "Security & Loyalty",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Wallace testifies that he never proposed sharing the atomic bomb with Russia at the 1945 cabinet meeting.",
+   "people": [
+    "Henry A. Wallace"
+   ],
+   "mentions": [
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Lysenko's \"Michurinist\" Genetics",
+   "authors": [
+    "Theodosius Dobzhansky"
+   ],
+   "department": "A Symposium: The State of Russian Science Today",
+   "category": "Articles",
+   "leaf": 7,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "Analyzes Lysenko's theories, their nineteenth-century roots, the 1948 suppression of genetics in Russia and the motives of its advocates.",
+   "people": [
+    "Trofim D. Lysenko"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "Soviet Mathematics",
+   "authors": [
+    "J. R. Kline"
+   ],
+   "department": "A Symposium: The State of Russian Science Today",
+   "category": "Articles",
+   "leaf": 11,
+   "topics": [
+    "Soviet Union",
+    "Science & Research Policy"
+   ],
+   "summary": "Surveys Soviet mathematicians' publishing, international contacts, travel restrictions, political pressure and research planning.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "USSR Exchange of Scientific Information",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 15,
+   "topics": [
+    "Soviet Union",
+    "Secrecy & Information",
+    "Science & Research Policy"
+   ],
+   "summary": "Shows that Soviet restrictions on sending scientific journals abroad grew steadily and preceded American limits on technical publications.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Need for Synchronized Dispersal",
+   "authors": [
+    "Albert Mayer"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Argues that dispersal of industry and population, coordinated with highway, housing and defense programs, is the only real remedy for urban vulnerability.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "A Letter from Hiroshima",
+   "authors": [
+    "Yoshimara Mori"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 20,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Education & Public Opinion"
+   ],
+   "summary": "An orphanage director describes children who lost parents to the bomb and the American moral adoption program that now supports them.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Manpower: Universal Military Training",
+   "authors": [
+    "Leonard I. Katzin"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 21,
+   "topics": [
+    "Military & Strategy",
+    "U.S. Politics & Legislation",
+    "Science & Research Policy"
+   ],
+   "summary": "Weighs the proposed universal military training program, its length, cost and deferments, and its effects on the supply of trained minds.",
+   "people": [],
+   "mentions": [
+    "Lewis B. Hershey"
+   ]
+  },
+  {
+   "title": "Domestic Control of Atomic Energy: Part II",
+   "authors": [
+    "Robert A. Dahl",
+    "Ralph S. Brown Jr."
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 23,
+   "topics": [
+    "Atomic Energy Commission",
+    "U.S. Politics & Legislation",
+    "Science & Research Policy"
+   ],
+   "summary": "Continues the research digest with problems of AEC organization, decentralization, operations, company towns, and invention and technology.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News and Notes",
+   "authors": [],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 27,
+   "topics": [
+    "Atomic Energy Commission",
+    "Arms Race & Weapons",
+    "Europe & Other Nations"
+   ],
+   "summary": "Reports on uranium processing, weapons expansion, atomic aircraft, the bomb in Korea, the French atomic commission, lie detectors and cancer treatment.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Civil Defense News",
+   "authors": [
+    "Murray S. Levine"
+   ],
+   "department": "Civil Defense News",
+   "category": "News & Notes",
+   "leaf": 29,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Reports on dispersal in defense mobilization, California's preparations, identification tags, protective clothing warnings and volunteer needs.",
+   "people": [],
+   "mentions": [
+    "Charles E. Wilson",
+    "Millard Caldwell"
+   ]
+  },
+  {
+   "title": "Quotes Without Comment",
+   "authors": [],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 31,
+   "topics": [
+    "Education & Public Opinion",
+    "The Bomb & Its Effects",
+    "Security & Loyalty"
+   ],
+   "summary": "A column of quotations on atomic trust, bomb tests, free expression, visas and the illusion of winning a war.",
+   "people": [],
+   "mentions": [
+    "Brien McMahon",
+    "Robert H. Jackson",
+    "Norman Cousins",
+    "Sydney J. Harris"
+   ]
+  },
+  {
+   "title": "Letters to the Editor",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 32,
+   "topics": [
+    "Atomic Energy Commission",
+    "International Control",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Correspondents include T. Keith Glennan on credit for isotope discoveries, a correction on Harwell heating costs, and comment on tactical weapons and diplomacy.",
+   "people": [],
+   "mentions": [
+    "T. Keith Glennan",
+    "A. K. Longair",
+    "Joseph Stalin"
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch the 1940s Bulletin of the Atomic Scientists from archive.org's microfilm scans.
+"""Fetch the 1945-1952 Bulletin of the Atomic Scientists from archive.org's microfilm scans.
 
 Writes raw/ (not committed), data/items.json, docs/img/covers/ and docs/img/thumbs/.
 Standard library only. Run:  python3 build/harvest.py
@@ -9,6 +9,7 @@ import json
 import pathlib
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -59,16 +60,25 @@ def item(doc):
             "cover_h": jpeg_height((ROOT / "docs/img/covers" / f"{ident}.jpg").read_bytes())}
 
 
+def attempt(doc):
+    try:
+        return item(doc)
+    except urllib.error.HTTPError as e:  # an item with a file missing is reported, not guessed at
+        print(f"skipped {doc['identifier']}: {e.code} {e.url}")
+        return None
+
+
 def main():
     RAW.mkdir(exist_ok=True)
     for folder in ("covers", "thumbs"):
         (ROOT / "docs/img" / folder).mkdir(parents=True, exist_ok=True)
-    query = urllib.parse.urlencode([("q", "collection:pub_bulletin-of-the-atomic-scientists AND date:[1940-01-01 TO 1949-12-31]"),
+    query = urllib.parse.urlencode([("q", "collection:pub_bulletin-of-the-atomic-scientists AND date:[1940-01-01 TO 1952-12-31] AND -access-restricted-item:true"),
                                     ("fl[]", "identifier"), ("fl[]", "date"), ("sort[]", "date asc"), ("rows", "200"),
                                     ("output", "json")])
     docs = json.loads(get(f"https://archive.org/advancedsearch.php?{query}"))["response"]["docs"]
     with cf.ThreadPoolExecutor(4) as pool:
-        items = list(pool.map(item, docs))
+        items = list(pool.map(attempt, docs))
+    items = [i for i in items if i]
     items.sort(key=lambda i: (i["date"], i["id"]))
     (ROOT / "data/items.json").write_text(json.dumps(items, indent=1) + "\n")
     print(f"{len(items)} items, {sum(i['pages'] for i in items)} pages")

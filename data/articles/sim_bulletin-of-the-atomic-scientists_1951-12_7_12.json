@@ -1,0 +1,204 @@
+{
+ "cover": "Scientists and national loyalty",
+ "about": "Examines the roots of national loyalty, the federal loyalty program and university responsibilities, and presents a symposium on the scientist's duty in society.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Michael Amrine",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Scientists and Loyalty",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Security & Loyalty",
+    "Scientists' Movement"
+   ],
+   "summary": "Notes how spy cases fed suspicion of scientists and why many avoid the subject of loyalty, and hopes to open a discussion.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Where Credit Is Due",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 2,
+   "topics": [
+    "Science & Research Policy",
+    "Europe & Other Nations"
+   ],
+   "summary": "Observes that scientists tend to cite their own countrymen's work and urges fair credit for foreign achievements.",
+   "people": [],
+   "mentions": [
+    "Frédéric Joliot-Curie"
+   ]
+  },
+  {
+   "title": "The Basis of National Loyalty",
+   "authors": [
+    "Morton Grodzins"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "Security & Loyalty"
+   ],
+   "summary": "A political scientist analyzes the personal and group satisfactions that produce loyalty or disloyalty, and how this bears on scientists.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Loyalty Program of the United States Government",
+   "authors": [
+    "Leonard D. White"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Security & Loyalty",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Traces the history of federal loyalty rules and explains the boards, procedures, standard of judgment and results under the current program.",
+   "people": [],
+   "mentions": [
+    "Seth W. Richardson"
+   ]
+  },
+  {
+   "title": "The Responsibility of a University Professor",
+   "authors": [
+    "Samuel K. Allison"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Security & Loyalty",
+    "Education & Public Opinion",
+    "Science & Research Policy"
+   ],
+   "summary": "Weighs a professor's duties in a long emergency, including defense work, teaching, communism on campus and barriers to communication with the Soviets.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Scientists Are Quite Ordinary Folk",
+   "authors": [
+    "A. V. Hill"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "Science & Research Policy",
+    "Ethics & Religion"
+   ],
+   "summary": "Rejects claims to special public wisdom for scientists and discusses large organizations, secrecy, research freedom and personal virtues.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Science Is Essentially Social",
+   "authors": [
+    "Philip Morrison"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 20,
+   "topics": [
+    "Science & Research Policy",
+    "Ethics & Religion"
+   ],
+   "summary": "Describes science as a collective, growing enterprise whose practitioners cannot separate it from society or grow complacent.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Working for a Society Where Science Can Thrive",
+   "authors": [
+    "N. F. Mott"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 22,
+   "topics": [
+    "Science & Research Policy",
+    "Security & Loyalty"
+   ],
+   "summary": "Defends pure research, argues that loyalty checks harm it, and considers applied work and political beliefs among scientists.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Scientists Have a Duty to Society",
+   "authors": [
+    "Murray S. Levine"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 23,
+   "topics": [
+    "Scientists' Movement",
+    "Ethics & Religion"
+   ],
+   "summary": "Argues that scientists familiar with the new weapons carry larger responsibilities than other citizens.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Lord Boyd Orr on the Responsibilities of Scientists",
+   "authors": [
+    "John Boyd Orr"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 26,
+   "topics": [
+    "Science & Research Policy",
+    "Ethics & Religion"
+   ],
+   "summary": "Remarks from a British television program on the present duties of the scientist.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News and Notes",
+   "authors": [
+    "Peter Axel"
+   ],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 27,
+   "topics": [
+    "International Control",
+    "Peaceful Uses & Power",
+    "Science & Research Policy"
+   ],
+   "summary": "Items on rival disarmament proposals at the United Nations, research reactors, Nevada bomb tests and the National Science Foundation budget.",
+   "people": [],
+   "mentions": [
+    "Gunnar Randers",
+    "Alvin C. Graves"
+   ]
+  }
+ ]
+}

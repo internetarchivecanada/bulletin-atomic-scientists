@@ -1,0 +1,172 @@
+{
+ "cover": "Atomic spy trials and Korea",
+ "about": "Looks back at the atomic espionage trials, weighs the consequences of Korea and student draft deferment, and reviews a Nagasaki survivor's book.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Leonor Murphy",
+   "role": "Assistant to the Editor"
+  },
+  {
+   "name": "Eunice Gram",
+   "role": "Assistant to the Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Postponement, Not Exemption",
+   "authors": [
+    "Walter J. Murphy"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy",
+    "Education & Public Opinion"
+   ],
+   "summary": "A guest editorial defends student draft deferment against press criticism, stressing that it delays service rather than excusing it.",
+   "people": [],
+   "mentions": [
+    "James R. Killian, Jr.",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Manpower and Deferment",
+   "authors": [
+    "Peter Axel"
+   ],
+   "department": "",
+   "category": "News & Notes",
+   "leaf": 2,
+   "topics": [
+    "Military & Strategy",
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Summarizes the controversy over college deferment, the regulations and the universal military training bill.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Consequences of Korea",
+   "authors": [
+    "Rexford G. Tugwell"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Military & Strategy",
+    "Soviet Union",
+    "World Government"
+   ],
+   "summary": "Traces how Korea exposed Western weakness, reshaped the containment debate and European doubts, and affected the hopes of the world government movement.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Atomic Spy Trials: Heretical Afterthoughts",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Security & Loyalty",
+    "Secrecy & Information"
+   ],
+   "summary": "Questions how much espionage mattered, whether secrecy was too great or too little, and whether the sentences imposed were legally justified.",
+   "people": [
+    "Julius Rosenberg",
+    "Ethel Rosenberg"
+   ],
+   "mentions": [
+    "Klaus Fuchs"
+   ]
+  },
+  {
+   "title": "Soviet Atomic Espionage",
+   "authors": [
+    "T. H. Davies"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 14,
+   "topics": [
+    "Security & Loyalty",
+    "Soviet Union",
+    "Secrecy & Information"
+   ],
+   "summary": "Sets out the known facts about Fuchs, May, Pontecorvo and the Greenglass group, with testimony from the trial.",
+   "people": [
+    "Klaus Fuchs",
+    "David Greenglass"
+   ],
+   "mentions": [
+    "Alan Nunn May",
+    "Bruno Pontecorvo",
+    "Julius Rosenberg",
+    "Harry Gold",
+    "Gordon Dean"
+   ]
+  },
+  {
+   "title": "We of Nagasaki",
+   "authors": [
+    "Michael Amrine"
+   ],
+   "department": "",
+   "category": "Book Reviews",
+   "leaf": 20,
+   "topics": [
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Reviews Takashi Nagai's book on what the bombing did to survivors' minds, followed by portions of two chapters.",
+   "people": [
+    "Takashi Nagai"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "News and Notes",
+   "authors": [
+    "Peter Axel"
+   ],
+   "department": "News and Notes",
+   "category": "News & Notes",
+   "leaf": 24,
+   "topics": [
+    "Arms Race & Weapons",
+    "Atomic Energy Commission",
+    "Security & Loyalty"
+   ],
+   "summary": "Items on fission products and radiological warfare, private isotope work, the California loyalty oath ruling, AEC expansion, summer meetings and spy sentences.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Civil Defense News",
+   "authors": [],
+   "department": "Civil Defense News",
+   "category": "News & Notes",
+   "leaf": 29,
+   "topics": [
+    "Civil Defense & Dispersal",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Reports the House cut to civil defense funds, excerpts the committee's reasons and gives the administrator's reply.",
+   "people": [],
+   "mentions": [
+    "Millard F. Caldwell",
+    "Frank J. Lausche"
+   ]
+  }
+ ]
+}

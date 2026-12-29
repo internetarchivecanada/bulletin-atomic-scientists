@@ -1,0 +1,235 @@
+{
+ "cover": "Mobilizing scientists; Far East policy",
+ "about": "Presents government reports on organizing scientific manpower, a debate on American Far Eastern policy and Chinese land reform, UN arguments, Grenville Clark's peace plan and civil defense.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "The Mobilization of Scientists",
+   "authors": [
+    "Eugene Rabinowitch"
+   ],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Science & Research Policy",
+    "Scientists' Movement",
+    "Military & Strategy"
+   ],
+   "summary": "As war pressures accelerate mobilization, urges scientists to accept it while redoubling efforts for reason and vision in American policy.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Barton Report",
+   "authors": [
+    "Henry A. Barton"
+   ],
+   "department": "The Organization of Scientific Manpower",
+   "category": "Documents & Statements",
+   "leaf": 2,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "The American Institute of Physics director proposes a National Board and pool to allocate scarce scientific manpower.",
+   "people": [],
+   "mentions": [
+    "Robert L. Clark"
+   ]
+  },
+  {
+   "title": "The Trytten Report",
+   "authors": [
+    "M. H. Trytten"
+   ],
+   "department": "The Organization of Scientific Manpower",
+   "category": "Documents & Statements",
+   "leaf": 23,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy",
+    "Education & Public Opinion"
+   ],
+   "summary": "Selective Service advisory committees recommend deferring and training students in scientific, professional and specialized fields, rejecting blanket exemptions.",
+   "people": [],
+   "mentions": [
+    "Lewis B. Hershey"
+   ]
+  },
+  {
+   "title": "The Hafstad Report",
+   "authors": [],
+   "department": "The Organization of Scientific Manpower",
+   "category": "Documents & Statements",
+   "leaf": 26,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy"
+   ],
+   "summary": "A federal research committee recommends deferment rules and national service for scientific personnel to secure their best use in defense.",
+   "people": [],
+   "mentions": [
+    "Lawrence R. Hafstad",
+    "W. Stuart Symington"
+   ]
+  },
+  {
+   "title": "Foreign Policy Today",
+   "authors": [
+    "Erich Kahler"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 3,
+   "topics": [
+    "Military & Strategy",
+    "Europe & Other Nations",
+    "Ethics & Religion"
+   ],
+   "summary": "Argues policy must recognize an interdependent world, war's obsolescence and the end of colonialism, criticizing America's stance in Asia.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Promises and Facts in Korea and China",
+   "authors": [
+    "Clyde Mitchell"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 4,
+   "topics": [
+    "Europe & Other Nations",
+    "Soviet Union"
+   ],
+   "summary": "Disputes Kahler's Far Eastern views, calling North Korean land reform a fake and describing American land distribution in South Korea.",
+   "people": [],
+   "mentions": [
+    "Erich Kahler"
+   ]
+  },
+  {
+   "title": "The U.S., the U.N., and Far Eastern Agriculture",
+   "authors": [
+    "Henry A. Wallace"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Europe & Other Nations",
+    "United Nations",
+    "Raw Materials & Industry"
+   ],
+   "summary": "The former Agriculture Secretary outlines needed Chinese agrarian reform and how America and the United Nations could help Asia develop.",
+   "people": [],
+   "mentions": [
+    "Mao Tse-tung"
+   ]
+  },
+  {
+   "title": "Fact and Theory about China's Land",
+   "authors": [
+    "J. Lossing Buck"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Europe & Other Nations",
+    "Raw Materials & Industry"
+   ],
+   "summary": "An FAO land specialist examines China's cultivable land, farm tenancy, credit, water control and prospects for raising output.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "United Nations Atomic Energy News",
+   "authors": [
+    "Francis W. Carpenter"
+   ],
+   "department": "United Nations Atomic Energy News",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "United Nations",
+    "International Control",
+    "Soviet Union"
+   ],
+   "summary": "Quotes Vishinsky and other delegates on atomic control and reports General Assembly resolutions on peace and condemning war propaganda.",
+   "people": [],
+   "mentions": [
+    "Andrei Y. Vishinsky",
+    "Ernest Bevin"
+   ]
+  },
+  {
+   "title": "Grenville Clark's \"A Plan for Peace\"",
+   "authors": [
+    "Edward A. Shils"
+   ],
+   "department": "Books",
+   "category": "Book Reviews",
+   "leaf": 18,
+   "topics": [
+    "World Government",
+    "Military & Strategy",
+    "Soviet Union"
+   ],
+   "summary": "Paraphrases Clark's forecast of a third world war and his case for universal disarmament under a limited world federation.",
+   "people": [
+    "Grenville Clark"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "News in Brief",
+   "authors": [
+    "Peter Axel"
+   ],
+   "department": "News in Brief",
+   "category": "News & Notes",
+   "leaf": 27,
+   "topics": [
+    "Science & Research Policy",
+    "Security & Loyalty",
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Items cover the Science Foundation board, an international police force, Pontecorvo, a North Carolina reactor, the Nobel Prize and Truman on Korea.",
+   "people": [],
+   "mentions": [
+    "Bruno Pontecorvo",
+    "Cecil F. Powell",
+    "Harry S. Truman"
+   ]
+  },
+  {
+   "title": "Civil Defense News",
+   "authors": [
+    "Clyde A. Hutchison Jr."
+   ],
+   "department": "Civil Defense News",
+   "category": "News & Notes",
+   "leaf": 29,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Reports a new federal agency, the survival manual, municipal criticism of the national plan and preparations in New York, Britain and Europe.",
+   "people": [],
+   "mentions": [
+    "Clement Attlee",
+    "Winston Churchill"
+   ]
+  }
+ ]
+}

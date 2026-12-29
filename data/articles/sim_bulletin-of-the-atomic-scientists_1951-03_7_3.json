@@ -1,0 +1,159 @@
+{
+ "cover": "Atomic science, power economics and Europe",
+ "about": "Covers atomic energy's effect on the sciences, the economics of atomic power, the debate over Europe's defense and American policy, and proposals for mobilizing scientific manpower.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Impact of the Developments in Atomic Energy on the Sciences",
+   "authors": [
+    "Eugene P. Wigner"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 1,
+   "topics": [
+    "Science & Research Policy",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Reviews the new research tools, advances in nuclear physics, stimulus to other fields and changes in scientists' outlook that came from the uranium project.",
+   "people": [],
+   "mentions": [
+    "Arthur H. Compton"
+   ]
+  },
+  {
+   "title": "Economic Aspects of Atomic Power",
+   "authors": [
+    "Joseph E. Loftus"
+   ],
+   "department": "",
+   "category": "Book Reviews",
+   "leaf": 5,
+   "topics": [
+    "Peaceful Uses & Power",
+    "Raw Materials & Industry"
+   ],
+   "summary": "Analyzes the Cowles Commission study by Schurr and Marschak, examining its treatment of costs and its methods for tracing economic effects.",
+   "people": [],
+   "mentions": [
+    "Sam H. Schurr",
+    "Jacob Marschak"
+   ]
+  },
+  {
+   "title": "Atomic Superiority—A Wasting Asset",
+   "authors": [
+    "Clifton M. Utley"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 10,
+   "topics": [
+    "Military & Strategy",
+    "Arms Race & Weapons",
+    "Europe & Other Nations"
+   ],
+   "summary": "Disputes Senator Taft's case that the bomb makes a European ground defense unnecessary, arguing that its deterrent value will fade.",
+   "people": [
+    "Robert A. Taft"
+   ],
+   "mentions": []
+  },
+  {
+   "title": "The Bolshevik Elite: An Analysis of a Legend",
+   "authors": [
+    "Edward Shils"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 12,
+   "topics": [
+    "Soviet Union"
+   ],
+   "summary": "Uses Nathan Leites's research to question popular beliefs about the Bolshevik leadership and to describe its attitude toward compromise and other groups.",
+   "people": [],
+   "mentions": [
+    "Nathan Leites"
+   ]
+  },
+  {
+   "title": "American Policy: Europe and Asia",
+   "authors": [
+    "Raymond Aron"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 16,
+   "topics": [
+    "Europe & Other Nations",
+    "Soviet Union",
+    "United Nations"
+   ],
+   "summary": "A French thinker weighs allied setbacks in Korea, American unpreparedness, the domestic foreign policy quarrel and differences between Europe and the United States.",
+   "people": [],
+   "mentions": [
+    "Dean Acheson",
+    "Douglas MacArthur",
+    "Dwight D. Eisenhower"
+   ]
+  },
+  {
+   "title": "The Thomas Report on Scientific Manpower",
+   "authors": [],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 24,
+   "topics": [
+    "Science & Research Policy",
+    "Military & Strategy",
+    "Education & Public Opinion"
+   ],
+   "summary": "Recommendations to the National Security Resources Board on keeping students flowing into science and assigning trained scientists where they are most useful.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "Civil Defense News",
+   "authors": [
+    "Clyde A. Hutchison, Jr."
+   ],
+   "department": "Civil Defense News",
+   "category": "News & Notes",
+   "leaf": 29,
+   "topics": [
+    "Civil Defense & Dispersal"
+   ],
+   "summary": "Surveys state progress in civil defense organization and lists appropriations made or requested.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News in Brief",
+   "authors": [],
+   "department": "News in Brief",
+   "category": "News & Notes",
+   "leaf": 30,
+   "topics": [
+    "Atomic Energy Commission",
+    "The Bomb & Its Effects",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Items on the Nevada weapon tests, industrial proposals for power reactors, a security stunt by a commentator, AEC appointments and atomic cooperation with Britain.",
+   "people": [],
+   "mentions": [
+    "Paul Harvey",
+    "Walter J. Williams",
+    "Clement Attlee"
+   ]
+  }
+ ]
+}

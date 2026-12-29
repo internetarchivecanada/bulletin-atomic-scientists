@@ -1,0 +1,155 @@
+{
+ "cover": "H-bomb facts and European neutrality",
+ "about": "Examines loyalty checks in the science foundation bill, explains the hydrogen bomb and its moral implications, weighs neutralizing Western Europe, and considers basic physics and UNESCO's science work.",
+ "masthead": [
+  {
+   "name": "Eugene Rabinowitch",
+   "role": "Editor"
+  },
+  {
+   "name": "Mrs. Alan Simpson",
+   "role": "Assistant Editor"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Loyalty Tests for Science Students?",
+   "authors": [],
+   "department": "",
+   "category": "Editorials",
+   "leaf": 1,
+   "topics": [
+    "Security & Loyalty",
+    "Science & Research Policy",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Objects to House amendments requiring FBI certification for National Science Foundation fellows, quoting FAS president Hugh Wolfe and the bill's provisions.",
+   "people": [],
+   "mentions": [
+    "Hugh C. Wolfe",
+    "Howard W. Smith",
+    "Daniel J. Flood"
+   ]
+  },
+  {
+   "title": "The Hydrogen Bomb",
+   "authors": [
+    "Hans A. Bethe"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 2,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Arms Race & Weapons",
+    "Ethics & Religion"
+   ],
+   "summary": "Explains thermonuclear reactions, blast and radiation effects, the moral objections and doubtful military value of the bomb, and suggests steps toward control.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Physics of the H-Bomb",
+   "authors": [
+    "Louis Ridenour"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 8,
+   "topics": [
+    "The Bomb & Its Effects"
+   ],
+   "summary": "Reprinted from Scientific American, sets out the nuclear reaction physics that bear on whether a thermonuclear bomb can be made.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Facts About the Hydrogen Bomb",
+   "authors": [
+    "Hans A. Bethe",
+    "Harrison Brown",
+    "Frederick Seitz",
+    "Leo Szilard"
+   ],
+   "department": "",
+   "category": "Documents & Statements",
+   "leaf": 9,
+   "topics": [
+    "The Bomb & Its Effects",
+    "Arms Race & Weapons",
+    "International Control"
+   ],
+   "summary": "A radio discussion among four scientists on the bomb's power, radioactive dangers to all life, and prospects for bargaining with Russia.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "The Atomic Bomb and Europe",
+   "authors": [
+    "Raymond Aron"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 13,
+   "topics": [
+    "Europe & Other Nations",
+    "Military & Strategy",
+    "Soviet Union"
+   ],
+   "summary": "Rejects Szilard's proposed neutralization of Western Europe as impractical and discusses French reaction and Europe's strategic choices.",
+   "people": [],
+   "mentions": [
+    "Leo Szilard",
+    "Joseph Stalin"
+   ]
+  },
+  {
+   "title": "Can Physics Serve Two Masters?",
+   "authors": [
+    "F. Wheeler Loomis"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 18,
+   "topics": [
+    "Science & Research Policy",
+    "Peaceful Uses & Power"
+   ],
+   "summary": "Weighs physics as aesthetic pursuit against its practical uses and argues that basic research needs secure support in universities and laboratories.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "International Cooperation in Science: The Work of UNESCO",
+   "authors": [
+    "Frank J. Malina"
+   ],
+   "department": "",
+   "category": "Articles",
+   "leaf": 24,
+   "topics": [
+    "Science & Research Policy",
+    "United Nations",
+    "Education & Public Opinion"
+   ],
+   "summary": "Answers questions on UNESCO's grants to scientific unions, research centers, information services, field science offices and popularization.",
+   "people": [],
+   "mentions": []
+  },
+  {
+   "title": "News in Brief",
+   "authors": [],
+   "department": "News in Brief",
+   "category": "News & Notes",
+   "leaf": 31,
+   "topics": [
+    "Atomic Energy Commission",
+    "International Control",
+    "U.S. Politics & Legislation"
+   ],
+   "summary": "Short items cover declassification talks, disarmament proposals from Tydings, McMahon and Churchill, AEC personnel changes, a proposed military commissioner and the budget request.",
+   "people": [],
+   "mentions": []
+  }
+ ]
+}
