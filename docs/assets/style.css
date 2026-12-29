@@ -43,7 +43,7 @@ h2{font-size:1.4rem;margin:2.2rem 0 .7rem;border-top:3px solid var(--ink);paddin
 .brand .name{font:400 1.3rem/1.1 var(--roman);text-transform:uppercase;letter-spacing:.14em}
 .brand .ex{font:700 .7rem/1 var(--roman);text-transform:uppercase;letter-spacing:.32em}
 .top nav{position:relative;display:flex;flex-wrap:wrap;gap:0 .3rem;flex:1}
-.top nav a{position:relative;font:700 .74rem/1.2 var(--roman);text-transform:uppercase;letter-spacing:.16em;padding:.55rem .5rem .5rem}
+.top nav a{position:relative;background:#fff;font:700 .74rem/1.2 var(--roman);text-transform:uppercase;letter-spacing:.16em;padding:.55rem .5rem .5rem}
 .top nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .top nav a[aria-current]{background:#141414;color:#fff}
 .topfind{display:flex;gap:.3rem}
