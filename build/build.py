@@ -122,14 +122,14 @@ def built_at():
 
 STAMP = built_at()
 NAV = [("issues.html", "Issues"), ("topics.html", "Topics"), ("categories.html", "Categories"),
-       ("writers.html", "Writers"), ("people.html", "People covered"), ("about.html", "About")]
+       ("writers.html", "Writers"), ("people.html", "People covered"), ("later.html", "1960s–1990s"), ("about.html", "About")]
 written = []
 
 
 PLATE = '<span class="band">Bulletin of the</span> <span class="times">Atomic Scientists</span> <span class="ex">Explorer</span>'
 
 
-def page(path, title, body, *, here="", desc=DESC, search_box=True, script="", brand=True):
+def page(path, title, body, *, here="", desc=DESC, search_box=True, script="", brand=True, post_to=""):
     rel = "../" * path.count("/")
     current = ' aria-current="page"'
     nav = "".join(f'<a href="{rel}{h}"{current if h == here else ""}>{t}</a>' for h, t in NAV)
@@ -145,7 +145,7 @@ def page(path, title, body, *, here="", desc=DESC, search_box=True, script="", b
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src https://archive.org; form-action 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src https://archive.org; form-action 'self'{post_to}; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{E(full)}</title>
 <meta name="description" content="{E(desc)}">
@@ -482,7 +482,7 @@ def build_site(items, issues, articles, staff):
 <h2>When the numbers were taken</h2>
 <p>From the collection as it was on the date in the footer.</p>
 <h2>What is left out</h2>
-<p>The 1950s and later are not covered yet. Advertisements are not in the article index. The microfilm is black and white, so the magazine’s colors are not shown.</p>
+<p>The 1950s and later are not indexed here; for 1960 to 1999 there are <a href="later.html">links to Google Books</a>. Advertisements are not in the article index. The microfilm is black and white, so the magazine’s colors are not shown.</p>
 <h2>How it was built</h2>
 <p>A program written in Python builds plain HTML, CSS and JavaScript pages from the items’ records and the text read from the scans by optical character recognition (OCR), which the Internet Archive ran when the pages were scanned. The page search records which words are on which page; it does not copy the text. Article titles, bylines, categories, topics and the short summaries were compiled by Claude, an AI model, reading that text. They can contain mistakes. The scanned page is the authority, and we welcome corrections.</p>
 <p>This site was made by Claude, an AI model made by Anthropic, working in Claude Code at the direction of Mark Graham (Internet Archive). Mark Graham decided what it should be and what it should cover; Claude did the research and wrote the code.</p>
@@ -494,6 +494,28 @@ def build_site(items, issues, articles, staff):
 <p>{E(A11Y_FILE.read_text().strip()) if A11Y_FILE.exists() else "Tested with automated tools; not yet tested with people who use assistive technology."} If something does not work for you, please email info@archive.org.</p>
 <h2>Web archives</h2>
 <p>Web archives are welcome to capture this site. If your crawler has trouble capturing it, contact info@archive.org.</p>"""
+    decades = "".join(
+        f'<li><a href="https://books.google.com/books?id=sgsAAAAAMBAJ&amp;source=gbs_all_issues_r&amp;cad=1&amp;atm_aiy={d}'
+        f'#all_issues_anchor">Issues of the {d}s on Google Books</a></li>' for d in (1960, 1970, 1980, 1990))
+    ranges = "".join(
+        f'<option value="bkt:m,cdr:1,cd_min:1/1/{a},cd_max:12/31/{b}">{t}</option>'
+        for t, a, b in [("1960 to 1999", 1960, 1999)] + [(f"{d}s", d, d + 9) for d in (1960, 1970, 1980, 1990)])
+    later = f"""<h1>1960s to 1990s</h1>
+<p class="lede">These decades are not part of this explorer’s index. You can search and read them on Google Books.</p>
+<form class="find" action="https://www.google.com/search" method="get" role="search" aria-label="Google Books, 1960 to 1999">
+<input type="hidden" name="tbm" value="bks">
+<input type="hidden" name="as_epq" value="Bulletin of the Atomic Scientists">
+<label for="gq">Search these years on Google Books</label>
+<div><input id="gq" name="q" type="search" required autocomplete="off"><button>Search Google Books</button></div>
+<fieldset><legend>Narrow the dates</legend><label>Years <select name="tbs">{ranges}</select></label></fieldset>
+</form>
+<p>Results come from Google, not from this site. They can include other magazines that mention the Bulletin, so check the title of each result.</p>
+<h2>Browse issue by issue</h2>
+<ul>{decades}</ul>
+<p>The 1940s can be searched and browsed here: <a href="issues.html">see the issues</a>.</p>"""
+    page("later.html", "1960s to 1990s", later, here="later.html", post_to=" https://www.google.com",
+         desc="Where to search and read the Bulletin of the Atomic Scientists of the 1960s to 1990s.")
+
     page("about.html", "About", body, here="about.html")
 
     page("404.html", "Page not found", "<h1>Page not found</h1><p>Try the <a href='index.html'>front page</a>.</p>",
