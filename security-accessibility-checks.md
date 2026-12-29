@@ -1,13 +1,13 @@
 # Security and accessibility checks
 
-**Status: passing.** All three checks passed on 2026-12-28 at commit `f0ff0617a5`. Nothing is open. Advisory items below are optional.
+**Status: passing.** All three checks passed on 2026-12-28 at commit `6dc1450b7f`. Nothing is open. Advisory items below are optional.
 
 | | |
 |---|---|
 | Explorer | https://github.com/internetarchivecanada/bulletin-atomic-scientists |
-| Commit | `f0ff0617a5` on `explorer-checks` |
+| Commit | `6dc1450b7f` on `explorer-checks` |
 | Date | 2026-12-28 |
-| Pages checked | `docs/index.html`, `docs/search.html`, `docs/search.html?q=bomb`, `docs/issues.html`, `docs/issues/1947-06-v3n6.html`, `docs/topics.html`, `docs/topics/soviet-union.html`, `docs/categories.html`, `docs/categories/editorials.html`, `docs/writers.html`, `docs/writers/eugene-rabinowitch.html`, `docs/people.html`, `docs/about.html` |
+| Pages checked | `docs/index.html`, `docs/search.html`, `docs/search.html?q=bomb`, `docs/later.html`, `docs/issues.html`, `docs/issues/1947-06-v3n6.html`, `docs/topics.html`, `docs/topics/soviet-union.html`, `docs/categories.html`, `docs/categories/editorials.html`, `docs/writers.html`, `docs/writers/eugene-rabinowitch.html`, `docs/people.html`, `docs/about.html` |
 | Served from | repository root, served locally |
 | Standard | WCAG 2.2 Level AA |
 | Security references | OWASP Top 10:2025 and ASVS 5.0.0 |
@@ -25,7 +25,7 @@
 
 ## Standards met
 
-Checked December 28, 2026 at commit `f0ff0617a5`, on the pages listed above:
+Checked December 28, 2026 at commit `6dc1450b7f`, on the pages listed above:
 
 - **WCAG 2.2 Level AA**: every Level A and AA success criterion, by automated tests and a manual review of each criterion (checklists under each check below).
 - **WCAG 2.1 Level AA** and **WCAG 2.0 Level AA**, which WCAG 2.2 includes. 4.1.1 Parsing, dropped from 2.2 but still in 2.0 and 2.1, is covered by the code validity check (no HTML parse errors, no duplicate ids).
@@ -56,7 +56,7 @@ No open items.
 | No mixed content | pass | No http: resources. |
 | Dependencies are pinned and maintained | pass | Python standard library only. |
 | Dependencies have no known vulnerabilities | pass | No dependencies. |
-| Third parties a visitor's browser contacts | pass | Only archive.org, when a scan is opened. |
+| Third parties a visitor's browser contacts | pass | archive.org when a scan is opened; google.com and books.google.com only when the visitor uses the form or links on the 1960s-1990s page. |
 | What Pages publishes | pass | Public repository; docs/ holds the site and its indexes only. |
 | Server input is validated | n/a | Static site: no server, contributions or uploads. |
 | Response headers reflect no CR or LF | n/a | Static site: no server, contributions or uploads. |
@@ -69,6 +69,14 @@ No open items.
 | Limits | n/a | Static site: no server, contributions or uploads. |
 | Model output is untrusted | pass | Claude-compiled records are escaped like other data. |
 | Models are pinned | n/a | No model weights; no model runs in the site or build. |
+
+</details>
+
+<details><summary>Cleared on review (1)</summary>
+
+| Id | Item | Where | Why cleared |
+|---|---|---|---|
+| `S-405f35` | Possible SQL injection vector through string-based query construction. | `build/build.py:503` | Not SQL: an f-string of HTML built from four fixed year numbers. No database and no outside input. |
 
 </details>
 
@@ -143,4 +151,4 @@ Optional. These items never block a pass.
 | `S-ed10ac` | security | Third-party link without integrity hash: internetarchivecanada.github.io/bulletin-atomic-scientists/assets/style.css | `docs/404.html:11` | A08:2025 · ASVS V3 | Pin an exact version and add integrity="sha384-..." crossorigin="anonymous", or vendor the file into the repository. |
 | `S-bb588b` | security | Third-party script without integrity hash: internetarchivecanada.github.io/bulletin-atomic-scientists/assets/app.js | `docs/404.html:12` | A08:2025 · ASVS V3 | Pin an exact version and add integrity="sha384-..." crossorigin="anonymous", or vendor the file into the repository. |
 
-<!-- explorer-checks:state {"passing": true, "date": "2026-12-28", "commit": "f0ff0617a5e110eb1b8e204007f0a801c356d334", "open": [], "titles": {}} -->
+<!-- explorer-checks:state {"passing": true, "date": "2026-12-28", "commit": "6dc1450b7f10ebd4c1e0b20d714479466683db75", "open": [], "titles": {}} -->

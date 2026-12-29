@@ -1,8 +1,8 @@
 # Explorer validation report: Bulletin of the Atomic Scientists Explorer
 
 - Live: https://internetarchivecanada.github.io/bulletin-atomic-scientists/
-- Date: 2026-12-28, commit `f0ff061`. Details: `security-accessibility-checks.md`.
-- Pages checked: 13 views (front page, search with and without a query, issues, one issue, topics, one topic, categories, one category, writers, one writer, people, about).
+- Date: 2026-12-28, commit `6dc1450`. Details: `security-accessibility-checks.md`.
+- Pages checked: 14 views (the 1960s–1990s page, front page, search with and without a query, issues, one issue, topics, one topic, categories, one category, writers, one writer, people, about).
 
 | Category | Must fix |
 |---|---:|
