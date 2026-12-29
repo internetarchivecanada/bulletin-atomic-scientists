@@ -1,11 +1,11 @@
 # Security and accessibility checks
 
-**Status: passing.** All three checks passed on 2026-12-28 at commit `0b151e6cc4`. Nothing is open. Advisory items below are optional.
+**Status: passing.** All three checks passed on 2026-12-28 at commit `27f8a601ce`. Nothing is open. Advisory items below are optional.
 
 | | |
 |---|---|
 | Explorer | https://github.com/internetarchivecanada/bulletin-atomic-scientists |
-| Commit | `0b151e6cc4` on `explorer-checks` |
+| Commit | `27f8a601ce` on `explorer-checks` |
 | Date | 2026-12-28 |
 | Pages checked | `docs/index.html`, `docs/search.html`, `docs/search.html?q=bomb`, `docs/later.html`, `docs/issues.html`, `docs/issues/1947-06-v3n6.html`, `docs/issues/1952-10-v8n7.html`, `docs/topics.html`, `docs/topics/soviet-union.html`, `docs/categories.html`, `docs/categories/editorials.html`, `docs/writers.html`, `docs/writers/eugene-rabinowitch.html`, `docs/people.html`, `docs/about.html` |
 | Served from | repository root, served locally |
@@ -25,7 +25,7 @@
 
 ## Standards met
 
-Checked December 28, 2026 at commit `0b151e6cc4`, on the pages listed above:
+Checked December 28, 2026 at commit `27f8a601ce`, on the pages listed above:
 
 - **WCAG 2.2 Level AA**: every Level A and AA success criterion, by automated tests and a manual review of each criterion (checklists under each check below).
 - **WCAG 2.1 Level AA** and **WCAG 2.0 Level AA**, which WCAG 2.2 includes. 4.1.1 Parsing, dropped from 2.2 but still in 2.0 and 2.1, is covered by the code validity check (no HTML parse errors, no duplicate ids).
@@ -76,7 +76,7 @@ No open items.
 
 | Id | Item | Where | Why cleared |
 |---|---|---|---|
-| `S-b61ceb` | Possible SQL injection vector through string-based query construction. | `build/build.py:504` | Not SQL: an f-string of HTML built from fixed year numbers. No database and no outside input. |
+| `S-b61ceb` | Possible SQL injection vector through string-based query construction. | `build/build.py:508` | Not SQL: an f-string of HTML built from fixed year numbers. No database and no outside input. |
 
 </details>
 
@@ -91,11 +91,11 @@ No open items.
 | 1.1.1 Non-text content | pass | Covers in lists have alt="" beside a text label; the issue page image is described; the clock drawing is aria-hidden; each year chart shows its numbers as text. |
 | 1.3.1 Info and relationships | pass | Real headings, lists, fieldset and labels on the search filters. |
 | 1.3.2 Meaningful sequence | pass | DOM order follows reading order. |
-| 1.4.1 Use of color | pass | Links are underlined or set in navigation; the current page has a border and aria-current. |
-| 1.4.11 Non-text contrast | pass | Inputs have dark borders; focus ring and chart bars contrast with their backgrounds. |
+| 1.4.1 Use of color | pass | Links are underlined or set in navigation; the current page is a black block in the menu band and has aria-current. Section colors repeat what the menu and heading already say. |
+| 1.4.11 Non-text contrast | pass | Inputs have ink borders; the focus ring is black on every cover color (lowest 6:1, on the blue) and white on the dark page; chart bars are ink. The clock dots are decoration. |
 | 1.4.4 Resize text / 1.4.12 Text spacing | pass | At 640x400 (200% zoom) and with WCAG text spacing: nothing clipped, no sideways scroll on 12 pages. |
 | 1.4.10 Reflow | pass | No sideways scroll at 320 px after the nameplate fix. |
-| 1.4.3 Contrast (minimum) | pass | axe-core light and dark contrast rules pass. |
+| 1.4.3 Contrast (minimum) | pass | axe-core light and dark contrast rules pass on all seven cover colors; text on a color is black in both modes. |
 | 2.4.4 Link purpose | pass | Link text names its destination; page numbers carry the issue in their accessible name. |
 | 2.4.6 Headings and labels | pass | Headings and labels describe their content. |
 | 3.1.1 Language of page | pass | lang="en" on every page. |
@@ -151,4 +151,4 @@ Optional. These items never block a pass.
 | `S-ed10ac` | security | Third-party link without integrity hash: internetarchivecanada.github.io/bulletin-atomic-scientists/assets/style.css | `docs/404.html:11` | A08:2025 · ASVS V3 | Pin an exact version and add integrity="sha384-..." crossorigin="anonymous", or vendor the file into the repository. |
 | `S-bb588b` | security | Third-party script without integrity hash: internetarchivecanada.github.io/bulletin-atomic-scientists/assets/app.js | `docs/404.html:12` | A08:2025 · ASVS V3 | Pin an exact version and add integrity="sha384-..." crossorigin="anonymous", or vendor the file into the repository. |
 
-<!-- explorer-checks:state {"passing": true, "date": "2026-12-28", "commit": "0b151e6cc48f53c3f4de6c95d81b73e68b13257e", "open": [], "titles": {}} -->
+<!-- explorer-checks:state {"passing": true, "date": "2026-12-28", "commit": "27f8a601cee5d59db60a54a9894cd9279040a17e", "open": [], "titles": {}} -->
