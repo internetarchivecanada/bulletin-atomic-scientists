@@ -34,7 +34,7 @@ h2{font-size:1.4rem;margin:2.2rem 0 .7rem;border-top:3px solid var(--ink);paddin
 .skip:focus{left:.5rem;top:.5rem;background:#fff;color:#000;padding:.5rem 1rem;z-index:10}
 
 /* ---- the top of every page: the cover color, the name, and the white band */
-.top{background:var(--field);overflow-x:clip}
+.top{background:var(--field)}
 .top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;padding-top:.6rem}
 .top a{color:var(--ink);text-decoration:none}
 .ia{display:flex;background:#141414;border-radius:50%;padding:2px}
@@ -42,15 +42,16 @@ h2{font-size:1.4rem;margin:2.2rem 0 .7rem;border-top:3px solid var(--ink);paddin
 .brand .of{font:italic 1.3rem/1 var(--chancery)}
 .brand .name{font:400 1.3rem/1.1 var(--roman);text-transform:uppercase;letter-spacing:.14em}
 .brand .ex{font:700 .7rem/1 var(--roman);text-transform:uppercase;letter-spacing:.32em}
-.top nav{position:relative;display:flex;flex-wrap:wrap;gap:0 .3rem;flex:1}
-.top nav a{position:relative;background:#fff;font:700 .74rem/1.2 var(--roman);text-transform:uppercase;letter-spacing:.16em;padding:.55rem .5rem .5rem}
+.top nav{display:flex;flex-wrap:wrap;gap:0 .3rem;flex:1}
+.top nav a{font:700 .74rem/1.2 var(--roman);text-transform:uppercase;letter-spacing:.16em;padding:.55rem .5rem .5rem}
 .top nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .top nav a[aria-current]{background:#141414;color:#fff}
 .topfind{display:flex;gap:.3rem}
 .topfind input{width:13rem}
 .inner .topfind{margin-left:auto}
-.inner nav{order:3;flex:none;width:100%;margin-top:.3rem}
-.inner nav::before{content:"";position:absolute;inset:0 -100vmax;background:#fff;border-top:3px solid #141414;border-bottom:3px solid #141414}
+.inner .wrap{padding-bottom:.6rem}
+.inner>nav{display:block;background:#fff;border-top:3px solid #141414;border-bottom:3px solid #141414}
+.inner>nav .wrap{gap:0 .3rem;padding-top:0;padding-bottom:0}
 .top:not(.inner){background:#fff;border-bottom:3px solid #141414}
 .top:not(.inner) .wrap{padding-top:.35rem;padding-bottom:.35rem}
 

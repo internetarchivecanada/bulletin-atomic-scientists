@@ -139,6 +139,7 @@ def page(path, title, body, *, here="", desc=DESC, search_box=True, script="", b
             f'<button>Search</button></form>') if search_box else ""
     full = title if title == TITLE else f"{title} · {TITLE}"
     a11y = f"<p>{E(A11Y_FILE.read_text().strip())}</p>" if A11Y_FILE.exists() else ""
+    band = f'<nav aria-label="Site"><div class="wrap">{nav}</div></nav>' if brand else f'<nav aria-label="Site">{nav}</nav>'
     home = f'<a class="brand" href="{rel}index.html">{PLATE}</a>' if brand else ""
     out = f"""<!doctype html>
 <html lang="en">
@@ -159,9 +160,10 @@ def page(path, title, body, *, here="", desc=DESC, search_box=True, script="", b
 <div class="wrap">
 <a class="ia" href="https://archive.org/"><img src="{rel}img/internet-archive.png" alt="Internet Archive" width="36" height="36"></a>
 {home}
-<nav aria-label="Site">{nav}</nav>
+{"" if brand else band}
 {find}
 </div>
+{band if brand else ""}
 </header>
 <main id="main" class="wrap">
 {body}
